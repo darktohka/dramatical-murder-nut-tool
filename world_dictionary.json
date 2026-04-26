@@ -304,7 +304,10 @@
         "dm0800-dm0810: Learns truth about his power from Granny. Shocked, guilty, determined.",
         "dm0830: Private moment with Granny. Emotionally open. Apologetic. Promises to return.",
         "dm0840-dm0845: Alone in his room. Tormented by guilt. Resolves to move forward.",
-        "dm0850-dm0860: Woken by Virus's call. Scared but takes charge during police escape."
+        "dm0850-dm0860: Woken by Virus's call. Scared but takes charge during police escape.",
+        "dm1010-dm1090: Clear route. Confused by Koujaku leaving with strange women. Explores Platinum Jail alone. Cynical about the artificial paradise.",
+        "dm1320-dm1430: Clear route. Clear route. Koujaku admits he wanted to die but couldn't be...",
+        "dm1450scr-dm1560ed: Clear route final scenes. Complete Clear route - mindscape confrontation, escape, confession, ending."
       ]
     },
     "紅雀": {
@@ -336,7 +339,10 @@
         "dm0745: Stands near unconscious Mizuki with the team.",
         "dm0790: Asks how Aoba feels. Exhausted but relieved.",
         "dm0810: Shocked by Tae's revelations. Diesn't judge Aoba's power.",
-        "dm0841 (Koujaku route): Heartfelt talk on the stairs. Reassures Aoba about his power. Admits he's always worried. Supportive and brotherly."
+        "dm0841 (Koujaku route): Heartfelt talk on the stairs. Reassures Aoba about his power. Admits he's always worried. Supportive and brotherly.",
+        "dm1010-dm1090: Clear route. Stays close to Aoba during escape. Disturbed by spider tattoo on woman at Flame Willow, but hides it and leaves with them to gather info.",
+        "dm1320-dm1430: Clear route. Clear route. Koujaku admits he wanted to die but couldn't be...",
+        "dm1450scr-dm1560ed: Clear route final scenes. Complete Clear route - mindscape confrontation, escape, confession, ending."
       ]
     },
     "ミズキ": {
@@ -670,7 +676,9 @@
         "dm0650_vs: Fights in the facility entrance battle. Cheerful attitude during combat ('Waaaaah!').",
         "dm0682_vs: Follows Mink's orders without hesitation. Begs enemies to stop. 'Your wish is my command, Master!'",
         "dm0745: Stands near the unconscious Mizuki with the team.",
-        "dm0844 (Clear route): Sings the Jellyfish Song on the roof. Talks about the old man who named him. Mentions Aoba's 'cool version' (White Aoba). Promises to protect Master forever. Closes umbrella, bows deeply before leaving. Sings Aoba to sleep."
+        "dm0844 (Clear route): Sings the Jellyfish Song on the roof. Talks about the old man who named him. Mentions Aoba's 'cool version' (White Aoba). Promises to protect Master forever. Closes umbrella, bows deeply before leaving. Sings Aoba to sleep.",
+        "dm1010-dm1090: Clear route start. Aoba and Koujaku enter Platinum Jail through Haga's secret tunnel. Guide panda, Flame Willow. Koujaku leaves with spider-tattoo women. Aoba explores alone and finds lodging at GLITTER.",
+        "Clear route NOT present in dm1450scr-dm1560ed (Koujaku-focused route). Clear appears only in epilogue mention."
       ]
     },
     "Mink": {
@@ -694,919 +702,1753 @@
       ]
     },
     "story_events": {
-    "dm0020": {
-      "summary": "Aoba works at Hum-Drum Junk, takes a phone call from a customer. The customer is clearly attracted to Aoba's voice. Aoba skillfully manipulates the situation into a sale. Narrates his technique of using his voice to push products.",
-      "characters": [
-        "蒼葉 (Aoba)",
-        "電話の人 (Person on Phone)"
-      ]
-    },
-    "dm0030": {
-      "summary": "Aoba works at Hum-Drum Junk. Gets a strange COIL message. Three neighborhood kids (Nao, Kio, Mio) attack him playfully. Haga arrives, kids call him baldy, Haga gets angry, Aoba distracts him with fake sales news.",
-      "characters": [
-        "蒼葉",
-        "羽賀",
-        "ナオ",
-        "キオ",
-        "ミオ"
-      ],
-      "locations": [
-        "Hum-Drum Junk"
-      ]
-    },
-    "dm0040": {
-      "summary": "Aoba leaves work, checks his Coil, wakes up Allmate Ren. Ren gives him directions to the courier, bypassing a blocked road.",
-      "characters": [
-        "蒼葉",
-        "蓮"
-      ],
-      "locations": [
-        "Hum-Drum Junk",
-        "Old Residential District back streets"
-      ]
-    },
-    "dm0050": {
-      "summary": "Aoba narrates about the Old Residential District layout (4 quarters), Platinum Jail, Toue Corporation. Ren teases him about overthinking. Exposition about Allmates and Rhyme. Overhears street punks talking about brain-jacking (forced Rhyme).",
-      "characters": [
-        "蒼葉",
-        "蓮",
-        "若者Ａ",
-        "若者Ｂ"
-      ],
-      "locations": [
-        "Old Residential District",
-        "Aoyagi Street",
-        "Platinum Jail"
-      ]
-    },
-    "dm0060": {
-      "summary": "Aoba encounters a crowd watching a fight. Koujaku has beaten a man who tried to cut in line. The man's girlfriend apologizes. Koujaku's fangirls swarm. Koujaku spots Aoba, they talk briefly. Koujaku is his usual smooth/flirtatious self. Aoba heads to the courier.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "ファンの女子Ａ",
-        "ファンの女子Ｂ",
-        "大男の彼女"
-      ],
-      "locations": [
-        "Aoyagi Street"
-      ]
-    },
-    "dm0070": {
-      "summary": "Aoba arrives at Delivery Works. Yoshie gossips about soap opera AWtR, then warns about Scratch's gang in Hyougadani. Clara (Yoshie's Allmate) forces Ren to socialize. Ren is uncomfortable. Aoba tries to escape but Yoshie stops him.",
-      "characters": [
-        "蒼葉",
-        "ヨシエ",
-        "蓮",
-        "クララ"
-      ],
-      "locations": [
-        "Delivery Works"
-      ]
-    },
-    "dm0080": {
-      "summary": "Aoba and Ren head home after escaping Yoshie. Ren is exhausted from Clara. Aoba reflects on Allmate personalities. His stomach hurts from Yoshie's cooking class monstrosity.",
-      "characters": [
-        "蒼葉",
-        "蓮"
-      ],
-      "locations": [
-        "Old Residential District streets"
-      ]
-    },
-    "dm0090": {
-      "summary": "Aoba heads home at night. Two Bug Bomb thugs (Red Hair, Green Hair) try to steal his Brain Nuts jacket. Mizuki (Dry Juice boss, old friend) saves him. They talk about Rib gangs losing members to Rhyme, mysterious disappearances of entire Rib teams, and the legendary Morphine gang from a decade ago.",
-      "characters": [
-        "蒼葉",
-        "ミズキ",
-        "赤髪",
-        "緑髪"
-      ],
-      "locations": [
-        "Aoyagi Street",
-        "Old Residential District"
-      ]
-    },
-    "dm0100_vs": {
-      "summary": "Aoba witnesses a Rhyme battle for the first time. Experiences a strange light/dream sequence with a humanoid figure. Gets pulled into the crowd. Sees Usui (eight-armed referee) announce a match between Player and Route 44. Aoba gets a sharp headache and leaves the crowd.",
-      "characters": [
-        "蒼葉",
-        "蓮",
-        "卯水"
-      ],
-      "locations": [
-        "Aoyagi Street"
-      ]
-    },
-    "dm0110_vs": {
-      "summary": "Aoba bumps into Virus and Trip (yakuza, old acquaintances). They talk about Rhyme, Aoba's past fighting. Akushima (corrupt detective) raids the Rhyme event. Everyone scatters.",
-      "characters": [
-        "蒼葉",
-        "蓮",
-        "ウイルス",
-        "トリップ",
-        "卯水",
-        "芦島"
-      ],
-      "locations": [
-        "Aoyagi Street"
-      ]
-    },
-    "dm0120_vs": {
-      "summary": "Aoba nearly gets run over by a mysterious motorcyclist who stares at him intensely and drives off without speaking.",
-      "characters": [
-        "蒼葉",
-        "蓮"
-      ],
-      "locations": [
-        "Aoyagi Street"
-      ]
-    },
-    "dm0130": {
-      "summary": "Aoba returns home. Granny Tae scolds him for forgetting to lock the door. They have dinner. Aoba gets a headache and takes his medicine. Reflects on his absent parents and his simple life with Granny.",
-      "characters": [
-        "蒼葉",
-        "多江"
-      ],
-      "locations": [
-        "Aoba's house"
-      ]
-    },
-    "dm0140": {
-      "summary": "Aoba reflects on Midorijima history from the balcony. Toue Corporation built Platinum Jail, pushed residents out. Aoba plays the mysterious old RPG game from the email on his Coil.",
-      "characters": [
-        "蒼葉",
-        "蓮"
-      ],
-      "locations": [
-        "Aoba's house"
-      ]
-    },
-    "dm0150": {
-      "summary": "Next day at Hum-Drum. Aoba has a bad headache. Mr. Haga asks him to do an express delivery to the east quarter.",
-      "characters": [
-        "蒼葉",
-        "羽賀",
-        "凡人くん"
-      ],
-      "locations": [
-        "Hum-Drum Junk"
-      ]
-    },
-    "dm0160": {
-      "summary": "Aoba walks through Koujaku territory. Sees Beni-Shigure tags. Meets Koujaku with his fangirls. They walk together briefly. The fangirls comment on his long hair.",
-      "characters": [
-        "蒼葉",
-        "蓮",
-        "紅雀",
-        "ベニ",
-        "紅雀メンバーA",
-        "ファンの女子A",
-        "ファンの女子B"
-      ],
-      "locations": [
-        "Aoyagi Street",
-        "East Quarter"
-      ]
-    },
-    "dm0160sl": {
-      "summary": "Choice: Aoba either smacks the girl's hand away or hesitates when she reaches for his hair.",
-      "characters": [
-        "蒼葉"
-      ],
-      "locations": [
-        "East Quarter"
-      ]
-    },
-    "dm0161": {
-      "summary": "Aoba smacks the girl's hand away. Koujaku smooths things over, lies that Aoba is shy around women.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "ファンの女子Ａ",
-        "ファンの女子Ｂ"
-      ],
-      "locations": [
-        "East Quarter"
-      ]
-    },
-    "dm0162": {
-      "summary": "Aoba hesitates but Koujaku diverts the girl's attention before he has to act. Aoba is grateful.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "ファンの女子Ａ",
-        "ファンの女子Ｂ"
-      ],
-      "locations": [
-        "East Quarter"
-      ]
-    },
-    "dm0170": {
-      "summary": "Aoba thanks Koujaku, continues delivery. Sees a mumbling man on the roadside, notes there are more such people lately.",
-      "characters": [
-        "蒼葉"
-      ],
-      "locations": [
-        "East Quarter"
-      ]
-    },
-    "dm0180": {
-      "summary": "Aoba walks through dark alleys full of restaurants. Feels someone staring. Genuine worry from Ren about Aoba's stomach.",
-      "characters": [
-        "蒼葉",
-        "蓮"
-      ],
-      "locations": [
-        "East Quarter"
-      ]
-    },
-    "dm0189_vs": {
-      "summary": "Aoba is forcibly pulled into a Rhyme field against his will. World changes around him.",
-      "characters": [
-        "蒼葉"
-      ],
-      "locations": [
-        "Rhyme field"
-      ]
-    },
-    "dm0190_vs": {
-      "summary": "Aoba's first involuntary Rhyme battle. He sees Ren's Online form. Confronted by rabbit-headed enemies and a blonde foreigner named Noiz. Noiz knows Aoba's name and demands he fight.",
-      "characters": [
-        "蒼葉",
-        "蓮",
-        "Noiz",
-        "ウサギモドキ",
-        "ウサギモドキリーダー"
-      ],
-      "locations": [
-        "Rhyme field"
-      ]
-    },
-    "dm0200_vs": {
-      "summary": "Aoba instinctively fights in Rhyme. Sets JUBILATION. Ren attacks. Noiz is surprised by Ren's speed. Aoba blocks DEMOLISH, shield depletes but rapidly recovers. Noiz retreats alarmed.",
-      "characters": [
-        "蒼葉",
-        "蓮",
-        "Noiz",
-        "ウサギモドキ",
-        "ウサギモドキリーダー"
-      ],
-      "locations": [
-        "Rhyme field"
-      ]
-    },
-    "dm0210": {
-      "summary": "Aoba wakes up back at the shop. Ren's data is corrupted. Aoba's memories of the fight's end are corrupted too. He collapses from exhaustion/hallucinations (sees Ren with eight legs).",
-      "characters": [
-        "蒼葉",
-        "蓮"
-      ],
-      "locations": [
-        "Hum-Drum Junk"
-      ]
-    },
-    "dm0220": {
-      "summary": "Aoba rests at home after collapsing. Takes medicine, listens to music to relax. Falls into a dream memory of sitting on a beach with a person called Nine.",
-      "characters": [
-        "蒼葉",
-        "ナイン"
-      ],
-      "locations": [
-        "Aoba's house",
-        "Dream beach"
-      ]
-    },
-    "dm0230": {
-      "summary": "Aoba is woken up by Beni. Koujaku is visiting for dinner. They eat with Granny. Banter about Aoba sleeping in. Koujaku stays the night.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "ベニ",
-        "多江"
-      ],
-      "locations": [
-        "Aoba's house"
-      ]
-    },
-    "dm0240": {
-      "summary": "Aoba tells Granny his headaches are worse. She adjusts his prescription. Aoba heads upstairs to find Koujaku.",
-      "characters": [
-        "蒼葉",
-        "多江"
-      ],
-      "locations": [
-        "Aoba's house"
-      ]
-    },
-    "dm0250": {
-      "summary": "Koujaku smoking on the balcony. He teases Aoba about his long hair. Aoba explains he has feeling in his hair. He tells Koujaku about the forced Rhyme match. Koujaku explains 'ganking' and leaves, troubled.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "ベニ",
-        "蓮"
-      ],
-      "locations": [
-        "Aoba's house",
-        "Balcony"
-      ]
-    },
-    "dm0260": {
-      "summary": "Aoba reflects on Rhyme alone. Receives spam about new Allmate models. Performs maintenance on Ren, swapping chips. Has his forehead-nuzzling ritual with Ren.",
-      "characters": [
-        "蒼葉",
-        "蓮"
-      ],
-      "locations": [
-        "Aoba's room"
-      ]
-    },
-    "dm0261": {
-      "summary": "Aoba teases Ren that his response is 'just like him'.",
-      "characters": [
-        "蒼葉",
-        "蓮"
-      ],
-      "locations": [
-        "Aoba's room"
-      ]
-    },
-    "dm0262": {
-      "summary": "Ren tries a joke ('Thank you times five million, baby'). Aoba laughs and tells him to stick to the usual.",
-      "characters": [
-        "蒼葉",
-        "蓮"
-      ],
-      "locations": [
-        "Aoba's room"
-      ]
-    },
-    "dm0270": {
-      "summary": "Aoba nuzzles Ren and puts him to bed.",
-      "characters": [
-        "蒼葉",
-        "蓮"
-      ],
-      "locations": [
-        "Aoba's room"
-      ]
-    },
-    "dm0280": {
-      "summary": "Next day at Hum-Drum. Haga reveals the delivery customer doesn't exist - it may have been a prank. Aoba suspects it's related to the forced Rhyme match.",
-      "characters": [
-        "蒼葉",
-        "羽賀"
-      ],
-      "locations": [
-        "Hum-Drum Junk"
-      ]
-    },
-    "dm0290": {
-      "summary": "Aoba works alone at Hum-Drum. The three kids (Kio, Nao, Mio) come and cause chaos, breaking things. Aoba kicks them out.",
-      "characters": [
-        "蒼葉",
-        "キオ",
-        "ナオ",
-        "ミオ",
-        "凡人くん"
-      ],
-      "locations": [
-        "Hum-Drum Junk"
-      ]
-    },
-    "dm0300": {
-      "summary": "Clear crash-lands from the sky in front of the shop. He calls Aoba 'Master', claims he carried Aoba home yesterday. Gas mask, bizarre speech. Aoba kicks him. Clear pulls out a vinyl umbrella from his pocket.",
-      "characters": [
-        "蒼葉",
-        "Clear"
-      ],
-      "locations": [
-        "Hum-Drum Junk"
-      ]
-    },
-    "dm0301": {
-      "summary": "Aoba asks if Clear is a magician. Clear doesn't understand.",
-      "characters": [
-        "蒼葉",
-        "Clear"
-      ]
-    },
-    "dm0302": {
-      "summary": "Aoba asks about the umbrella. Clear says he'll try magic next time.",
-      "characters": [
-        "蒼葉",
-        "Clear"
-      ]
-    },
-    "dm0310": {
-      "summary": "Clear leaves spinning his umbrella. Aoba goes back inside to clean up the mess from the kids.",
-      "characters": [
-        "蒼葉",
-        "Clear"
-      ],
-      "locations": [
-        "Hum-Drum Junk"
-      ]
-    },
-    "dm0320": {
-      "summary": "Aoba delivers a package to Mizuki at the Dry Juice base. Mizuki warns about Morphine rumors, gang disappearances, and forced Rhyme. They discuss Clear. Aoba gets a call from Yoshie about Granny's collapse.",
-      "characters": [
-        "蒼葉",
-        "ミズキ",
-        "ヨシエ"
-      ],
-      "locations": [
-        "Dry Juice base",
-        "Black Needle"
-      ]
-    },
-    "dm0330": {
-      "summary": "Aoba rushes to Delivery Works. Granny threw out her back, not a stroke. Aoba carries her home. They have a heartfelt conversation about childhood and Granny raising him.",
-      "characters": [
-        "蒼葉",
-        "多江",
-        "蓮",
-        "紅雀"
-      ],
-      "locations": [
-        "Delivery Works",
-        "Streets"
-      ]
-    },
-    "dm0340": {
-      "summary": "Koujaku stays with Aoba at the hospital overnight. Aoba reflects on Clear's claim about recognizing his voice. Next day he goes to work.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "ヨシエ"
-      ],
-      "locations": [
-        "Hospital"
-      ]
-    },
-    "dm0350": {
-      "summary": "Aoba comes home to find Noiz has broken into his room. Noiz reveals he was the rabbit-headed ganker and orchestrated the false delivery. He demands a rematch and threatens Ren.",
-      "characters": [
-        "蒼葉",
-        "蓮",
-        "Noiz"
-      ],
-      "locations": [
-        "Aoba's house"
-      ]
-    },
-    "dm0350sl": {
-      "summary": "Choice: Aoba fights back or calls Noiz a child.",
-      "characters": [
-        "蒼葉",
-        "Noiz"
-      ]
-    },
-    "dm0351": {
-      "summary": "Branch A: Aoba calls Noiz a tantrum-throwing child, insists on truth. Noiz throws him down mid-sentence.",
-      "characters": [
-        "蒼葉",
-        "Noiz"
-      ],
-      "locations": [
-        "Aoba's room"
-      ]
-    },
-    "dm0352": {
-      "summary": "Branch B: Aoba tries to knee Noiz, gets blocked and thrown to the floor. Noiz pins him.",
-      "characters": [
-        "蒼葉",
-        "Noiz"
-      ],
-      "locations": [
-        "Aoba's room"
-      ]
-    },
-    "dm0360": {
-      "summary": "Noiz pins Aoba down and twists his arm, demanding a Rhyme fight. Aoba refuses, doesn't want to involve Ren.",
-      "characters": [
-        "蒼葉",
-        "Noiz"
-      ],
-      "locations": [
-        "Aoba's room"
-      ]
-    },
-    "dm0360sl": {
-      "summary": "Choice: Aoba hears someone on the stairs or something on the roof.",
-      "characters": [
-        "蒼葉"
-      ],
-      "locations": [
-        "Aoba's room"
-      ]
-    },
-    "dm0361_vs": {
-      "summary": "Branch A: Koujaku bursts in from stairs, fights Noiz. They grapple. Clear appears at the window calling 'Master!'.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "Noiz",
-        "Clear"
-      ],
-      "locations": [
-        "Aoba's room"
-      ]
-    },
-    "dm0362_vs": {
-      "summary": "Branch B: Clear enters through the balcony (sheared off lock), then Koujaku bursts in. Three-way standoff with Noiz. Koujaku and Noiz nearly fight but Granny interrupts.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "Noiz",
-        "Clear"
-      ],
-      "locations": [
-        "Aoba's room"
-      ]
-    },
-    "dm0370": {
-      "summary": "Granny bursts in, roars at everyone to shut up, forces all four downstairs.",
-      "characters": [
-        "蒼葉",
-        "多江",
-        "紅雀",
-        "Noiz",
-        "Clear"
-      ],
-      "locations": [
-        "Aoba's room"
-      ]
-    },
-    "dm0380": {
-      "summary": "Granny serves donuts at the dining table. Noiz and Clear eat (Clear through his mask). Koujaku and Aoba talk about Mizuki acting weird. Noiz's listening cube eavesdrops. Noiz reveals he's Ruff Rabbits. Koujaku and Noiz almost fight. Granny ends it. Clear and Noiz leave. Aoba cleans up alone.",
-      "characters": [
-        "蒼葉",
-        "多江",
-        "紅雀",
-        "蓮",
-        "Noiz",
-        "Clear"
-      ],
-      "locations": [
-        "Aoba's house",
-        "Dining room"
-      ]
-    },
-    "dm0384": {
-      "summary": "Aoba notices the broken balcony door, decides to deal with it later.",
-      "characters": [
-        "蒼葉"
-      ],
-      "locations": [
-        "Aoba's room"
-      ]
-    },
-    "dm0390": {
-      "summary": "Next day at Hum-Drum Junk. The three kids (Kio, Nao, Mio) attack the shop. Noiz shows up, kids charge him. Noiz catches Mio and kisses her hand. Mio calls him a 'pierced pervert' and flees with her brothers.",
-      "characters": [
-        "蒼葉",
-        "キオ",
-        "ナオ",
-        "ミオ",
-        "Noiz",
-        "Junker"
-      ],
-      "locations": [
-        "Hum-Drum Junk"
-      ]
-    },
-    "dm0400": {
-      "summary": "Noiz kisses Aoba on the lips after the hand-kissing incident. Aoba freaks out. Noiz casually asks him to join his Rhyme gang (Ruff Rabbits).",
-      "characters": [
-        "蒼葉",
-        "蓮",
-        "Noiz"
-      ],
-      "locations": [
-        "Hum-Drum Junk"
-      ]
-    },
-    "dm0400sl": {
-      "summary": "Choice: Talk Noiz down or tell him to get lost.",
-      "characters": [
-        "蒼葉",
-        "Noiz"
-      ],
-      "locations": [
-        "Hum-Drum Junk"
-      ]
-    },
-    "dm0401": {
-      "summary": "Branch: Aoba tries to reason with Noiz. Noiz insists he'll only talk after Aoba joins. Standoff.",
-      "characters": [
-        "蒼葉",
-        "Noiz"
-      ],
-      "locations": [
-        "Hum-Drum Junk"
-      ]
-    },
-    "dm0402": {
-      "summary": "Branch: Aoba tells Noiz to get lost. Noiz says he'll come back every day until Aoba agrees. Aoba compares him to a stubborn child.",
-      "characters": [
-        "蒼葉",
-        "Noiz"
-      ],
-      "locations": [
-        "Hum-Drum Junk"
-      ]
-    },
-    "dm0410_vs": {
-      "summary": "Noiz mentions Aoba used to be strong, belongs in Rhyme. Aoba denies it. Noiz drags Aoba outside to a Rhyme event happening in front of the shop.",
-      "characters": [
-        "蒼葉",
-        "Noiz",
-        "蓮"
-      ],
-      "locations": [
-        "Hum-Drum Junk",
-        "Alleyway"
-      ]
-    },
-    "dm0420": {
-      "summary": "Aoba and Noiz watch a Rhyme event. Noiz pressures Aoba to fight by having a Bunny Cube steal his bag. Koujaku arrives and retrieves it. Ribsteez vs Ruff Rabbits standoff. Verbal confrontation escalates to near-violence. Crowd splits between Rhyme watchers and fight spectators.",
-      "characters": [
-        "蒼葉",
-        "Noiz",
-        "紅雀",
-        "蓮",
-        "Beni",
-        "Usui",
-        "Beni-Shigure members",
-        "Ruff Rabbit members"
-      ],
-      "locations": [
-        "Alleyway",
-        "Rhyme field"
-      ]
-    },
-    "dm0420sl": {
-      "summary": "Choice: Call out to Koujaku or to Noiz.",
-      "characters": [
-        "蒼葉"
-      ],
-      "locations": [
-        "Alleyway"
-      ]
-    },
-    "dm0421": {
-      "summary": "Branch: Aoba calls to Koujaku. Koujaku says he can't let Noiz talk shit, setting a bad example.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "Beni-Shigure members"
-      ],
-      "locations": [
-        "Alleyway"
-      ]
-    },
-    "dm0422": {
-      "summary": "Branch: Aoba tells Noiz to calm down. Noiz blames Koujaku and his crew, says they need to be sent to the junk heap.",
-      "characters": [
-        "蒼葉",
-        "Noiz"
-      ],
-      "locations": [
-        "Alleyway"
-      ]
-    },
-    "dm0430_vs": {
-      "summary": "Full brawl breaks out between Ribsteez and Ruff Rabbits. Aoba gets attacked, instinctively fights back (karate chops, knee strikes). Police led by Akushima raid the alley. Koujaku grabs Aoba and they escape.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "Noiz",
-        "悪島",
-        "Police officers",
-        "Beni-Shigure members",
-        "Ruff Rabbit members"
-      ],
-      "locations": [
-        "Alleyway"
-      ]
-    },
-    "dm0440": {
-      "summary": "Aftermath: Aoba tells Koujaku about hearing a voice in his head during Rhyme and instinctively knowing how to fight. Koujaku reassures him. Aoba remembers he abandoned work, calls Mr. Haga to apologize. They head to Dry Juice territory to check on Mizuki.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "蓮",
-        "Haga"
-      ],
-      "locations": [
-        "Old Residential District",
-        "Dry Juice territory"
-      ]
-    },
-    "dm0450": {
-      "summary": "Aoba and Koujaku arrive at Dry Juice territory to find it deserted. All Dry Juice tags painted over with Morphine symbols. They find bloodstains, evidence of struggle. Mizuki is missing.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "蓮"
-      ],
-      "locations": [
-        "Dry Juice territory"
-      ]
-    },
-    "dm0460": {
-      "summary": "Virus and Trip arrive. Koujaku is hostile toward yakuza. Virus reveals area is under their protection. They didn't see the attack happen. Rib vs yakuza tension. Offer to help.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "ウイルス",
-        "トリップ"
-      ],
-      "locations": [
-        "Dry Juice territory"
-      ]
-    },
-    "dm0470": {
-      "summary": "Police raid. Trip helps them escape by charging the officers. Aoba and Koujaku split from Virus/Trip. Aoba swears to find who did this and make them pay if Mizuki is hurt.",
-      "characters": [
-        "蒼葉",
-        "紅雀",
-        "ウイルス",
-        "トリップ",
-        "Police officers"
-      ],
-      "locations": [
-        "Yukisagi",
-        "Business district"
-      ]
-    },
-    "dm0480": {
-      "summary": "Aoba goes to Mizuki's shop. Gets bombarded with spam emails from 'Damsel in Distress'. Downloads a mysterious game demo that auto-plays. Confused, decides it's just spam and heads home.",
-      "characters": [
-        "蒼葉",
-        "蓮"
-      ],
-      "locations": [
-        "Old Residential District"
-      ]
-    },
-    "dm0490": {
-      "summary": "Evening in town. Aoba is anxious after the game demo showed an old woman kidnapped by bats. Can't reach Granny by phone. Paranoia about Dry Juice destruction makes him fear the worst. Runs home frantically.",
-      "characters": [
-        "蒼葉",
-        "蓮"
-      ],
-      "locations": [
-        "Old Residential District"
-      ]
-    },
-    "dm0500-dm0530": {
-      "summary": "Aoba returns home to find Granny missing. Mink's men arrive and kidnap him. White Aoba takes over and fights back. Mink stops the attempted rape. Aoba regains control. Mink reveals his power - a fist that feels like a bullet.",
-      "characters": ["蒼葉", "Mink", "Mink's men"],
-      "locations": ["Aoba's house"]
-    },
-    "dm0540": {
-      "summary": "Mink drags Aoba through his base. Disciplines a subordinate by knocking him out cold. The room is filled with onlookers. Aoba fears he's next. Mink instead takes him away, leading to confusion among the men.",
-      "characters": ["蒼葉", "Mink", "Mink's men"],
-      "locations": ["Scratch base"]
-    },
-    "dm0550": {
-      "summary": "Mink interrogates Aoba in a private room. Confronts him about his voice power. Shows him Dry Juice members with Morphine tags - proving Morphine took Granny, not Scratch. Offers a deal: Aoba obeys Mink, gets help finding Granny.",
-      "characters": ["蒼葉", "Mink"],
-      "locations": ["Scratch base"]
-    },
-    "dm0550sl-dm0552": {
-      "summary": "Choice: accept Mink's deal or refuse. Aoba accepts out of necessity. Mink returns his medicine. Aoba realizes he's trapped but has no other option to save Granny.",
-      "characters": ["蒼葉", "Mink"],
-      "locations": ["Scratch base"]
-    },
-    "dm0560-dm0562": {
-      "summary": "Mink's cockatoo Allmate brings Aoba's bag. Ren is unharmed. Aoba gets missed calls from Koujaku and realizes how long he was gone.",
-      "characters": ["蒼葉", "Ren", "トリ(Mink's Allmate)"],
-      "locations": ["Scratch base"]
-    },
-    "dm0570": {
-      "summary": "Aoba calls Koujaku back. Koujaku is furious with worry. Aoba says he'll explain at Hum-Drum. Returns to reality - the nightmare is real.",
-      "characters": ["蒼葉", "紅雀"],
-      "locations": ["Scratch base"]
-    },
-    "dm0580-dm0582": {
-      "summary": "Mink escorts Aoba back through back alleys to avoid attention. Aoba struggles to keep up. Clear finds them and greets Aoba enthusiastically.",
-      "characters": ["蒼葉", "Mink", "Clear"],
-      "locations": ["Old Residential District"]
-    },
-    "dm0590-dm0592": {
-      "summary": "Clear insists he heard Aoba's voice from the hideout. Aoba is skeptical. They reach Hum-Drum together. Awkward tension with Mink.",
-      "characters": ["蒼葉", "Clear", "Mink"],
-      "locations": ["Hum-Drum Junk"]
-    },
-    "dm0600": {
-      "summary": "Koujaku and Haga rush to meet Aoba. Koujaku reveals Mink is leader of Scratch (escaped convicts). Tense standoff between Koujaku and Mink. Beni and cockatoo squabble. Everyone goes inside the basement.",
-      "characters": ["蒼葉", "紅雀", "Clear", "Mink", "Haga", "Beni"],
-      "locations": ["Hum-Drum Junk"]
-    },
-    "dm0610": {
-      "summary": "Team assembles in Hum-Drum basement. Aoba explains Granny's kidnapping by Morphine. Koujaku distrusts Mink. Aoba convinces him to cooperate. Mink's cockatoo detects Noiz's listening cube. Mink orders Aoba to use his voice to recruit Noiz. Aoba reluctantly calls out - it works, Noiz arrives.",
-      "characters": ["蒼葉", "紅雀", "Clear", "Mink", "Noiz"],
-      "locations": ["Hum-Drum Junk basement"]
-    },
-    "dm0620": {
-      "summary": "The ragtag team plans the rescue. Noiz traces Granny to a fake dead network zone in Keisen (old garbage processing facility). Clear draws an accurate map from memory. The four argue constantly. Aoba yells at them to stop - they actually listen. Everyone sets out for Keisen.",
-      "characters": ["蒼葉", "紅雀", "Clear", "Mink", "Noiz"],
-      "locations": ["Hum-Drum Junk basement", "Keisen"]
-    },
-    "dm0630": {
-      "summary": "Keisen is a ghost town. The garbage facility looms ahead. Clear hears people inside. Allmates are deactivated to avoid detection. Tense approach.",
-      "characters": ["蒼葉", "紅雀", "Clear", "Mink", "Noiz"],
-      "locations": ["Keisen garbage facility"]
-    },
-    "dm0640-dm0642": {
-      "summary": "Metal door found ajar. Plan: Koujaku, Mink, Clear, Aoba breach. Noiz handles network monitoring. Aoba checks on Noiz before entering. Noiz warns him not to screw up.",
-      "characters": ["蒼葉", "紅雀", "Mink", "Clear", "Noiz"],
-      "locations": ["Keisen garbage facility entrance"]
-    },
-    "dm0650_vs-dm0682_vs": {
-      "summary": "Team breaches the facility. Men in black (Morphine/Dry Juice) attack. They're like zombies - blank eyes, no speech, relentless. Koujaku, Mink, and Clear hold off waves. Aoba runs ahead deeper into the facility.",
-      "characters": ["蒼葉", "紅雀", "Mink", "Clear"],
-      "locations": ["Keisen facility interior"]
-    },
-    "dm0690_vs": {
-      "summary": "Aoba bursts outside to find Granny. Mizuki appears - leader of the Morphine-Dry Juice. He's been brainwashed. Gloats about Dry Juice's rebirth. Threatens Granny with a knife. Aoba charges instinctively - triggers his power and enters Mizuki's mind through Rhyme. Sees Toue. Flashbacks to Aoba's forgotten past in Rhyme.",
-      "characters": ["蒼葉", "Mizuki", "Tae", "Toue"],
-      "locations": ["Keisen facility exterior"]
-    },
-    "dm0700_scr-dm0710_scr": {
-      "summary": "Aoba enters Mizuki's inner mindscape. Sees Mizuki's shop overrun with faceless customers. Finds Mizuki's vulnerable true self. Mizuki confesses his fears about Rhyme overtaking Rib and his desperation to keep Dry Juice alive. Morphine approached him. He was lied to. His mind breaks down screaming.",
-      "characters": ["蒼葉", "Mizuki"],
-      "locations": ["Mizuki's mind"]
-    },
-    "dm0720-dm0745": {
-      "summary": "Aoba wakes up. Granny is safe. Mizuki face down, unconscious. Team gathers. Everyone exhausted but relieved. Granny is unharmed. Aoba collapses from exhaustion.",
-      "characters": ["蒼葉", "Tae", "紅雀", "Noiz", "Mink", "Clear", "Mizuki"],
-      "locations": ["Keisen facility"]
-    },
-    "dm0770-dm0775": {
-      "summary": "Aoba has a nightmare. Can't move, can't scream. Darkness consuming him. His arm vanishes. Wakes screaming (internally). Granny tells him to take his medicine and they go home.",
-      "characters": ["蒼葉", "Tae"],
-      "locations": ["Keisen facility", "Aoba's house"]
-    },
-    "dm0780-dm0790": {
-      "summary": "Aoba wakes in his own room. The team and Granny are there. Home-cooked meal. Everyone eats together except Mink. Aoba remembers he used to play Rhyme. Wants to confront his forgotten past.",
-      "characters": ["蒼葉", "Ren", "Tae", "紅雀", "Noiz", "Clear", "Mink"],
-      "locations": ["Aoba's house"]
-    },
-    "dm0800-dm0810": {
-      "summary": "Granny reveals the truth: Mizuki was controlled by Morphine, who work for Toue. Granny used to work in Toue's neuroscience lab researching neuroplasticity - but Toue wanted mind control. She fled to Midorijima. Toue has been kidnapping people, including Mizuki, and reprogramming them. Aoba has Scrap - the ability to enter and manipulate minds through his voice. He accidentally destroyed Mizuki's mind by triggering a trap. Toue will host an event at Platinum Jail to test mass brainwashing. The team must stop him. Mr. Haga knows a secret path to Platinum Jail.",
-      "characters": ["蒼葉", "Tae", "紅雀", "Noiz", "Mink", "Clear"],
-      "locations": ["Aoba's house"]
-    },
-    "dm0820-dm0824k1": {
-      "summary": "Team disperses for the night. Various characters head to different places. Everyone alone with their thoughts before the assault on Platinum Jail.",
-      "characters": ["紅雀", "Noiz", "Mink", "Clear"],
-      "locations": ["Aoba's house"]
-    },
-    "dm0830-dm0836": {
-      "summary": "Private moment between Aoba and Granny. She reveals Aoba was hospitalized for Rhyme as a child - he used Scrap on a nurse and erased her memory. The headaches started after that. Granny gave him suppressant medicine. He must come to terms with his power and who he is. Aoba promises to come back safely.",
-      "characters": ["蒼葉", "Tae"],
-      "locations": ["Aoba's house"]
-    },
-    "dm0840-dm0840sl": {
-      "summary": "Aoba alone in his room. Tormented by what he did to Mizuki. Can't sleep. Decides to talk to someone. Choice: seek out Koujaku, Noiz, Mink, or Clear (route selection).",
-      "characters": ["蒼葉"],
-      "locations": ["Aoba's house"]
-    },
-    "dm0841": {
-      "summary": "Koujaku route start. Aoba finds Koujaku on the stairs. Heartfelt talk about Aoba's power and Mizuki's fate. Koujaku reassures him - they'll save him. Plans to break into Platinum Jail tomorrow. Aoba feels better and goes to sleep.",
-      "characters": ["蒼葉", "紅雀"],
-      "locations": ["Aoba's house"]
-    },
-    "dm0842": {
-      "summary": "Noiz route start. Aoba bumps into Noiz in the living room. Noiz asks if Aoba used his power on him and demands a rematch. Heated argument about Scrap. Noiz eventually accepts Aoba's promise to fight when ready. Noiz leaves for a walk.",
-      "characters": ["蒼葉", "Noiz"],
-      "locations": ["Aoba's house"]
-    },
-    "dm0843": {
-      "summary": "Mink route start. Aoba finds Mink outside. Awkward conversation. Aoba thanks him for saving Granny. Mink warns him to keep his end of the deal - he wants Aoba's power. Mink has known about his voice for a while, heard it years ago. Leaves Aoba alone wondering what Mink truly wants.",
-      "characters": ["蒼葉", "Mink"],
-      "locations": ["Aoba's house exterior"]
-    },
-    "dm0844": {
-      "summary": "Clear route start. Clear singing on the roof. Strange conversation about the Jellyfish Song and the old man who raised him near the garbage facility. Clear mentions Aoba's 'cool version' - the White Aoba. Promises to protect his Master forever. Sings Aoba to sleep.",
-      "characters": ["蒼葉", "Clear"],
-      "locations": ["Aoba's house"]
-    },
-    "dm0845": {
-      "summary": "Ren route/end. Aoba talks to Ren about his guilt over Mizuki and his fears about his power. Ren comforts him with logic and loyalty. Aoba resolves to find out what Toue knows about him. One step at a time. Goes to sleep.",
-      "characters": ["蒼葉", "Ren"],
-      "locations": ["Aoba's house"]
-    },
-    "dm0850-dm0860": {
-      "summary": "Morning. Virus calls warning that police are coming. Akushima raids the house with a massive force on Toue's orders. Charge: terrorism. Granny, Haga, and Yoshie stay behind to hold them off. Aoba and the team escape through the back door into the alleys. Mink orders them to scatter. The group splits up.",
-      "characters": ["蒼葉", "Virus", "Ashima", "Tae", "Haga", "Yoshie", "紅雀", "Noiz", "Mink", "Clear"],
-      "locations": ["Aoba's house"]
-    }
+      "dm0020": {
+        "summary": "Aoba works at Hum-Drum Junk, takes a phone call from a customer. The customer is clearly attracted to Aoba's voice. Aoba skillfully manipulates the situation into a sale. Narrates his technique of using his voice to push products.",
+        "characters": [
+          "蒼葉 (Aoba)",
+          "電話の人 (Person on Phone)"
+        ]
+      },
+      "dm0030": {
+        "summary": "Aoba works at Hum-Drum Junk. Gets a strange COIL message. Three neighborhood kids (Nao, Kio, Mio) attack him playfully. Haga arrives, kids call him baldy, Haga gets angry, Aoba distracts him with fake sales news.",
+        "characters": [
+          "蒼葉",
+          "羽賀",
+          "ナオ",
+          "キオ",
+          "ミオ"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0040": {
+        "summary": "Aoba leaves work, checks his Coil, wakes up Allmate Ren. Ren gives him directions to the courier, bypassing a blocked road.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "Hum-Drum Junk",
+          "Old Residential District back streets"
+        ]
+      },
+      "dm0050": {
+        "summary": "Aoba narrates about the Old Residential District layout (4 quarters), Platinum Jail, Toue Corporation. Ren teases him about overthinking. Exposition about Allmates and Rhyme. Overhears street punks talking about brain-jacking (forced Rhyme).",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "若者Ａ",
+          "若者Ｂ"
+        ],
+        "locations": [
+          "Old Residential District",
+          "Aoyagi Street",
+          "Platinum Jail"
+        ]
+      },
+      "dm0060": {
+        "summary": "Aoba encounters a crowd watching a fight. Koujaku has beaten a man who tried to cut in line. The man's girlfriend apologizes. Koujaku's fangirls swarm. Koujaku spots Aoba, they talk briefly. Koujaku is his usual smooth/flirtatious self. Aoba heads to the courier.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "ファンの女子Ａ",
+          "ファンの女子Ｂ",
+          "大男の彼女"
+        ],
+        "locations": [
+          "Aoyagi Street"
+        ]
+      },
+      "dm0070": {
+        "summary": "Aoba arrives at Delivery Works. Yoshie gossips about soap opera AWtR, then warns about Scratch's gang in Hyougadani. Clara (Yoshie's Allmate) forces Ren to socialize. Ren is uncomfortable. Aoba tries to escape but Yoshie stops him.",
+        "characters": [
+          "蒼葉",
+          "ヨシエ",
+          "蓮",
+          "クララ"
+        ],
+        "locations": [
+          "Delivery Works"
+        ]
+      },
+      "dm0080": {
+        "summary": "Aoba and Ren head home after escaping Yoshie. Ren is exhausted from Clara. Aoba reflects on Allmate personalities. His stomach hurts from Yoshie's cooking class monstrosity.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "Old Residential District streets"
+        ]
+      },
+      "dm0090": {
+        "summary": "Aoba heads home at night. Two Bug Bomb thugs (Red Hair, Green Hair) try to steal his Brain Nuts jacket. Mizuki (Dry Juice boss, old friend) saves him. They talk about Rib gangs losing members to Rhyme, mysterious disappearances of entire Rib teams, and the legendary Morphine gang from a decade ago.",
+        "characters": [
+          "蒼葉",
+          "ミズキ",
+          "赤髪",
+          "緑髪"
+        ],
+        "locations": [
+          "Aoyagi Street",
+          "Old Residential District"
+        ]
+      },
+      "dm0100_vs": {
+        "summary": "Aoba witnesses a Rhyme battle for the first time. Experiences a strange light/dream sequence with a humanoid figure. Gets pulled into the crowd. Sees Usui (eight-armed referee) announce a match between Player and Route 44. Aoba gets a sharp headache and leaves the crowd.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "卯水"
+        ],
+        "locations": [
+          "Aoyagi Street"
+        ]
+      },
+      "dm0110_vs": {
+        "summary": "Aoba bumps into Virus and Trip (yakuza, old acquaintances). They talk about Rhyme, Aoba's past fighting. Akushima (corrupt detective) raids the Rhyme event. Everyone scatters.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "ウイルス",
+          "トリップ",
+          "卯水",
+          "芦島"
+        ],
+        "locations": [
+          "Aoyagi Street"
+        ]
+      },
+      "dm0120_vs": {
+        "summary": "Aoba nearly gets run over by a mysterious motorcyclist who stares at him intensely and drives off without speaking.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "Aoyagi Street"
+        ]
+      },
+      "dm0130": {
+        "summary": "Aoba returns home. Granny Tae scolds him for forgetting to lock the door. They have dinner. Aoba gets a headache and takes his medicine. Reflects on his absent parents and his simple life with Granny.",
+        "characters": [
+          "蒼葉",
+          "多江"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0140": {
+        "summary": "Aoba reflects on Midorijima history from the balcony. Toue Corporation built Platinum Jail, pushed residents out. Aoba plays the mysterious old RPG game from the email on his Coil.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0150": {
+        "summary": "Next day at Hum-Drum. Aoba has a bad headache. Mr. Haga asks him to do an express delivery to the east quarter.",
+        "characters": [
+          "蒼葉",
+          "羽賀",
+          "凡人くん"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0160": {
+        "summary": "Aoba walks through Koujaku territory. Sees Beni-Shigure tags. Meets Koujaku with his fangirls. They walk together briefly. The fangirls comment on his long hair.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "紅雀",
+          "ベニ",
+          "紅雀メンバーA",
+          "ファンの女子A",
+          "ファンの女子B"
+        ],
+        "locations": [
+          "Aoyagi Street",
+          "East Quarter"
+        ]
+      },
+      "dm0160sl": {
+        "summary": "Choice: Aoba either smacks the girl's hand away or hesitates when she reaches for his hair.",
+        "characters": [
+          "蒼葉"
+        ],
+        "locations": [
+          "East Quarter"
+        ]
+      },
+      "dm0161": {
+        "summary": "Aoba smacks the girl's hand away. Koujaku smooths things over, lies that Aoba is shy around women.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "ファンの女子Ａ",
+          "ファンの女子Ｂ"
+        ],
+        "locations": [
+          "East Quarter"
+        ]
+      },
+      "dm0162": {
+        "summary": "Aoba hesitates but Koujaku diverts the girl's attention before he has to act. Aoba is grateful.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "ファンの女子Ａ",
+          "ファンの女子Ｂ"
+        ],
+        "locations": [
+          "East Quarter"
+        ]
+      },
+      "dm0170": {
+        "summary": "Aoba thanks Koujaku, continues delivery. Sees a mumbling man on the roadside, notes there are more such people lately.",
+        "characters": [
+          "蒼葉"
+        ],
+        "locations": [
+          "East Quarter"
+        ]
+      },
+      "dm0180": {
+        "summary": "Aoba walks through dark alleys full of restaurants. Feels someone staring. Genuine worry from Ren about Aoba's stomach.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "East Quarter"
+        ]
+      },
+      "dm0189_vs": {
+        "summary": "Aoba is forcibly pulled into a Rhyme field against his will. World changes around him.",
+        "characters": [
+          "蒼葉"
+        ],
+        "locations": [
+          "Rhyme field"
+        ]
+      },
+      "dm0190_vs": {
+        "summary": "Aoba's first involuntary Rhyme battle. He sees Ren's Online form. Confronted by rabbit-headed enemies and a blonde foreigner named Noiz. Noiz knows Aoba's name and demands he fight.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "Noiz",
+          "ウサギモドキ",
+          "ウサギモドキリーダー"
+        ],
+        "locations": [
+          "Rhyme field"
+        ]
+      },
+      "dm0200_vs": {
+        "summary": "Aoba instinctively fights in Rhyme. Sets JUBILATION. Ren attacks. Noiz is surprised by Ren's speed. Aoba blocks DEMOLISH, shield depletes but rapidly recovers. Noiz retreats alarmed.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "Noiz",
+          "ウサギモドキ",
+          "ウサギモドキリーダー"
+        ],
+        "locations": [
+          "Rhyme field"
+        ]
+      },
+      "dm0210": {
+        "summary": "Aoba wakes up back at the shop. Ren's data is corrupted. Aoba's memories of the fight's end are corrupted too. He collapses from exhaustion/hallucinations (sees Ren with eight legs).",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0220": {
+        "summary": "Aoba rests at home after collapsing. Takes medicine, listens to music to relax. Falls into a dream memory of sitting on a beach with a person called Nine.",
+        "characters": [
+          "蒼葉",
+          "ナイン"
+        ],
+        "locations": [
+          "Aoba's house",
+          "Dream beach"
+        ]
+      },
+      "dm0230": {
+        "summary": "Aoba is woken up by Beni. Koujaku is visiting for dinner. They eat with Granny. Banter about Aoba sleeping in. Koujaku stays the night.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "ベニ",
+          "多江"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0240": {
+        "summary": "Aoba tells Granny his headaches are worse. She adjusts his prescription. Aoba heads upstairs to find Koujaku.",
+        "characters": [
+          "蒼葉",
+          "多江"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0250": {
+        "summary": "Koujaku smoking on the balcony. He teases Aoba about his long hair. Aoba explains he has feeling in his hair. He tells Koujaku about the forced Rhyme match. Koujaku explains 'ganking' and leaves, troubled.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "ベニ",
+          "蓮"
+        ],
+        "locations": [
+          "Aoba's house",
+          "Balcony"
+        ]
+      },
+      "dm0260": {
+        "summary": "Aoba reflects on Rhyme alone. Receives spam about new Allmate models. Performs maintenance on Ren, swapping chips. Has his forehead-nuzzling ritual with Ren.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm0261": {
+        "summary": "Aoba teases Ren that his response is 'just like him'.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm0262": {
+        "summary": "Ren tries a joke ('Thank you times five million, baby'). Aoba laughs and tells him to stick to the usual.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm0270": {
+        "summary": "Aoba nuzzles Ren and puts him to bed.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm0280": {
+        "summary": "Next day at Hum-Drum. Haga reveals the delivery customer doesn't exist - it may have been a prank. Aoba suspects it's related to the forced Rhyme match.",
+        "characters": [
+          "蒼葉",
+          "羽賀"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0290": {
+        "summary": "Aoba works alone at Hum-Drum. The three kids (Kio, Nao, Mio) come and cause chaos, breaking things. Aoba kicks them out.",
+        "characters": [
+          "蒼葉",
+          "キオ",
+          "ナオ",
+          "ミオ",
+          "凡人くん"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0300": {
+        "summary": "Clear crash-lands from the sky in front of the shop. He calls Aoba 'Master', claims he carried Aoba home yesterday. Gas mask, bizarre speech. Aoba kicks him. Clear pulls out a vinyl umbrella from his pocket.",
+        "characters": [
+          "蒼葉",
+          "Clear"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0301": {
+        "summary": "Aoba asks if Clear is a magician. Clear doesn't understand.",
+        "characters": [
+          "蒼葉",
+          "Clear"
+        ]
+      },
+      "dm0302": {
+        "summary": "Aoba asks about the umbrella. Clear says he'll try magic next time.",
+        "characters": [
+          "蒼葉",
+          "Clear"
+        ]
+      },
+      "dm0310": {
+        "summary": "Clear leaves spinning his umbrella. Aoba goes back inside to clean up the mess from the kids.",
+        "characters": [
+          "蒼葉",
+          "Clear"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0320": {
+        "summary": "Aoba delivers a package to Mizuki at the Dry Juice base. Mizuki warns about Morphine rumors, gang disappearances, and forced Rhyme. They discuss Clear. Aoba gets a call from Yoshie about Granny's collapse.",
+        "characters": [
+          "蒼葉",
+          "ミズキ",
+          "ヨシエ"
+        ],
+        "locations": [
+          "Dry Juice base",
+          "Black Needle"
+        ]
+      },
+      "dm0330": {
+        "summary": "Aoba rushes to Delivery Works. Granny threw out her back, not a stroke. Aoba carries her home. They have a heartfelt conversation about childhood and Granny raising him.",
+        "characters": [
+          "蒼葉",
+          "多江",
+          "蓮",
+          "紅雀"
+        ],
+        "locations": [
+          "Delivery Works",
+          "Streets"
+        ]
+      },
+      "dm0340": {
+        "summary": "Koujaku stays with Aoba at the hospital overnight. Aoba reflects on Clear's claim about recognizing his voice. Next day he goes to work.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "ヨシエ"
+        ],
+        "locations": [
+          "Hospital"
+        ]
+      },
+      "dm0350": {
+        "summary": "Aoba comes home to find Noiz has broken into his room. Noiz reveals he was the rabbit-headed ganker and orchestrated the false delivery. He demands a rematch and threatens Ren.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "Noiz"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0350sl": {
+        "summary": "Choice: Aoba fights back or calls Noiz a child.",
+        "characters": [
+          "蒼葉",
+          "Noiz"
+        ]
+      },
+      "dm0351": {
+        "summary": "Branch A: Aoba calls Noiz a tantrum-throwing child, insists on truth. Noiz throws him down mid-sentence.",
+        "characters": [
+          "蒼葉",
+          "Noiz"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm0352": {
+        "summary": "Branch B: Aoba tries to knee Noiz, gets blocked and thrown to the floor. Noiz pins him.",
+        "characters": [
+          "蒼葉",
+          "Noiz"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm0360": {
+        "summary": "Noiz pins Aoba down and twists his arm, demanding a Rhyme fight. Aoba refuses, doesn't want to involve Ren.",
+        "characters": [
+          "蒼葉",
+          "Noiz"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm0360sl": {
+        "summary": "Choice: Aoba hears someone on the stairs or something on the roof.",
+        "characters": [
+          "蒼葉"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm0361_vs": {
+        "summary": "Branch A: Koujaku bursts in from stairs, fights Noiz. They grapple. Clear appears at the window calling 'Master!'.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "Noiz",
+          "Clear"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm0362_vs": {
+        "summary": "Branch B: Clear enters through the balcony (sheared off lock), then Koujaku bursts in. Three-way standoff with Noiz. Koujaku and Noiz nearly fight but Granny interrupts.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "Noiz",
+          "Clear"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm0370": {
+        "summary": "Granny bursts in, roars at everyone to shut up, forces all four downstairs.",
+        "characters": [
+          "蒼葉",
+          "多江",
+          "紅雀",
+          "Noiz",
+          "Clear"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm0380": {
+        "summary": "Granny serves donuts at the dining table. Noiz and Clear eat (Clear through his mask). Koujaku and Aoba talk about Mizuki acting weird. Noiz's listening cube eavesdrops. Noiz reveals he's Ruff Rabbits. Koujaku and Noiz almost fight. Granny ends it. Clear and Noiz leave. Aoba cleans up alone.",
+        "characters": [
+          "蒼葉",
+          "多江",
+          "紅雀",
+          "蓮",
+          "Noiz",
+          "Clear"
+        ],
+        "locations": [
+          "Aoba's house",
+          "Dining room"
+        ]
+      },
+      "dm0384": {
+        "summary": "Aoba notices the broken balcony door, decides to deal with it later.",
+        "characters": [
+          "蒼葉"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm0390": {
+        "summary": "Next day at Hum-Drum Junk. The three kids (Kio, Nao, Mio) attack the shop. Noiz shows up, kids charge him. Noiz catches Mio and kisses her hand. Mio calls him a 'pierced pervert' and flees with her brothers.",
+        "characters": [
+          "蒼葉",
+          "キオ",
+          "ナオ",
+          "ミオ",
+          "Noiz",
+          "Junker"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0400": {
+        "summary": "Noiz kisses Aoba on the lips after the hand-kissing incident. Aoba freaks out. Noiz casually asks him to join his Rhyme gang (Ruff Rabbits).",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "Noiz"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0400sl": {
+        "summary": "Choice: Talk Noiz down or tell him to get lost.",
+        "characters": [
+          "蒼葉",
+          "Noiz"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0401": {
+        "summary": "Branch: Aoba tries to reason with Noiz. Noiz insists he'll only talk after Aoba joins. Standoff.",
+        "characters": [
+          "蒼葉",
+          "Noiz"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0402": {
+        "summary": "Branch: Aoba tells Noiz to get lost. Noiz says he'll come back every day until Aoba agrees. Aoba compares him to a stubborn child.",
+        "characters": [
+          "蒼葉",
+          "Noiz"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0410_vs": {
+        "summary": "Noiz mentions Aoba used to be strong, belongs in Rhyme. Aoba denies it. Noiz drags Aoba outside to a Rhyme event happening in front of the shop.",
+        "characters": [
+          "蒼葉",
+          "Noiz",
+          "蓮"
+        ],
+        "locations": [
+          "Hum-Drum Junk",
+          "Alleyway"
+        ]
+      },
+      "dm0420": {
+        "summary": "Aoba and Noiz watch a Rhyme event. Noiz pressures Aoba to fight by having a Bunny Cube steal his bag. Koujaku arrives and retrieves it. Ribsteez vs Ruff Rabbits standoff. Verbal confrontation escalates to near-violence. Crowd splits between Rhyme watchers and fight spectators.",
+        "characters": [
+          "蒼葉",
+          "Noiz",
+          "紅雀",
+          "蓮",
+          "Beni",
+          "Usui",
+          "Beni-Shigure members",
+          "Ruff Rabbit members"
+        ],
+        "locations": [
+          "Alleyway",
+          "Rhyme field"
+        ]
+      },
+      "dm0420sl": {
+        "summary": "Choice: Call out to Koujaku or to Noiz.",
+        "characters": [
+          "蒼葉"
+        ],
+        "locations": [
+          "Alleyway"
+        ]
+      },
+      "dm0421": {
+        "summary": "Branch: Aoba calls to Koujaku. Koujaku says he can't let Noiz talk shit, setting a bad example.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "Beni-Shigure members"
+        ],
+        "locations": [
+          "Alleyway"
+        ]
+      },
+      "dm0422": {
+        "summary": "Branch: Aoba tells Noiz to calm down. Noiz blames Koujaku and his crew, says they need to be sent to the junk heap.",
+        "characters": [
+          "蒼葉",
+          "Noiz"
+        ],
+        "locations": [
+          "Alleyway"
+        ]
+      },
+      "dm0430_vs": {
+        "summary": "Full brawl breaks out between Ribsteez and Ruff Rabbits. Aoba gets attacked, instinctively fights back (karate chops, knee strikes). Police led by Akushima raid the alley. Koujaku grabs Aoba and they escape.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "Noiz",
+          "悪島",
+          "Police officers",
+          "Beni-Shigure members",
+          "Ruff Rabbit members"
+        ],
+        "locations": [
+          "Alleyway"
+        ]
+      },
+      "dm0440": {
+        "summary": "Aftermath: Aoba tells Koujaku about hearing a voice in his head during Rhyme and instinctively knowing how to fight. Koujaku reassures him. Aoba remembers he abandoned work, calls Mr. Haga to apologize. They head to Dry Juice territory to check on Mizuki.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "蓮",
+          "Haga"
+        ],
+        "locations": [
+          "Old Residential District",
+          "Dry Juice territory"
+        ]
+      },
+      "dm0450": {
+        "summary": "Aoba and Koujaku arrive at Dry Juice territory to find it deserted. All Dry Juice tags painted over with Morphine symbols. They find bloodstains, evidence of struggle. Mizuki is missing.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "蓮"
+        ],
+        "locations": [
+          "Dry Juice territory"
+        ]
+      },
+      "dm0460": {
+        "summary": "Virus and Trip arrive. Koujaku is hostile toward yakuza. Virus reveals area is under their protection. They didn't see the attack happen. Rib vs yakuza tension. Offer to help.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "ウイルス",
+          "トリップ"
+        ],
+        "locations": [
+          "Dry Juice territory"
+        ]
+      },
+      "dm0470": {
+        "summary": "Police raid. Trip helps them escape by charging the officers. Aoba and Koujaku split from Virus/Trip. Aoba swears to find who did this and make them pay if Mizuki is hurt.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "ウイルス",
+          "トリップ",
+          "Police officers"
+        ],
+        "locations": [
+          "Yukisagi",
+          "Business district"
+        ]
+      },
+      "dm0480": {
+        "summary": "Aoba goes to Mizuki's shop. Gets bombarded with spam emails from 'Damsel in Distress'. Downloads a mysterious game demo that auto-plays. Confused, decides it's just spam and heads home.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "Old Residential District"
+        ]
+      },
+      "dm0490": {
+        "summary": "Evening in town. Aoba is anxious after the game demo showed an old woman kidnapped by bats. Can't reach Granny by phone. Paranoia about Dry Juice destruction makes him fear the worst. Runs home frantically.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "Old Residential District"
+        ]
+      },
+      "dm0500-dm0530": {
+        "summary": "Aoba returns home to find Granny missing. Mink's men arrive and kidnap him. White Aoba takes over and fights back. Mink stops the attempted rape. Aoba regains control. Mink reveals his power - a fist that feels like a bullet.",
+        "characters": [
+          "蒼葉",
+          "Mink",
+          "Mink's men"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0540": {
+        "summary": "Mink drags Aoba through his base. Disciplines a subordinate by knocking him out cold. The room is filled with onlookers. Aoba fears he's next. Mink instead takes him away, leading to confusion among the men.",
+        "characters": [
+          "蒼葉",
+          "Mink",
+          "Mink's men"
+        ],
+        "locations": [
+          "Scratch base"
+        ]
+      },
+      "dm0550": {
+        "summary": "Mink interrogates Aoba in a private room. Confronts him about his voice power. Shows him Dry Juice members with Morphine tags - proving Morphine took Granny, not Scratch. Offers a deal: Aoba obeys Mink, gets help finding Granny.",
+        "characters": [
+          "蒼葉",
+          "Mink"
+        ],
+        "locations": [
+          "Scratch base"
+        ]
+      },
+      "dm0550sl-dm0552": {
+        "summary": "Choice: accept Mink's deal or refuse. Aoba accepts out of necessity. Mink returns his medicine. Aoba realizes he's trapped but has no other option to save Granny.",
+        "characters": [
+          "蒼葉",
+          "Mink"
+        ],
+        "locations": [
+          "Scratch base"
+        ]
+      },
+      "dm0560-dm0562": {
+        "summary": "Mink's cockatoo Allmate brings Aoba's bag. Ren is unharmed. Aoba gets missed calls from Koujaku and realizes how long he was gone.",
+        "characters": [
+          "蒼葉",
+          "Ren",
+          "トリ(Mink's Allmate)"
+        ],
+        "locations": [
+          "Scratch base"
+        ]
+      },
+      "dm0570": {
+        "summary": "Aoba calls Koujaku back. Koujaku is furious with worry. Aoba says he'll explain at Hum-Drum. Returns to reality - the nightmare is real.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Scratch base"
+        ]
+      },
+      "dm0580-dm0582": {
+        "summary": "Mink escorts Aoba back through back alleys to avoid attention. Aoba struggles to keep up. Clear finds them and greets Aoba enthusiastically.",
+        "characters": [
+          "蒼葉",
+          "Mink",
+          "Clear"
+        ],
+        "locations": [
+          "Old Residential District"
+        ]
+      },
+      "dm0590-dm0592": {
+        "summary": "Clear insists he heard Aoba's voice from the hideout. Aoba is skeptical. They reach Hum-Drum together. Awkward tension with Mink.",
+        "characters": [
+          "蒼葉",
+          "Clear",
+          "Mink"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0600": {
+        "summary": "Koujaku and Haga rush to meet Aoba. Koujaku reveals Mink is leader of Scratch (escaped convicts). Tense standoff between Koujaku and Mink. Beni and cockatoo squabble. Everyone goes inside the basement.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "Clear",
+          "Mink",
+          "Haga",
+          "Beni"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm0610": {
+        "summary": "Team assembles in Hum-Drum basement. Aoba explains Granny's kidnapping by Morphine. Koujaku distrusts Mink. Aoba convinces him to cooperate. Mink's cockatoo detects Noiz's listening cube. Mink orders Aoba to use his voice to recruit Noiz. Aoba reluctantly calls out - it works, Noiz arrives.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "Clear",
+          "Mink",
+          "Noiz"
+        ],
+        "locations": [
+          "Hum-Drum Junk basement"
+        ]
+      },
+      "dm0620": {
+        "summary": "The ragtag team plans the rescue. Noiz traces Granny to a fake dead network zone in Keisen (old garbage processing facility). Clear draws an accurate map from memory. The four argue constantly. Aoba yells at them to stop - they actually listen. Everyone sets out for Keisen.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "Clear",
+          "Mink",
+          "Noiz"
+        ],
+        "locations": [
+          "Hum-Drum Junk basement",
+          "Keisen"
+        ]
+      },
+      "dm0630": {
+        "summary": "Keisen is a ghost town. The garbage facility looms ahead. Clear hears people inside. Allmates are deactivated to avoid detection. Tense approach.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "Clear",
+          "Mink",
+          "Noiz"
+        ],
+        "locations": [
+          "Keisen garbage facility"
+        ]
+      },
+      "dm0640-dm0642": {
+        "summary": "Metal door found ajar. Plan: Koujaku, Mink, Clear, Aoba breach. Noiz handles network monitoring. Aoba checks on Noiz before entering. Noiz warns him not to screw up.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "Mink",
+          "Clear",
+          "Noiz"
+        ],
+        "locations": [
+          "Keisen garbage facility entrance"
+        ]
+      },
+      "dm0650_vs-dm0682_vs": {
+        "summary": "Team breaches the facility. Men in black (Morphine/Dry Juice) attack. They're like zombies - blank eyes, no speech, relentless. Koujaku, Mink, and Clear hold off waves. Aoba runs ahead deeper into the facility.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "Mink",
+          "Clear"
+        ],
+        "locations": [
+          "Keisen facility interior"
+        ]
+      },
+      "dm0690_vs": {
+        "summary": "Aoba bursts outside to find Granny. Mizuki appears - leader of the Morphine-Dry Juice. He's been brainwashed. Gloats about Dry Juice's rebirth. Threatens Granny with a knife. Aoba charges instinctively - triggers his power and enters Mizuki's mind through Rhyme. Sees Toue. Flashbacks to Aoba's forgotten past in Rhyme.",
+        "characters": [
+          "蒼葉",
+          "Mizuki",
+          "Tae",
+          "Toue"
+        ],
+        "locations": [
+          "Keisen facility exterior"
+        ]
+      },
+      "dm0700_scr-dm0710_scr": {
+        "summary": "Aoba enters Mizuki's inner mindscape. Sees Mizuki's shop overrun with faceless customers. Finds Mizuki's vulnerable true self. Mizuki confesses his fears about Rhyme overtaking Rib and his desperation to keep Dry Juice alive. Morphine approached him. He was lied to. His mind breaks down screaming.",
+        "characters": [
+          "蒼葉",
+          "Mizuki"
+        ],
+        "locations": [
+          "Mizuki's mind"
+        ]
+      },
+      "dm0720-dm0745": {
+        "summary": "Aoba wakes up. Granny is safe. Mizuki face down, unconscious. Team gathers. Everyone exhausted but relieved. Granny is unharmed. Aoba collapses from exhaustion.",
+        "characters": [
+          "蒼葉",
+          "Tae",
+          "紅雀",
+          "Noiz",
+          "Mink",
+          "Clear",
+          "Mizuki"
+        ],
+        "locations": [
+          "Keisen facility"
+        ]
+      },
+      "dm0770-dm0775": {
+        "summary": "Aoba has a nightmare. Can't move, can't scream. Darkness consuming him. His arm vanishes. Wakes screaming (internally). Granny tells him to take his medicine and they go home.",
+        "characters": [
+          "蒼葉",
+          "Tae"
+        ],
+        "locations": [
+          "Keisen facility",
+          "Aoba's house"
+        ]
+      },
+      "dm0780-dm0790": {
+        "summary": "Aoba wakes in his own room. The team and Granny are there. Home-cooked meal. Everyone eats together except Mink. Aoba remembers he used to play Rhyme. Wants to confront his forgotten past.",
+        "characters": [
+          "蒼葉",
+          "Ren",
+          "Tae",
+          "紅雀",
+          "Noiz",
+          "Clear",
+          "Mink"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0800-dm0810": {
+        "summary": "Granny reveals the truth: Mizuki was controlled by Morphine, who work for Toue. Granny used to work in Toue's neuroscience lab researching neuroplasticity - but Toue wanted mind control. She fled to Midorijima. Toue has been kidnapping people, including Mizuki, and reprogramming them. Aoba has Scrap - the ability to enter and manipulate minds through his voice. He accidentally destroyed Mizuki's mind by triggering a trap. Toue will host an event at Platinum Jail to test mass brainwashing. The team must stop him. Mr. Haga knows a secret path to Platinum Jail.",
+        "characters": [
+          "蒼葉",
+          "Tae",
+          "紅雀",
+          "Noiz",
+          "Mink",
+          "Clear"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0820-dm0824k1": {
+        "summary": "Team disperses for the night. Various characters head to different places. Everyone alone with their thoughts before the assault on Platinum Jail.",
+        "characters": [
+          "紅雀",
+          "Noiz",
+          "Mink",
+          "Clear"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0830-dm0836": {
+        "summary": "Private moment between Aoba and Granny. She reveals Aoba was hospitalized for Rhyme as a child - he used Scrap on a nurse and erased her memory. The headaches started after that. Granny gave him suppressant medicine. He must come to terms with his power and who he is. Aoba promises to come back safely.",
+        "characters": [
+          "蒼葉",
+          "Tae"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0840-dm0840sl": {
+        "summary": "Aoba alone in his room. Tormented by what he did to Mizuki. Can't sleep. Decides to talk to someone. Choice: seek out Koujaku, Noiz, Mink, or Clear (route selection).",
+        "characters": [
+          "蒼葉"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0841": {
+        "summary": "Koujaku route start. Aoba finds Koujaku on the stairs. Heartfelt talk about Aoba's power and Mizuki's fate. Koujaku reassures him - they'll save him. Plans to break into Platinum Jail tomorrow. Aoba feels better and goes to sleep.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0842": {
+        "summary": "Noiz route start. Aoba bumps into Noiz in the living room. Noiz asks if Aoba used his power on him and demands a rematch. Heated argument about Scrap. Noiz eventually accepts Aoba's promise to fight when ready. Noiz leaves for a walk.",
+        "characters": [
+          "蒼葉",
+          "Noiz"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0843": {
+        "summary": "Mink route start. Aoba finds Mink outside. Awkward conversation. Aoba thanks him for saving Granny. Mink warns him to keep his end of the deal - he wants Aoba's power. Mink has known about his voice for a while, heard it years ago. Leaves Aoba alone wondering what Mink truly wants.",
+        "characters": [
+          "蒼葉",
+          "Mink"
+        ],
+        "locations": [
+          "Aoba's house exterior"
+        ]
+      },
+      "dm0844": {
+        "summary": "Clear route start. Clear singing on the roof. Strange conversation about the Jellyfish Song and the old man who raised him near the garbage facility. Clear mentions Aoba's 'cool version' - the White Aoba. Promises to protect his Master forever. Sings Aoba to sleep.",
+        "characters": [
+          "蒼葉",
+          "Clear"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0845": {
+        "summary": "Ren route/end. Aoba talks to Ren about his guilt over Mizuki and his fears about his power. Ren comforts him with logic and loyalty. Aoba resolves to find out what Toue knows about him. One step at a time. Goes to sleep.",
+        "characters": [
+          "蒼葉",
+          "Ren"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm0850-dm0860": {
+        "summary": "Morning. Virus calls warning that police are coming. Akushima raids the house with a massive force on Toue's orders. Charge: terrorism. Granny, Haga, and Yoshie stay behind to hold them off. Aoba and the team escape through the back door into the alleys. Mink orders them to scatter. The group splits up.",
+        "characters": [
+          "蒼葉",
+          "Virus",
+          "Ashima",
+          "Tae",
+          "Haga",
+          "Yoshie",
+          "紅雀",
+          "Noiz",
+          "Mink",
+          "Clear"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm1010": {
+        "summary": "Clear route. Aoba and Koujaku happen to choose the same direction while fleeing from police. They run together through alleyways.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Old Residential District alleyways"
+        ]
+      },
+      "dm1030": {
+        "summary": "Clear route. Aoba and Koujaku catch their breath. Both receive the mysterious 'game' invitation. Aoba shows Koujaku the invitation map to Platinum Jail. They get a message from Haga with a map marking a secret entrance.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "蓮",
+          "Beni"
+        ],
+        "locations": [
+          "Old Residential District"
+        ]
+      },
+      "dm1050": {
+        "summary": "Clear route. Haga meets them at the secret underground passage entrance. Gives Aoba a modified stun gun. The passage was built for Platinum Jail construction material transport. They emerge before the giant white gate of Platinum Jail.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "羽賀"
+        ],
+        "locations": [
+          "Platinum Jail underground passage",
+          "Platinum Jail front gate"
+        ]
+      },
+      "dm1070": {
+        "summary": "Clear route. A giant gate opens to reveal Platinum Jail. A guide panda greets them with fireworks. Five white doors behind it. Panda spins a wheel and selects 'Flame Willow' area. Aoba's invitation authenticates as 'Platinum ID'. Koujaku gets a guest ID.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "案内パンダ",
+          "認証モニター"
+        ],
+        "locations": [
+          "Platinum Jail entrance",
+          "Flame Willow"
+        ]
+      },
+      "dm1080": {
+        "summary": "Clear route. Flame Willow area: artificial night sky with Oval Tower visible. Two women with black spider tattoos approach. Koujaku is disturbed by the spider tattoo but hides it. He leaves with the women to gather information. Aoba continues alone.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "蓮",
+          "ベニ",
+          "女Ａ",
+          "女Ｂ"
+        ],
+        "locations": [
+          "Flame Willow",
+          "Platinum Jail streets"
+        ]
+      },
+      "dm1090": {
+        "summary": "Clear route. Aoba explores Platinum Jail alone. Sees 'Special Celebration' event ads everywhere. Stops for fast food on the way. Finds their lodging at 'GLITTER' - a small older building among extravagant villas.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "Platinum Jail streets",
+          "GLITTER"
+        ]
+      },
+      "dm1100": {
+        "summary": "Clear route. Aoba explores GLITTER interior - antique furniture, fancy but strange. Eats fast food with weird meat texture. Waits for Koujaku who hasn't returned. Sends message, gets no reply. Growing frustration.",
+        "characters": [
+          "蒼葉"
+        ],
+        "locations": [
+          "GLITTER"
+        ]
+      },
+      "dm1110": {
+        "summary": "Clear route. Koujaku returns at dawn, dark expression. Aoba confronts him about where he was. Koujaku deflects, apologizes vaguely. Tension. Koujaku goes to bed. Aoba lies awake anxious and suspicious.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "GLITTER"
+        ]
+      },
+      "dm1120": {
+        "summary": "Clear route. Aoba wakes early, catches Koujaku sneaking out. Follows him through Platinum Jail streets with Ren, feeling guilty but unable to stop.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "紅雀"
+        ],
+        "locations": [
+          "Platinum Jail streets"
+        ]
+      },
+      "dm1130": {
+        "summary": "Clear route. Aoba follows Koujaku to a members-only club. Met by Ryuuhou who helps him get in past the bouncer. Mysterious and unsettling encounter.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "紅雀",
+          "竜峰",
+          "用心棒"
+        ],
+        "locations": [
+          "Platinum Jail members club"
+        ]
+      },
+      "dm1140": {
+        "summary": "Clear route. Inside the nightclub. Ryuuhou gives Aoba a membership card. Aoba gets sick from photonarcotics (light-based drug). Collapses on the dance floor hallucinating.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "竜峰"
+        ],
+        "locations": [
+          "Platinum Jail nightclub"
+        ]
+      },
+      "dm1150": {
+        "summary": "Clear route. Aoba collapses on the floor, people trample him. DESTROY voice urges violence. Aoba resists but can't move.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "女性客Ａ",
+          "男性客Ａ"
+        ],
+        "locations": [
+          "Platinum Jail nightclub"
+        ]
+      },
+      "dm1160": {
+        "summary": "Clear route. Koujaku finds Aoba. Aoba throws up on his kimono. Koujaku is surprisingly gentle, wipes his mouth, carries him out.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "ベニ",
+          "蓮",
+          "女性客Ａ",
+          "男性客Ａ"
+        ],
+        "locations": [
+          "Platinum Jail nightclub"
+        ]
+      },
+      "dm1170": {
+        "summary": "Clear route. Koujaku gives Aoba a piggyback ride home. Aoba feels guilty for suspecting him. Reflects on their friendship.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Platinum Jail streets"
+        ]
+      },
+      "dm1180": {
+        "summary": "Clear route. Back at GLITTER. Koujaku asks why Aoba was there. Aoba describes Ryuuhou, Koujaku reacts strongly. Tells Aoba to stay away from the club. Emotionally charged confrontation.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "GLITTER"
+        ]
+      },
+      "dm1190": {
+        "summary": "Clear route. Aoba sees Koujaku's tattooed back and scars. Realizes he doesn't know the real Koujaku. Confronts him again. Koujaku says he can't tell him but is trying to protect him. Aoba is hurt and frustrated.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "GLITTER"
+        ]
+      },
+      "dm1200": {
+        "summary": "Clear route flashback. Young Aoba cries alone because Granny is late. Young Koujaku finds him, comforts him, says not to give up. Childhood promise.",
+        "characters": [
+          "蒼葉（子供）",
+          "紅雀（子供）"
+        ],
+        "locations": [
+          "Old Residential District"
+        ]
+      },
+      "dm1210": {
+        "summary": "Clear route. Aoba wakes from the childhood dream. Decides to trust Koujaku despite everything. Finds Koujaku left again. Goes to search for him with Ren.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "紅雀"
+        ],
+        "locations": [
+          "GLITTER",
+          "Platinum Jail streets"
+        ]
+      },
+      "dm1220": {
+        "summary": "Clear route. Aoba searches for Koujaku near the club. Meets Ryuuhou again who offers help. Beni is spotted nearby - Koujaku must be close.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "竜峰"
+        ],
+        "locations": [
+          "Platinum Jail streets"
+        ]
+      },
+      "dm1230": {
+        "summary": "Clear route. Artificial rain in Platinum Jail. Aoba returns to GLITTER soaked. Koujaku comes back with a deadly serious expression.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "紅雀"
+        ],
+        "locations": [
+          "GLITTER"
+        ]
+      },
+      "dm1240h": {
+        "summary": "Clear route. Koujaku assaults Aoba - possessed by Ryuuhou's tattoo. Aoba's DESTROY voice urges violence. Aoba slaps him. Koujaku comes to his senses, leaves in shame.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "GLITTER",
+          "Aoba's room"
+        ]
+      },
+      "dm1250": {
+        "summary": "Clear route. Aftermath. Aoba alone, traumatized. Reflects on his Scrap power. Ren comforts him. Aoba goes out for air.",
+        "characters": [
+          "蒼葉",
+          "蓮"
+        ],
+        "locations": [
+          "GLITTER"
+        ]
+      },
+      "dm1260": {
+        "summary": "Clear route. Aoba wanders in the rain back to the club. Ryuuhou finds him, invites him to his apartment. Aoba hesitates but goes to learn about Koujaku.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "竜峰"
+        ],
+        "locations": [
+          "Platinum Jail alley",
+          "Ryuuhou's apartment"
+        ]
+      },
+      "dm1270": {
+        "summary": "Clear route. Ryuuhou's apartment/tattoo studio. He talks about his art with passion. Makes Aoba tea - drugs it. Aoba passes out. Ryuuhou reveals his goal: to tattoo Aoba and see his power.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "竜峰"
+        ],
+        "locations": [
+          "Ryuuhou's apartment"
+        ]
+      },
+      "dm1280": {
+        "summary": "Clear route. Aoba wakes drugged and paralyzed on a futon. Ryuuhou prepares his tattoo needles. Aoba can't move.",
+        "characters": [
+          "蒼葉",
+          "竜峰"
+        ],
+        "locations": [
+          "Ryuuhou's apartment"
+        ]
+      },
+      "dm1290": {
+        "summary": "Clear route. Ren brings Koujaku to rescue Aoba. Ryuuhou returns. Confrontation. Koujaku reveals his facial tattoo - Ryuuhou's work. Ryuuhou fled after Koujaku's mother died. Koujaku chases him.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "紅雀",
+          "竜峰",
+          "紅雀メンバーＡ",
+          "紅雀メンバーＢ"
+        ],
+        "locations": [
+          "Ryuuhou's apartment"
+        ]
+      },
+      "dm1300": {
+        "summary": "Clear route. Aoba uses his voice to calm Koujaku's rage. Beni-Shigure members arrive. They tracked Ryuuhou to Oval Tower. The group heads for the tower.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "紅雀",
+          "紅雀メンバーＡ",
+          "紅雀メンバーＢ"
+        ],
+        "locations": [
+          "Ryuuhou's apartment",
+          "Oval Tower vicinity"
+        ]
+      },
+      "dm1310lv": {
+        "summary": "Clear route. Warehouse meeting. Aoba and Koujaku reconcile. Koujaku reveals his yakuza past, mother's death, Ryuuhou's tattoos. They shake hands like childhood friends.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "紅雀メンバーＡ",
+          "紅雀メンバーＢ"
+        ],
+        "locations": [
+          "Oval Tower warehouse district"
+        ]
+      },
+      "dm1320": {
+        "summary": "Clear route. Beni-Shigure reports Ryuuhou entered Oval Tower. Koujaku decides to pursue. The team heads out.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "紅雀メンバーＡ",
+          "紅雀メンバーＢ"
+        ],
+        "locations": [
+          "Oval Tower"
+        ]
+      },
+      "dm1330": {
+        "summary": "Clear route. Beni-Shigure members cause a diversion. Aoba and Koujaku fight guards and break through the employee entrance of Oval Tower.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "紅雀メンバーＡ",
+          "紅雀メンバーＢ",
+          "警備Ａ",
+          "警備Ｂ",
+          "警備Ｃ"
+        ],
+        "locations": [
+          "Oval Tower employee entrance"
+        ]
+      },
+      "dm1340": {
+        "summary": "Clear route. Locked door at Oval Tower. A mysterious message 'Key to your heart' opens it automatically. Suspicious but no choice.",
+        "characters": [
+          "蒼葉",
+          "蓮",
+          "紅雀",
+          "紅雀メンバーＡ"
+        ],
+        "locations": [
+          "Oval Tower corridor"
+        ]
+      },
+      "dm1350": {
+        "summary": "Clear route. White corridor in Oval Tower. More guards attack. Aoba and Koujaku fight them off and take the elevator.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "警備Ａ",
+          "警備Ｂ"
+        ],
+        "locations": [
+          "Oval Tower corridor",
+          "Oval Tower elevator"
+        ]
+      },
+      "dm1360": {
+        "summary": "Clear route. Elevator ride. Suspicion about Beni-Shigure's intel. They reach the top floor. A massive door ahead.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Oval Tower elevator",
+          "Oval Tower top floor"
+        ]
+      },
+      "dm1370": {
+        "summary": "Clear route. Ryuuhou confrontation. He reveals Toue's involvement, the tattoo experiment, and controlling Beni-Shigure members. Koujaku's rage consumes him. He kills Ryuuhou. The tattoo takes over his body.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "竜峰",
+          "紅雀メンバーＡ",
+          "紅雀メンバーＢ"
+        ],
+        "locations": [
+          "Oval Tower top floor"
+        ]
+      },
+      "dm1380": {
+        "summary": "Clear route. After Ryuuhou's death, Koujaku loses control and attacks Aoba. Aoba uses his power to enter Koujaku's mind instead of destroying him.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "蓮"
+        ],
+        "locations": [
+          "Koujaku's mindscape"
+        ]
+      },
+      "dm1390": {
+        "summary": "Clear route. Inside Koujaku's mind. Dark tatami rooms with candles. Aoba hears a woman sobbing (Koujaku's mother). The black tattoo chases him.",
+        "characters": [
+          "蒼葉",
+          "紅雀母"
+        ],
+        "locations": [
+          "Koujaku's mindscape"
+        ]
+      },
+      "dm1400": {
+        "summary": "Clear route. Aoba runs through endless identical rooms in the mindscape, the tattoo in pursuit.",
+        "characters": [
+          "蒼葉"
+        ],
+        "locations": [
+          "Koujaku's mindscape"
+        ]
+      },
+      "dm1410": {
+        "summary": "Clear route. Aoba finds child Koujaku in the mindscape, back bleeding from tattoo. Meets Koujaku's mother. Fights the Ryuuhou apparition. Destroys it.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "紅雀母",
+          "竜峰"
+        ],
+        "locations": [
+          "Koujaku's mindscape"
+        ]
+      },
+      "dm1420": {
+        "summary": "Clear route. Flashback of Koujaku's trauma - his yakuza past, Ryuuhou's tattoo, the massacre where his mother died. Koujaku believes he killed her.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Koujaku's memories"
+        ]
+      },
+      "dm1430": {
+        "summary": "Clear route. Koujaku admits he wanted to die but couldn't because of Aoba. Aoba refuses to let him give up. Decides to destroy the tattoo with Scrap.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Koujaku's mindscape"
+        ]
+      },
+      "dm1450scr": {
+        "summary": "Clear route. Back in Koujaku's mind after Scrap. Emotional confession. They kiss. Aoba says 'It's okay' repeatedly as they embrace.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Koujaku's mindscape"
+        ]
+      },
+      "dm1460sl": {
+        "summary": "Clear route choice: \"Is this really okay?\" - Yes / Think again.",
+        "characters": [
+          "蒼葉"
+        ],
+        "locations": [
+          "Koujaku's mindscape"
+        ]
+      },
+      "dm1461": {
+        "summary": "Clear route. Aoba insists 'It's okay' but Koujaku refuses, screams. The Scrap fails.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Koujaku's mindscape"
+        ]
+      },
+      "dm1462": {
+        "summary": "Clear route BAD END. Scrap failed. Aoba's 'id' (dark side) takes over. Koujaku captured by Toue, lost his mind. Aoba's destructive personality fully surfaces, laughing manically.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Koujaku's mindscape"
+        ]
+      },
+      "dm1463ed": {
+        "summary": "Clear route BAD END. Toue took over Midorijima. Aoba is now Toue's shadow, ruling the island. Koujaku is imprisoned in Oval Tower's underground cell, feral and tattoo-consumed. Aoba visits daily for twisted sexual encounters. 'We'll be together forever.'",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Oval Tower underground cell"
+        ]
+      },
+      "dm1470scr": {
+        "summary": "Clear route GOOD END start. Aoba refuses to give up on Koujaku. Goes back into his mind. \"Don't give up, Koujaku.\"",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Koujaku's mindscape"
+        ]
+      },
+      "dm1480scr": {
+        "summary": "Clear route GOOD END. Aoba confronts Koujaku's despair in the mindscape. Argues that dying isn't the answer. Reminds him of the people who care. Koujaku's tattoo crumbles. Aoba destroys it with Scrap.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Koujaku's mindscape"
+        ]
+      },
+      "dm1490": {
+        "summary": "Clear route GOOD END. Aoba wakes in real world. The dark voice (his 'id') tries to take over. Aoba realizes Scrap is the id's power. The balance has shifted - his dark self might consume him.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Oval Tower top floor"
+        ]
+      },
+      "dm1500": {
+        "summary": "Clear route. Oval Tower collapsing. Emergency alert evacuation. Aoba's dark side tries to take over. Koujaku refuses to abandon him. 'If you lose control, I'll stop you.' They escape together.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "紅雀メンバーＡ",
+          "紅雀メンバーＢ"
+        ],
+        "locations": [
+          "Oval Tower top floor"
+        ]
+      },
+      "dm1510": {
+        "summary": "Clear route. Escape down Oval Tower stairs. Exhausting descent. Almost at ground level.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "紅雀メンバーＡ",
+          "紅雀メンバーＢ"
+        ],
+        "locations": [
+          "Oval Tower stairwell"
+        ]
+      },
+      "dm1520": {
+        "summary": "Clear route. Guards ambush at the bottom. Fight through. Koujaku uses his sword to clear a path. Explosions above. Tower collapsing.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "紅雀メンバーＡ",
+          "紅雀メンバーＢ",
+          "警備Ａ",
+          "警備Ｂ",
+          "警備Ｃ"
+        ],
+        "locations": [
+          "Oval Tower ground floor"
+        ]
+      },
+      "dm1530": {
+        "summary": "Clear route resolution/epilogue. Aftermath of Oval Tower collapse. Toue's research exposed. Midorijima recovering. Aoba's headaches gone. Koujaku returns to Hum-Drum. They plan to talk. 'I want to take my time and talk it out with him.'",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Hum-Drum Junk"
+        ]
+      },
+      "dm1540": {
+        "summary": "Clear route. Aoba and Koujaku have dinner at Aoba's house. Granny not home. Fried rice. Casual talk. Then head upstairs.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Aoba's house"
+        ]
+      },
+      "dm1550h": {
+        "summary": "Clear route H-scene. Koujaku confesses his love. Reveals he's been thinking about Aoba constantly. Confesses childhood feelings. They kiss. Relationship changes forever.",
+        "characters": [
+          "蒼葉",
+          "紅雀",
+          "蓮"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm1551h": {
+        "summary": "Clear route H-scene (continued). Foreplay. Koujaku explores Aoba's body. Hair fetish. Mutual arousal. Fingering. Emotional intensity.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm1552h": {
+        "summary": "Clear route H-scene (conclusion). Intercourse. Koujaku gets a nosebleed from excitement. Aoba laughs affectionately. 'I love you.' They climax together. Koujaku asks to cut Aoba's hair - a lifelong dream. Aoba agrees.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Aoba's room"
+        ]
+      },
+      "dm1560ed": {
+        "summary": "Clear route TRUE ENDING. Three months later. Aoba and Koujaku are a couple. Koujaku cut Aoba's hair short. Daily life together. Aoba's headaches and dark voice are gone. Koujaku promises to treasure Aoba forever. Peaceful, happy ending.",
+        "characters": [
+          "蒼葉",
+          "紅雀"
+        ],
+        "locations": [
+          "Koujaku's apartment",
+          "Hum-Drum Junk"
+        ]
+      }
     }
   },
   "consistency_notes": []
