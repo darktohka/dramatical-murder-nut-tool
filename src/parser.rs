@@ -60,18 +60,18 @@ pub fn parse_nut(data: &[u8]) -> NutFile {
 
     let nut = parse_function(data, &mut pos);
 
+    // LIAT footer + any trailing bytes
+    let mut footer = Vec::new();
     if pos + 4 <= data.len() {
         let end = read_u32(data, &mut pos);
         assert_eq!(end, LIAT_MAGIC, "Bad LIAT magic at end");
+        footer.extend_from_slice(&LIAT_MAGIC.to_le_bytes());
     }
-    // Any trailing bytes after LIAT are preserved in tail
-    let mut tail = nut.tail;
-    tail.extend_from_slice(&LIAT_MAGIC.to_le_bytes());
     if pos < data.len() {
-        tail.extend_from_slice(&data[pos..]);
+        footer.extend_from_slice(&data[pos..]);
     }
 
-    NutFile { scrp, tail, ..nut }
+    NutFile { scrp, footer, ..nut }
 }
 
 pub fn parse_function(data: &[u8], pos: &mut usize) -> NutFile {
@@ -127,9 +127,12 @@ pub fn parse_function(data: &[u8], pos: &mut usize) -> NutFile {
 
     expect_trap(data, pos);
 
-    let extra_size = counts[6] as usize * 8;
-    let extra_data = data[*pos..*pos+extra_size].to_vec();
-    *pos += extra_size;
+    let mut extra_data = Vec::with_capacity(counts[6] as usize);
+    for _ in 0..counts[6] {
+        let position = read_u32(data, pos);
+        let metadata = read_u32(data, pos);
+        extra_data.push(ExtraRecord { position, metadata });
+    }
 
     expect_trap(data, pos);
 
@@ -138,18 +141,21 @@ pub fn parse_function(data: &[u8], pos: &mut usize) -> NutFile {
         funcs.push(parse_function(data, pos));
     }
 
-    // Each function ends with 6 bytes of tail: u32 + u8 + u8
-    let t1 = read_u32(data, pos);
-    let t2 = if *pos < data.len() { let v = data[*pos]; *pos += 1; v } else { 0 };
-    let t3 = if *pos < data.len() { let v = data[*pos]; *pos += 1; v } else { 0 };
-    let mut tail = Vec::with_capacity(6);
-    tail.extend_from_slice(&t1.to_le_bytes());
-    tail.push(t2);
-    tail.push(t3);
+    // Each function ends with 6 bytes: _stacksize (u32) + _bgenerator (u8) + _varparams (u8)
+    let stacksize = read_u32(data, pos);
+    let bgenerator = if *pos < data.len() { let v = data[*pos]; *pos += 1; v != 0 } else { false };
+    let varparams = if *pos < data.len() { let v = data[*pos]; *pos += 1; v != 0 } else { false };
+
+    let tail = TailInfo {
+        stacksize,
+        bgenerator,
+        varparams,
+    };
 
     NutFile {
         scrp: ScrpHdr { version: 0, unk: 0 },
         source, name, literals, params, locals, defaults,
         instructions, lineinfos, extra_data, funcs, tail,
+        footer: Vec::new(),
     }
 }

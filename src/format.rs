@@ -16,6 +16,30 @@ pub struct ScrpHdr {
     pub unk: u16,
 }
 
+/// 6-byte tail at the end of every Squirrel FunctionProto
+///
+/// Maps to struct offsets in `DMMd_en_Steam.exe`'s SQFunctionProto:
+/// - `stacksize`  (u32 at offset 28):  maximum stack depth (locals + temporaries)
+/// - `bgenerator` (u8  at offset 32):  1 if function contains `yield`
+/// - `varparams`  (u8  at offset 33):  1 if function uses `...` variadic args
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct TailInfo {
+    pub stacksize: u32,
+    pub bgenerator: bool,
+    pub varparams: bool,
+}
+
+/// One 8-byte entry in the `extra_data` section.
+///
+/// Stored inline in the FunctionProto at struct offset 96 (`this[24]`).
+/// Each record holds an instruction-position marker and 4 bytes of metadata
+/// (likely related to local variable scopes or line/opcode info).
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct ExtraRecord {
+    pub position: u32,
+    pub metadata: u32,
+}
+
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct NutFile {
     pub scrp: ScrpHdr,
@@ -28,8 +52,10 @@ pub struct NutFile {
     pub instructions: Vec<u8>,
     pub lineinfos: Vec<u8>,
     pub funcs: Vec<NutFile>,
-    pub extra_data: Vec<u8>,
-    pub tail: Vec<u8>,
+    pub extra_data: Vec<ExtraRecord>,
+    pub tail: TailInfo,
+    /// LIAT magic + any trailing padding bytes (empty for inner funcs)
+    pub footer: Vec<u8>,
 }
 
 #[derive(Debug, Clone, Serialize, Deserialize)]
