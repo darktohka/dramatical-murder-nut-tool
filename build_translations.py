@@ -25,8 +25,8 @@ BASE_DIR = os.path.dirname(__file__)
 PROJECT_DIR = os.path.join(BASE_DIR, "..")
 
 EN_LANG_DIR = os.path.join(PROJECT_DIR, "script.npk-unpacked", "media", "script", "lang", "en")
-EN_JSON_DIR = os.path.join(PROJECT_DIR, "script.npk-unpacked", "media", "script", "lang", "en_json")
-TRANSLATED_DIR = os.path.join(PROJECT_DIR, "script.npk-unpacked", "media", "script", "lang", "en_translated")
+EN_JSON_DIR = os.path.join(BASE_DIR, "en_json")
+TRANSLATED_DIR = os.path.join(BASE_DIR, "en_translated")
 TRANSLATIONS_FILE = os.path.join(BASE_DIR, "translations_for_hungarian.json")
 APPLY_SCRIPT = os.path.join(BASE_DIR, "apply_translations.py")
 NUT_TOOL = os.path.join(BASE_DIR, "target", "release", "nut-tool")
@@ -55,6 +55,7 @@ def step_assemble():
     print("=" * 60)
     print("STEP 2/4: Reassembling JSON → .nut binaries...")
     print("=" * 60)
+    os.makedirs(TRANSLATED_DIR, exist_ok=True)
     json_files = sorted(os.listdir(TRANSLATED_DIR))
     count = 0
     errors = []

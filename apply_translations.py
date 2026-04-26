@@ -13,9 +13,9 @@ import re
 import sys
 import subprocess
 
-EN_JSON_DIR = os.path.join(os.path.dirname(__file__), "..", "script.npk-unpacked", "media", "script", "lang", "en_json")
+EN_JSON_DIR = os.path.join(os.path.dirname(__file__), "en_json")
 TRANSLATIONS_FILE = os.path.join(os.path.dirname(__file__), "translations_for_hungarian.json")
-OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "..", "script.npk-unpacked", "media", "script", "lang", "en_translated")
+OUTPUT_DIR = os.path.join(os.path.dirname(__file__), "en_translated")
 NUT_TOOL = os.path.join(os.path.dirname(__file__), "target", "release", "nut-tool")
 
 

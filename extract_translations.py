@@ -9,7 +9,7 @@ import re
 import sys
 from collections import OrderedDict
 
-EN_JSON_DIR = os.path.join(os.path.dirname(__file__), "..", "script.npk-unpacked", "media", "script", "lang", "en_json")
+EN_JSON_DIR = os.path.join(os.path.dirname(__file__), "en_json")
 OUTPUT_FILE = os.path.join(os.path.dirname(__file__), "translations_for_hungarian.json")
 
 # Known function names / non-translatable literal patterns to skip
@@ -158,6 +158,7 @@ def extract_entry(scene_name, s):
 def main():
     scenes = OrderedDict()
 
+    os.makedirs(EN_JSON_DIR, exist_ok=True)
     json_files = sorted(os.listdir(EN_JSON_DIR))
 
     for fname in json_files:
