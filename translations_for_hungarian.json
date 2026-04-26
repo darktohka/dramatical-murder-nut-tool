@@ -6952,7 +6952,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm01/3000110a01",
         "text_original": "What do you want from me? I forgot, okay?",
-        "text_translation": "De hát ez a környék tök biztonságos."
+        "text_translation": "Mit akarsz tőlem? Elfelejtettem, oké?"
       },
       {
         "type": "dialogue",
@@ -6963,7 +6963,7 @@
         "voice_class": "タエ",
         "voice_src": "voice/dm01/3000120b03",
         "text_original": "Because you overslept again. You're 23 and still completely hopeless! Are you trying to make your grandmother cry?",
-        "text_translation": "Azért, mert ez a környék! Mit csinálnál, ha valaki bejutna és megszúrna?!"
+        "text_translation": "Mert megint elaludtál. 23 éves vagy és még mindig teljesen reménytelen! Szívrohamot akarsz adni nekem?"
       },
       {
         "type": "dialogue",
@@ -6974,7 +6974,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm01/3000130a01",
         "text_original": "I said I'm sorry, didn't I?! Everyone screws up sometimes!",
-        "text_translation": "Akkor meghalnék."
+        "text_translation": "Mondtam, hogy bocsánat, nem?! Mindenki elront néha dolgokat!"
       },
       {
         "type": "dialogue",
@@ -6985,7 +6985,7 @@
         "voice_class": "タエ",
         "voice_src": "voice/dm01/3000140b03",
         "text_original": "You could get a gold medal in screwing up! How many times is it now?!",
-        "text_translation": "Mi van?!"
+        "text_translation": "Aranyérmet nyerhetnél a hibázásban! Hányszor volt már most?!"
       },
       {
         "type": "dialogue",
@@ -6996,7 +6996,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm01/3000150a01",
         "text_original": "...Six?",
-        "text_translation": "Vicc volt, Nagyi. Csak vicc."
+        "text_translation": "...Hat?"
       },
       {
         "type": "dialogue",
@@ -7007,7 +7007,7 @@
         "voice_class": "タエ",
         "voice_src": "voice/dm01/3000160b03",
         "text_original": "You are <I>completely</I> hopeless!",
-        "text_translation": "Na mindegy. Azt hiszem, ezúttal megúsztad."
+        "text_translation": "Teljesen <I>reménytelen</I> vagy!"
       },
       {
         "type": "narrative",
@@ -7015,7 +7015,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Granny is shaking with anger. The veins on her forehead are bulging.",
-        "text_translation": "Köszi, Nagyi."
+        "text_translation": "Nagyi dühében remeg. A homlokán kidagadnak az erek."
       },
       {
         "type": "narrative",
@@ -7023,7 +7023,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "This is serious. She's fainted after getting too worked up before.",
-        "text_translation": "Ja, és mit csináltál ma?"
+        "text_translation": "Ez komoly. Már elájult, mert túlizgulta magát korábban."
       },
       {
         "type": "dialogue",
@@ -7034,7 +7034,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm01/3000170a01",
         "text_original": "I get it! I get it! I'll be more careful, so stop shouting already!",
-        "text_translation": "Semmi különöset. Elmentem a szomszédhoz csevegni..."
+        "text_translation": "Értem! Értem! Óvatosabb leszek, szóval hagyd abba a kiabálást!"
       },
       {
         "type": "dialogue",
@@ -7045,7 +7045,7 @@
         "voice_class": "タエ",
         "voice_src": "voice/dm01/3000180b03",
         "text_original": "...Hmph. How many times have I heard that one? How can I rest in peace if you still can't take care of yourself?",
-        "text_translation": "Ó..."
+        "text_translation": "...Hmph. Hányszor hallottam már ezt? Hogyan leljek nyugalmat, ha még mindig nem tudsz vigyázni magadra?"
       },
       {
         "type": "narrative",
@@ -7053,7 +7053,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Granny snorts and stomps back into the kitchen.",
-        "text_translation": "Akkor csinálok vacsorát."
+        "text_translation": "Nagyi fújtat egyet és visszacsoszog a konyhába."
       },
       {
         "type": "dialogue",
@@ -7064,7 +7064,7 @@
         "voice_class": "タエ",
         "voice_src": "voice/dm01/3000190b03",
         "text_original": "You still standing there? Come in before you freeze.",
-        "text_translation": "Te mindig csak ó-zol, ha kerülni akarsz valamit! Miről van szó?!"
+        "text_translation": "Még mindig ott állsz? Gyere be, mielőtt megfagysz."
       },
       {
         "type": "narrative",
@@ -7072,7 +7072,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...She seems to have settled down for the moment.",
-        "text_translation": "Semmiről, semmiről! Már megyek is!"
+        "text_translation": "...Úgy tűnik, megnyugodott egy időre."
       },
       {
         "type": "narrative",
@@ -7080,7 +7080,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Relieved, I take off my shoes and head inside.",
-        "text_translation": "Elindulok lefelé a folyosón a szobám felé."
+        "text_translation": "Megkönnyebbülten leveszem a cipőm, és bemegyek."
       },
       {
         "type": "narrative",
@@ -7088,7 +7088,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "We might get into shouting matches like this on a daily basis, but we actually get along pretty well, all things considered.",
-        "text_translation": "Hé! Gyere vissza!"
+        "text_translation": "Lehet, hogy mindennaposak a veszekedéseink, de igazából jól kijövünk egymással. Ilyen a kapcsolatunk."
       },
       {
         "type": "narrative",
@@ -7096,7 +7096,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The fact that she can still yell like that is proof that she's healthy. I think her yelling is one of the things I'm going to miss when the time comes.",
-        "text_translation": "Hagyj békén, Nagyi!"
+        "text_translation": "Hogy még mindig ilyen erővel tud kiabálni, az a bizonyíték, hogy egészséges. Szerintem a sok kiabálásnak köszönheti."
       },
       {
         "type": "narrative",
@@ -7104,7 +7104,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I'm really grateful to her for raising me all by herself. Not that I'd ever say that to her face.",
-        "text_translation": "Beszéljük meg!"
+        "text_translation": "Nagyon hálás vagyok neki, hogy egyedül felnevelt. Nem mintha valaha is a szemébe mondanám."
       },
       {
         "type": "narrative",
@@ -7112,7 +7112,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Granny is in the kitchen, in the middle of serving up whatever she was sauteing in her frying pan.",
-        "text_translation": "Később!"
+        "text_translation": "Nagyi a konyhában van, épp tálalja, amit korábban párolt."
       },
       {
         "type": "narrative",
@@ -7120,7 +7120,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I wash my hands at the sink, grab two sets of chopsticks off the shelf, and set the table.",
-        "text_translation": "Befordulok a sarkon, és eltűnök a szobámban, mielőtt Nagyi kapcsolna."
+        "text_translation": "Kezejet mosok a mosogatónál, leveszek két evőpálcikát a polcról, és az asztalra teszem őket."
       },
       {
         "type": "narrative",
@@ -7128,7 +7128,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "You might be wondering where my parents are. They were never the type to stay in one place.\r\n<p>\r\nEven when they lived here with us, they would up and vanish for months―even years―at a time.",
-        "text_translation": "Bennünket illetőleg, a szüleim sosem voltak azok a fajták, akik egy helyben maradnak.\r\n<p>\r\nMég amikor itt laktak, is..."
+        "text_translation": "Lehet, hogy kíváncsiak vagytok, hol vannak a szüleim. Sosem voltak azok a fajták, akik egy helyben maradnak."
       },
       {
         "type": "narrative",
@@ -7136,7 +7136,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "It was always like that, even when I was little, so I eventually got used to it being just Granny and me.",
-        "text_translation": "Mindig is ilyen volt, már kiskoromban is, szóval idővel hozzászoktam, hogy csak Nagyi és én vagyunk."
+        "text_translation": "Mindig is ilyen volt, már kiskoromban is, szóval idővel hozzászoktam."
       },
       {
         "type": "narrative",
@@ -17043,7 +17043,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Those brats made a complete mess of the shop...",
-        "text_translation": "Előveszem a portörlőt a pult alól és nekilátok."
+        "text_translation": "Azok a kölykök alaposan összekutyulták a boltot..."
       },
       {
         "type": "dialogue",
@@ -17054,7 +17054,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm03/1000050a01",
         "text_original": "Aw man...",
-        "text_translation": "Egyedül... De ez jobb is. Ha a kölykök visszajönnek, nem akarok itt lenni."
+        "text_translation": "Jaj nekem..."
       },
       {
         "type": "narrative",
@@ -17062,7 +17062,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "First the kids, then some weird guy in a gas mask... Today's just one of those days.",
-        "text_translation": "Tényleg sikerült mindent tönkretenniük..."
+        "text_translation": "Először a kölykök, aztán valami fura fickó gázmaszkban... A mai nap tényleg kivett belőlem."
       },
       {
         "type": "narrative",
@@ -17070,7 +17070,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Fighting off a wave of exhaustion, I start cleaning up.",
-        "text_translation": "Miután befejeztem a rendrakást, bezárom a boltot és hazamegyek."
+        "text_translation": "Leküzdve a fáradtság hullámát, nekilátok takarítani."
       }
     ],
     "dm0320": [
@@ -52848,7 +52848,7 @@
         "voice_class": "女性客Ａ",
         "voice_src": "voice/dm11/5000030e24",
         "text_original": "Hey, are you okay?",
-        "text_translation": "Női vendég A: Hé, jól vagy?"
+        "text_translation": "Hé, jól vagy?"
       },
       {
         "type": "dialogue",
@@ -52859,7 +52859,7 @@
         "voice_class": "男性客Ａ",
         "voice_src": "voice/dm11/5000040e22",
         "text_original": "You're kinda in the way, man!",
-        "text_translation": "Férfi vendég A: Kicsit útban vagy, haver!"
+        "text_translation": "Kicsit útban vagy, haver!"
       },
       {
         "type": "dialogue",
@@ -52870,7 +52870,7 @@
         "voice_class": "女性客Ａ",
         "voice_src": "voice/dm11/5000050e24",
         "text_original": "He looks sooo dumb! Ahahahaha!",
-        "text_translation": "Női vendég A: Olyan hülyén néz ki! Ahahaha!"
+        "text_translation": "Olyan hülyén néz ki! Ahahaha!"
       },
       {
         "type": "narrative",
@@ -52938,7 +52938,7 @@
         "voice_class": "男性客Ａ",
         "voice_src": "voice/dm11/5000090e22",
         "text_original": "Hey, you deaf? Get your ass off the floor or we'll strip you naked.",
-        "text_translation": "Férfi vendég A: Hé, süket vagy? Húzd el a segged a földről, vagy meztelenre vetkőztetünk."
+        "text_translation": "Hé, süket vagy? Húzd el a segged a földről, vagy meztelenre vetkőztetünk."
       },
       {
         "type": "dialogue",
@@ -52949,7 +52949,7 @@
         "voice_class": "女性客Ａ",
         "voice_src": "voice/dm11/5000100e24",
         "text_original": "Ahahaha, what's the big deal? Just do it already! He's not gonna move.",
-        "text_translation": "Női vendég A: Ahaha, mi a nagy szám? Csak csináld! Úgyse fog megmozdulni."
+        "text_translation": "Ahaha, mi a nagy szám? Csak csináld! Úgyse fog megmozdulni."
       },
       {
         "type": "dialogue",
@@ -52960,7 +52960,7 @@
         "voice_class": "男性客Ａ",
         "voice_src": "voice/dm11/5000110e22",
         "text_original": "Hey, brooooo! You alive?",
-        "text_translation": "Férfi vendég A: Hé, testvééér! Élsz?"
+        "text_translation": "Hé, testvééér! Élsz?"
       },
       {
         "type": "narrative",
@@ -53122,7 +53122,7 @@
         "voice_class": "女性客Ａ",
         "voice_src": "voice/dm11/6000070e24",
         "text_original": "Ewww! Hey!",
-        "text_translation": "Női vendég A: Fúj! Hé!"
+        "text_translation": "Fúj! Hé!"
       },
       {
         "type": "dialogue",
@@ -53133,7 +53133,7 @@
         "voice_class": "男性客Ａ",
         "voice_src": "voice/dm11/6000080e22",
         "text_original": "He just puked!",
-        "text_translation": "Férfi vendég A: Épp most hányt!"
+        "text_translation": "Épp most hányt!"
       },
       {
         "type": "narrative",
@@ -62229,7 +62229,7 @@
         "voice_class": "紅雀メンバーＡ",
         "voice_src": "voice/dm13/0000100e47",
         "text_original": "Koujaku!",
-        "text_translation": "Beni-Shigure tag A: Koujaku!"
+        "text_translation": "Koujaku!"
       },
       {
         "type": "dialogue",
@@ -62240,7 +62240,7 @@
         "voice_class": "紅雀メンバーＢ",
         "voice_src": "voice/dm13/0000110e48",
         "text_original": "Are you alright?!",
-        "text_translation": "Beni-Shigure tag B: Jól vagytok?!"
+        "text_translation": "Jól vagytok?!"
       },
       {
         "type": "narrative",
@@ -62278,7 +62278,7 @@
         "voice_class": "紅雀メンバーＡ",
         "voice_src": "voice/dm13/0000130e47",
         "text_original": "Sorry!",
-        "text_translation": "Beni-Shigure tag A: Bocs!"
+        "text_translation": "Bocs!"
       },
       {
         "type": "dialogue",
@@ -62360,7 +62360,7 @@
         "voice_class": "紅雀メンバーＡ",
         "voice_src": "voice/dm13/0000190e47",
         "text_original": "Easy for you to say. I was scared shitless they'd make us.",
-        "text_translation": "Beni-Shigure tag A: Könnyű neked mondani. Rohadtul féltem, hogy lebukunk."
+        "text_translation": "Könnyű neked mondani. Rohadtul féltem, hogy lebukunk."
       },
       {
         "type": "dialogue",
@@ -62371,7 +62371,7 @@
         "voice_class": "紅雀メンバーＢ",
         "voice_src": "voice/dm13/0000200e48",
         "text_original": "Seriously, dude! Every time they asked for ID, I felt like my heart was gonna stop.",
-        "text_translation": "Beni-Shigure tag B: Komolyan, haver! Minden egyes igazolványkérésnél azt hittem, megáll a szívem."
+        "text_translation": "Komolyan, haver! Minden egyes igazolványkérésnél azt hittem, megáll a szívem."
       },
       {
         "type": "dialogue",
@@ -62393,7 +62393,7 @@
         "voice_class": "紅雀メンバーＡ",
         "voice_src": "voice/dm13/0000220e47",
         "text_original": "Guess so!",
-        "text_translation": "Beni-Shigure tag A: Azt hiszem!"
+        "text_translation": "Azt hiszem!"
       },
       {
         "type": "dialogue",
@@ -62456,7 +62456,7 @@
         "voice_class": "紅雀メンバーＢ",
         "voice_src": "voice/dm13/0000270e48",
         "text_original": "Wait, you mean the guy in the kimono?",
-        "text_translation": "Beni-Shigure tag B: Várj, azt a kimonós pasast keresed?"
+        "text_translation": "Várj, azt a kimonós pasast keresed?"
       },
       {
         "type": "dialogue",
@@ -62478,7 +62478,7 @@
         "voice_class": "紅雀メンバーＢ",
         "voice_src": "voice/dm13/0000290e48",
         "text_original": "Then the guys outside are already after him! I got word they saw this guy in a kimono fleeing the scene. Thought he was shady as hell, so they followed him.",
-        "text_translation": "Beni-Shigure tag B: Akkor a srácok már üldözik! Azt mondták, látták ezt a kimonós alakot elmenekülni. Gyanúsnak találták, úgyhogy követték..."
+        "text_translation": "Akkor a srácok már üldözik! Azt mondták, látták ezt a kimonós alakot elmenekülni. Gyanúsnak találták, úgyhogy követték..."
       },
       {
         "type": "dialogue",
@@ -62500,7 +62500,7 @@
         "voice_class": "紅雀メンバーＢ",
         "voice_src": "voice/dm13/0000310e48",
         "text_original": "Hehe.",
-        "text_translation": "Beni-Shigure tag B: Hehe."
+        "text_translation": "Hehe."
       },
       {
         "type": "narrative",
@@ -62519,7 +62519,7 @@
         "voice_class": "紅雀メンバーＡ",
         "voice_src": "voice/dm13/0000320e47",
         "text_original": "We should hear from them later. The rest of the guys are chilling in a warehouse. The cop gave us the code for the back entrance.",
-        "text_translation": "Beni-Shigure tag A: Később jelentkeznek. A többiek egy raktárban húzzák meg magukat. A zsaru adta a kódot a hátsó bejárathoz."
+        "text_translation": "Később jelentkeznek. A többiek egy raktárban húzzák meg magukat. A zsaru adta a kódot a hátsó bejárathoz."
       },
       {
         "type": "dialogue",
@@ -62541,7 +62541,7 @@
         "voice_class": "紅雀メンバーＡ",
         "voice_src": "voice/dm13/0000340e47",
         "text_original": "Got it, boss!",
-        "text_translation": "Beni-Shigure tag A: Értve, főnök!"
+        "text_translation": "Értve, főnök!"
       },
       {
         "type": "dialogue",
@@ -62593,7 +62593,7 @@
         "voice_class": "紅雀メンバーＢ",
         "voice_src": "voice/dm13/0000380e48",
         "text_original": "You okay? Lemme help!",
-        "text_translation": "Beni-Shigure tag B: Jól vagy? Segíthetek!"
+        "text_translation": "Jól vagy? Segíthetek!"
       },
       {
         "type": "dialogue",
@@ -62623,7 +62623,7 @@
         "voice_class": "紅雀メンバーＡ",
         "voice_src": "voice/dm13/0000400e47",
         "text_original": "I got your bag and your Allmate!",
-        "text_translation": "Beni-Shigure tag A: Elhoztam a táskád és az Allmate-od!"
+        "text_translation": "Elhoztam a táskád és az Allmate-od!"
       },
       {
         "type": "dialogue",
@@ -62645,7 +62645,7 @@
         "voice_class": "紅雀メンバーＡ",
         "voice_src": "voice/dm13/0000420e47",
         "text_original": "No problem! I love dogs!",
-        "text_translation": "Beni-Shigure tag A: Semmiség! Imádom a kutyákat!"
+        "text_translation": "Semmiség! Imádom a kutyákat!"
       },
       {
         "type": "dialogue",
@@ -62667,7 +62667,7 @@
         "voice_class": "紅雀メンバーＡ",
         "voice_src": "voice/dm13/0000440e47",
         "text_original": "Ahaha!",
-        "text_translation": "Beni-Shigure tag A: Ahaha!"
+        "text_translation": "Ahaha!"
       },
       {
         "type": "dialogue",
@@ -87582,7 +87582,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Noiz makes an indecipherable sound and continues to stroke me in silence.",
-        "text_translation": "Koujaku egy értelmezhetetlen hangot ad ki, és csendben folytatja a simogatást."
+        "text_translation": "Noiz egy értelmezhetetlen hangot ad ki, és csendben folytatja a simogatást."
       },
       {
         "type": "narrative",
@@ -87590,7 +87590,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I try stroking him a little harder, but I'm way ahead of him already.",
-        "text_translation": "Megpróbálok egy kicsit erősebben simogatni, de már messze előtte járok."
+        "text_translation": "Megpróbálom egy kicsit erősebben simogatni, de már messze előtte járok."
       },
       {
         "type": "dialogue",
@@ -87631,7 +87631,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Fuck. I'm getting close, but Noiz still looks as calm as ever.",
-        "text_translation": "Basszus. Közel vagyok, de Koujaku még mindig olyan nyugodt, mint mindig."
+        "text_translation": "Basszus. Közel vagyok, de Noiz még mindig olyan nyugodt, mint mindig."
       },
       {
         "type": "narrative",
@@ -87696,7 +87696,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I cum right into Noiz's hand.",
-        "text_translation": "Beleélvezek Koujaku kezébe."
+        "text_translation": "Beleélvezek Noiz kezébe."
       },
       {
         "type": "narrative",
@@ -120181,7 +120181,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I don't know what to do.",
-        "text_translation": "Segítek neki."
+        "text_translation": "Nem tudom, mit tegyek."
       },
       {
         "type": "string",
@@ -120197,7 +120197,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I still try to fight.",
-        "text_translation": "Nem segítek neki."
+        "text_translation": "Még mindig küzdök."
       }
     ],
     "dm3361": [
@@ -159035,7 +159035,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "We come to a street lined with extravagant villas.\r\n<p>\r\nEven here, there's something of a class system. The buildings range from palatial mansions to smaller, but still nice, houses.",
-        "text_translation": "Egy extravagáns villákkal szegélyezett utcához érkezünk."
+        "text_translation": "Egy extravagáns villákkal szegélyezett utcához érkezünk.<p>Még itt is van valamiféle osztályrendszer. Az épületek a palotaszerű kastélyoktól a kisebb, de még mindig szép házakig terjednek."
       },
       {
         "type": "narrative",
@@ -159043,7 +159043,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "We're staying in one of the latter, a small two-story building at the end of the block.",
-        "text_translation": "Még itt is van valamiféle osztályrendszer. Az épületek a palotaszerű kastélyoktól a kisebb, de még mindig szép házakig terjednek."
+        "text_translation": "Mi az utóbbiak egyikében szállunk meg, egy kis kétszintes épületben a tömb végén."
       },
       {
         "type": "narrative",
@@ -159051,7 +159051,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Compared to the other buildings, ours looks a bit older.",
-        "text_translation": "Mi az utóbbiak egyikében szállunk meg, egy kétemeletes épületben a tömb végén."
+        "text_translation": "A többi épülethez képest a miénk egy kicsit öregebbnek tűnik."
       },
       {
         "type": "narrative",
@@ -159059,7 +159059,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "There's a plate with the word \"GLITTER\" above the door.",
-        "text_translation": "A többi épülethez képest a miénk egy kicsit öregebbnek tűnik."
+        "text_translation": "Egy tábla a \"GLITTER\" felirattal az ajtó felett."
       },
       {
         "type": "narrative",
@@ -159067,7 +159067,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The neighboring building has a different word above its door, so I assume that must be its name.",
-        "text_translation": "Egy tábla a \"GLITTER\" felirattal az ajtó felett."
+        "text_translation": "A szomszédos épület felett más szó szerepel, úgyhogy feltételezem, ez a neve."
       },
       {
         "type": "narrative",
@@ -159075,7 +159075,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I hold my Coil up to the screen next to the door and turn the old-fashioned doorknob.",
-        "text_translation": "A szomszédos épület felett más szó szerepel, úgyhogy feltételezem, ez a neve."
+        "text_translation": "A Coil-omat az ajtó melletti képernyőhöz tartom, és elfordítom a régi vajúró kilincset."
       },
       {
         "type": "dialogue",
@@ -159086,7 +159086,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm50/9000010a01",
         "text_original": "Wow...",
-        "text_translation": "A Coil-omat az ajtó melletti képernyőhöz tartom, és elfordítom a régi vajúró kilincset."
+        "text_translation": "Hűha..."
       },
       {
         "type": "narrative",
@@ -159094,7 +159094,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "When I step inside, my eyes go wide.",
-        "text_translation": "Hűha..."
+        "text_translation": "Ahogy belépek, tágra nyílik a szemem."
       },
       {
         "type": "narrative",
@@ -159102,7 +159102,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The interior is even more old-fashioned than I expected from the outside... Maybe \"classic\" is a better word.",
-        "text_translation": "Ahogy belépek, tágra nyílik a szemem."
+        "text_translation": "A belső tér még régimódibb, mint amire számítottam kívülről... Lehet, hogy a \"klasszikus\" jobb szó rá."
       },
       {
         "type": "narrative",
@@ -159110,7 +159110,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Most of the furniture is made of wood, a sharp contrast to the pure white world outside.",
-        "text_translation": "A belső tér még régimódibb, mint amire számítottam kívülről... Lehet, hogy a \"klasszikus\" jobb szó."
+        "text_translation": "A bútorok nagy része fából készült, éles kontrasztban a kinti fehér világgal."
       },
       {
         "type": "narrative",
@@ -159118,7 +159118,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "There's a staircase in the back. After giving the first floor a once-over, I decide to check out the second floor.",
-        "text_translation": "A bútorok nagy része fából készült, éles kontrasztban a kint fehér világgal."
+        "text_translation": "Hátul egy lépcső található. Miután szemügyre vettem a földszintet, úgy döntök, megnézem az első emeletet."
       },
       {
         "type": "narrative",
@@ -159126,7 +159126,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "At the top of the stairs, I find a nice den. It even has a small bar counter.",
-        "text_translation": "Hátul egy lépcső található. Miután szemügyre vettem a földszintet, úgy döntök, megnézem az emeletet."
+        "text_translation": "A lépcső tetején egy szép kis szobát találok. Még egy bárpult is van benne."
       },
       {
         "type": "narrative",
@@ -159134,7 +159134,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Next to it is a hallway lined with doors. I check out one of the rooms.",
-        "text_translation": "A lépcső tetején egy szép kis szobát találok. Még egy bárpult is van benne."
+        "text_translation": "Mellette egy ajtókkal szegélyezett folyosó. Megnézek egy szobát."
       }
     ],
     "dm5100": [
@@ -161748,7 +161748,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Some guests are dancing right along with them, while others are huddled together, embracing. It's even more over the top than it looked on TV.",
-        "text_translation": "A főutcán sétálok az Oval Tower felé."
+        "text_translation": "Néhány vendég velük táncol, mások összebújva ölelkeznek. Mintha teljesen elfeledkeztek volna arról, hogy ez egy börtön megnyitója."
       },
       {
         "type": "narrative",
@@ -161756,7 +161756,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The streets get more crowded the closer I get to the tower.",
-        "text_translation": "A torony a város közepén áll, magasan az összes többi épület fölé."
+        "text_translation": "Minél közelebb érek a toronyhoz, annál zsúfoltabbak az utcák."
       },
       {
         "type": "narrative",
@@ -161764,7 +161764,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "By the time we reach the plaza, it's almost impossible to move.",
-        "text_translation": "Nagyobb, mint gondoltam. Sokkal nagyobb."
+        "text_translation": "Mire elérjük a teret, szinte lehetetlen mozogni."
       },
       {
         "type": "dialogue",
@@ -161775,7 +161775,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/0000010a01",
         "text_original": "Well, fuck...",
-        "text_translation": "Az emberek tömege az utcán. Mindenki ugyanabba az irányba megy."
+        "text_translation": "Hát a francba..."
       },
       {
         "type": "dialogue",
@@ -161786,7 +161786,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/0000020a01",
         "text_original": "Woah!",
-        "text_translation": "Mindenki izgatottnak tűnik. Alig várják az eseményt."
+        "text_translation": "Hűha!"
       },
       {
         "type": "dialogue",
@@ -161797,7 +161797,7 @@
         "voice_class": "男性客Ｂ",
         "voice_src": "voice/dm52/0000030e23",
         "text_original": "Hurray for Platinum Jail!!!",
-        "text_translation": "Bármerre nézek, mosolygó arcokat látok."
+        "text_translation": "Éljen a Platinum Jail!!!"
       },
       {
         "type": "narrative",
@@ -161805,7 +161805,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Someone bumps into me from behind, and then some guy I've never met pulls me into a hug.",
-        "text_translation": "Olyan, mintha egy álomvilágban lennék."
+        "text_translation": "Valaki hátulról belém ütközik, aztán egy srác, akit sosem láttam, magához ölel."
       },
       {
         "type": "dialogue",
@@ -161816,7 +161816,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/0000040a01",
         "text_original": "Let me go...!",
-        "text_translation": "De nem szabad elfelejtenem, hogy ez nem álom. Ez a valóság."
+        "text_translation": "Engedj el...!"
       },
       {
         "type": "dialogue",
@@ -161827,7 +161827,7 @@
         "voice_class": "男性客Ｂ",
         "voice_src": "voice/dm52/0000050e23",
         "text_original": "Ahaha, isn't Toue the best?!",
-        "text_translation": "Ahol Toue mindenkit irányít."
+        "text_translation": "Ahaha, Toue a legjobb, nem?!"
       },
       {
         "type": "narrative",
@@ -161835,7 +161835,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I peel him off me and escape.",
-        "text_translation": "Nem hagyhatom, hogy ez folytatódjon."
+        "text_translation": "Letépem magamról és elmenekülök."
       },
       {
         "type": "dialogue",
@@ -161846,7 +161846,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/0000060a01",
         "text_original": "What the hell? Was he drunk?",
-        "text_translation": "Meg kell állítanom."
+        "text_translation": "Mi a franc volt? Részeg volt?"
       },
       {
         "type": "narrative",
@@ -161854,7 +161854,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Not a moment later...",
-        "text_translation": "Ahogy közeledek a toronyhoz, a tömeg egyre sűrűbb lesz."
+        "text_translation": "Egy pillanattal később..."
       },
       {
         "type": "dialogue",
@@ -161865,7 +161865,7 @@
         "voice_class": "女性客Ｂ",
         "voice_src": "voice/dm52/0000070e25",
         "text_original": "Mr. Toue is the best!",
-        "text_translation": "Az emberek egymáshoz préselődnek, alig van hely."
+        "text_translation": "Toue úr a legjobb!"
       },
       {
         "type": "dialogue",
@@ -161876,7 +161876,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/0000080a01",
         "text_original": "H-Hey!",
-        "text_translation": "De utat török magamnak."
+        "text_translation": "H-Hé!"
       },
       {
         "type": "narrative",
@@ -161884,7 +161884,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "This time, a woman tries to grab me. I push through the crowd to get away.",
-        "text_translation": "Mennem kell tovább."
+        "text_translation": "Ezúttal egy nő próbál megragadni. Átverekedem magam a tömegen, hogy elmeneküljek."
       },
       {
         "type": "dialogue",
@@ -161895,7 +161895,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/0000090a01",
         "text_original": "Ow...!",
-        "text_translation": "Ren a táskámban van. Néha kidugja a fejét, hogy körülnézzen."
+        "text_translation": "Au...!"
       },
       {
         "type": "narrative",
@@ -161903,7 +161903,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "This was a bad idea. No way I'm making it through this crowd.",
-        "text_translation": "Jól vagy?"
+        "text_translation": "Rossz ötlet volt. Esélytelen, hogy átverekedjem magam ezen a tömegen."
       },
       {
         "type": "narrative",
@@ -161911,7 +161911,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "And to make matters worse, while I'm struggling, everyone around me is having the time of their life.",
-        "text_translation": "Igen."
+        "text_translation": "És ami még rosszabb, amíg küzdök, körülöttem mindenki élete legjobb napját éli."
       },
       {
         "type": "narrative",
@@ -161919,7 +161919,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Something about it is really... unsettling.",
-        "text_translation": "Nehéz lehet bent."
+        "text_translation": "Valami ebben az egészben nagyon... nyugtalanító."
       },
       {
         "type": "narrative",
@@ -161927,7 +161927,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Just then, the big screens dotting the plaza fill with static.",
-        "text_translation": "Nem panaszkodom."
+        "text_translation": "Ekkor a teret borító hatalmas kivetítők tele lesznek statikus zajjal."
       },
       {
         "type": "narrative",
@@ -161935,7 +161935,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "When it clears, I see a feed of the plaza. A jubilant roar goes up from the crowd.",
-        "text_translation": "Jó. Ha bármi baj van, szólj."
+        "text_translation": "Amikor kitisztul, a tér képét látom. Ujjongó üdvrivalgás tör fel a tömegből."
       },
       {
         "type": "narrative",
@@ -161943,7 +161943,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...It's time.",
-        "text_translation": "Értem."
+        "text_translation": "...Itt az idő."
       },
       {
         "type": "narrative",
@@ -161951,7 +161951,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Shouts and applause thunder in my ears as a man steps out onto the tower's balcony.",
-        "text_translation": "Végre elérem a teret a torony előtt."
+        "text_translation": "Kiáltások és taps mennydörög a fülemben, ahogy egy férfi kilép a torony erkélyére."
       },
       {
         "type": "narrative",
@@ -161959,7 +161959,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The screens switch to a closeup. Toue is standing there, flanked by two guards.",
-        "text_translation": "Hatalmas tömeg gyűlt össze. Legalább ezer ember."
+        "text_translation": "A képernyők ráközelítenek. Toue áll ott, két őr kíséretében."
       },
       {
         "type": "narrative",
@@ -161967,7 +161967,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Another man stands a few steps behind him. His head is lowered, so I can't see his face.",
-        "text_translation": "A színpad a torony bejárata előtt van."
+        "text_translation": "Egy másik férfi áll pár lépéssel mögötte. Lehajtott fejjel, nem látom az arcát."
       },
       {
         "type": "dialogue",
@@ -161978,7 +161978,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/0000110b02",
         "text_original": "...My friends.",
-        "text_translation": "A színpad fölött hatalmas kivetítők lógnak."
+        "text_translation": "...Barátaim."
       },
       {
         "type": "narrative",
@@ -161986,7 +161986,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Instantly, the roaring crowd falls silent.",
-        "text_translation": "Még sosem láttam ekkora tömeget."
+        "text_translation": "A tomboló tömeg azonnal elcsendesedik."
       },
       {
         "type": "narrative",
@@ -161994,7 +161994,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Everyone is hanging on Toue's next words.",
-        "text_translation": "Az emberek izgatottan beszélgetnek."
+        "text_translation": "Mindenki Toue következő szavaira vár."
       },
       {
         "type": "narrative",
@@ -162002,7 +162002,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "He sweeps his gaze over the crowd, his smile calm, indulgent.",
-        "text_translation": "A légkör ünnepélyes, de valahogy nyugtalanító is."
+        "text_translation": "Végigsöpör tekintetével a tömegen, mosolya nyugodt, elnéző."
       },
       {
         "type": "dialogue",
@@ -162013,7 +162013,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/0000130b02",
         "text_original": "Time flies, doesn't it? Ten years have passed since Platinum Jail opened its doors.",
-        "text_translation": "Valami nincs rendben."
+        "text_translation": "Repül az idő, ugye? Tíz év telt el azóta, hogy a Platinum Jail kinyitotta kapuit."
       },
       {
         "type": "dialogue",
@@ -162024,7 +162024,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/0000140b02",
         "text_original": "Indeed, time stops for no man. But that is precisely why I sought to create a paradise where you might all be happy for the time you have.",
-        "text_translation": "Tudnom kell, mit tervez Toue."
+        "text_translation": "Valóban, az idő senkit sem vár. De pont ezért igyekeztem megteremteni egy paradicsomot, ahol elfelejthetitek az idő múlását."
       },
       {
         "type": "dialogue",
@@ -162035,7 +162035,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/0000150b02",
         "text_original": "But what is happiness, exactly? That question is never far from my mind. Happiness is not something that everyone can obtain with ease.",
-        "text_translation": "Ren, készen állsz?"
+        "text_translation": "De mi is a boldogság pontosan? Ez a kérdés sosem hagy nyugodni. A boldogság nem valami, amit kívülről megszerezhetsz. Belülről fakad."
       },
       {
         "type": "dialogue",
@@ -162046,7 +162046,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/0000160b02",
         "text_original": "Naturally, the path to happiness is different for each individual, but this is what I believe:",
-        "text_translation": "Igen."
+        "text_translation": "Természetesen a boldogság útja mindenki számára más, de én ezt hiszem:"
       },
       {
         "type": "dialogue",
@@ -162057,7 +162057,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/0000170b02",
         "text_original": "Happiness is the freedom to laugh from the bottom of your heart, to know joy and forgiveness, and to feel safe and secure.",
-        "text_translation": "Jó. Akkor menjünk."
+        "text_translation": "A boldogság a szabadság, hogy szívből nevethess, ismerd az örömöt és a megbocsátást, és hogy szerethess anélkül, hogy fájdalommal fizetnél érte."
       },
       {
         "type": "dialogue",
@@ -162068,7 +162068,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/0000180b02",
         "text_original": "Should all people come to know this freedom, strife shall vanish from the face of the earth.",
-        "text_translation": "Benyomulok a tömegbe."
+        "text_translation": "Ha minden ember megismerné ezt a szabadságot, a viszály eltűnne a föld színéről."
       },
       {
         "type": "dialogue",
@@ -162079,7 +162079,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/0000190b02",
         "text_original": "It is said that pain nourishes the soul. Perhaps that is true. But do you not find that anger, sorrow, and suffering take up more of your lives than joy?",
-        "text_translation": "Az emberek mellettem beszélgetnek, nevetgélnek."
+        "text_translation": "Azt mondják, a fájdalom táplálja a lelket. Talán igaz. De nem találjátok úgy, hogy a harag, a bánat és a szenvedés már így is túl nagy helyet foglal az életetekben?"
       },
       {
         "type": "dialogue",
@@ -162090,7 +162090,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/0000200b02",
         "text_original": "While you are here, I want you to forget all your pain, all your suffering, and give yourselves over to pure joy.",
-        "text_translation": "Fogalmuk sincs, mi történik valójában."
+        "text_translation": "Amíg itt vagytok, szeretném, ha elfelejtenétek minden fájdalmatokat, minden szenvedéseteket, és átadnátok magatokat az örömnek."
       },
       {
         "type": "dialogue",
@@ -162101,7 +162101,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/0000210b02",
         "text_original": "I want this place to become a second home to you all. That is my wish.",
-        "text_translation": "Nem tudják, hogy Toue irányítja őket."
+        "text_translation": "Azt akarom, hogy ez a hely a második otthonotokká váljon. Ez a kívánságom."
       },
       {
         "type": "dialogue",
@@ -162112,7 +162112,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/0000220b02",
         "text_original": "For all of you to know happiness.",
-        "text_translation": "De én tudom. És meg fogom állítani."
+        "text_translation": "Hogy mindannyian megismerjétek a boldogságot."
       },
       {
         "type": "narrative",
@@ -162120,7 +162120,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "With a hand to his heart, Toue solemnly bows his head.",
-        "text_translation": "A tömeg morajlani kezd."
+        "text_translation": "Toue szívéhez emeli a kezét, és ünnepélyesen meghajtja a fejét."
       },
       {
         "type": "narrative",
@@ -162128,7 +162128,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "After a brief silence, the crowd bursts into thunderous applause.",
-        "text_translation": "Valaki a színpadra lép."
+        "text_translation": "Egy rövid csend után a tömeg mennydörgő tapsban tör ki."
       },
       {
         "type": "narrative",
@@ -162136,7 +162136,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Everyone is clapping their hands, shouting Toue's name, whistling and screaming.",
-        "text_translation": "Toue."
+        "text_translation": "Mindenki tapsol, Toue nevét kiabálja, fütyül és sikítozik."
       },
       {
         "type": "narrative",
@@ -162144,7 +162144,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Even I join in, thinking it safest to play along.",
-        "text_translation": "Ott van."
+        "text_translation": "Még én is beállok, azt gondolva, a legbiztonságosabb együtt játszani."
       },
       {
         "type": "narrative",
@@ -162152,7 +162152,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Honestly, though? It feels like a cult or something.",
-        "text_translation": "A szívem hevesen ver."
+        "text_translation": "De őszintén? Olyan, mint egy szekta vagy valami."
       },
       {
         "type": "narrative",
@@ -162160,7 +162160,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "After basking in the crowd's adulation for a time, Toue again motions for silence.",
-        "text_translation": "Most jön az igazi kezdet."
+        "text_translation": "Miután egy ideig élvezi a tömeg imádatát, Toue újra csendre int."
       }
     ],
     "dm5210": [
@@ -162173,7 +162173,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/1000020b02",
         "text_original": "But before tomorrow arrives, I would like to give you all a taste of happiness unlike any you've ever experienced. ...If you please.",
-        "text_translation": "De mielőtt eljön a holnap, szeretnék nektek egy ízelítőt adni a boldogságból, amilyet még sosem tapasztaltatok. ...Ha szabad."
+        "text_translation": "De mielőtt eljön a holnap, szeretnék nektek egy ízelítőt adni a boldogságból, amilyet még sosem tapasztaltatok. ...Kérem."
       },
       {
         "type": "narrative",
@@ -162192,7 +162192,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/1000030b02",
         "text_original": "This is Sei. He's like a son to me. I wouldn't be the man I am today if not for him.",
-        "text_translation": "De mielőtt eljön a holnap, szeretnék ízelítőt adni nektek a boldogságból, amit a jövő tartogat."
+        "text_translation": "Ő itt Sei. Olyan, mint a fiam. Nem lennék az, aki ma vagyok, ha nincs ő."
       },
       {
         "type": "dialogue",
@@ -162203,7 +162203,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/1000040b02",
         "text_original": "This Celebration is also my way of introducing him to you.",
-        "text_translation": "A tömeg üdvrivalgásban tör ki."
+        "text_translation": "Ez az Ünnep egyben a bemutatása is nektek."
       },
       {
         "type": "dialogue",
@@ -162214,7 +162214,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/1000050b02",
         "text_original": "He gives me hope. He is an emissary of joy. So I ask you to welcome him, and give him your blessing.",
-        "text_translation": "Toue mosolyog, élvezi a figyelmet."
+        "text_translation": "Reményt ad nekem. Az öröm követe. Kérem, fogadjátok szeretettel, és áldjátok meg."
       },
       {
         "type": "narrative",
@@ -162222,7 +162222,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "A murmur ripples through the crowd as they turn their eyes on the young man named Sei.",
-        "text_translation": "De a szemei hidegek. Számítóak."
+        "text_translation": "Moraj fut át a tömegen, ahogy a fiatalemberre, Seire emelik a tekintetüket."
       },
       {
         "type": "narrative",
@@ -162230,7 +162230,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The cameras, too, focus on him. Slowly, he lifts his face.",
-        "text_translation": "Tudom, hogy nem érdekli őt az emberek boldogsága."
+        "text_translation": "A kamerák is rá fókuszálnak. Lassan felemeli az arcát."
       },
       {
         "type": "dialogue",
@@ -162241,7 +162241,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/1000060a01",
         "text_original": "...!",
-        "text_translation": "Csak a hatalom kell neki."
+        "text_translation": "...!"
       },
       {
         "type": "narrative",
@@ -162249,7 +162249,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "That's the guy I saw in the alley!",
-        "text_translation": "És ezt senki más nem látja át."
+        "text_translation": "Ő az a fickó, akit a sikátorban láttam!"
       },
       {
         "type": "dialogue",
@@ -162260,7 +162260,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/1000070a01",
         "text_original": "...Ugh.",
-        "text_translation": "Kivéve engem."
+        "text_translation": "...Ugh."
       },
       {
         "type": "narrative",
@@ -162268,7 +162268,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Like last time, electricity shoots through my body.",
-        "text_translation": "De hogyan állíthatom meg egyedül?"
+        "text_translation": "Mint legutóbb, elektromosság cikázik át a testemen."
       },
       {
         "type": "narrative",
@@ -162276,7 +162276,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "But this time, I can't tear my eyes away.",
-        "text_translation": "Szükségem van a segítségre."
+        "text_translation": "De ezúttal nem tudom elszakítani a tekintetem."
       },
       {
         "type": "narrative",
@@ -162284,7 +162284,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Those eyes, blinking inside my skull...",
-        "text_translation": "Haga úr... mindenki..."
+        "text_translation": "Azok a szemek, pislogva a koponyámban..."
       },
       {
         "type": "narrative",
@@ -162292,7 +162292,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "He's inside me...",
-        "text_translation": "Bízom bennük, hogy kitalálnak valamit."
+        "text_translation": "Bent van bennem..."
       },
       {
         "type": "narrative",
@@ -162300,7 +162300,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Staring deep...",
-        "text_translation": "Addig is folytatnom kell a tervemet."
+        "text_translation": "Mélyre néz..."
       },
       {
         "type": "narrative",
@@ -162308,7 +162308,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...deep...",
-        "text_translation": "Toue tovább beszél."
+        "text_translation": "...mélyre..."
       },
       {
         "type": "narrative",
@@ -162316,7 +162316,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "......",
-        "text_translation": "A szavai simák, meggyőzőek."
+        "text_translation": "......"
       },
       {
         "type": "dialogue",
@@ -162327,7 +162327,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/1000080a01",
         "text_original": "Ow...!",
-        "text_translation": "Majdnem elhiszem, amit mond."
+        "text_translation": "Au...!"
       },
       {
         "type": "narrative",
@@ -162335,7 +162335,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "A sharp pain in my skull snaps me out of it. It feels like waking from a dream.",
-        "text_translation": "De nem dőlhetek be neki."
+        "text_translation": "Egy éles fájdalom a koponyámban kiránt belőle. Olyan érzés, mint álomból ébredni."
       },
       {
         "type": "dialogue",
@@ -162346,7 +162346,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/1000090a01",
         "text_original": "Ouch...",
-        "text_translation": "Látom, mi áll a szavai mögött."
+        "text_translation": "Aú..."
       },
       {
         "type": "narrative",
@@ -162354,7 +162354,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What the hell was that?",
-        "text_translation": "Egy ürességet."
+        "text_translation": "Mi a franc volt ez?"
       },
       {
         "type": "dialogue",
@@ -162365,7 +162365,7 @@
         "voice_class": "男性客Ｂ",
         "voice_src": "voice/dm52/1000100e23",
         "text_original": "Ahh... He's so amazing...",
-        "text_translation": "Toue egy szörnyeteg, aki emberi álarcot visel."
+        "text_translation": "Áh... Olyan csodálatos..."
       },
       {
         "type": "dialogue",
@@ -162376,7 +162376,7 @@
         "voice_class": "女性客Ｂ",
         "voice_src": "voice/dm52/1000110e25",
         "text_original": "Sei...",
-        "text_translation": "És le kell rántanom róla azt az álarcot."
+        "text_translation": "Sei..."
       },
       {
         "type": "dialogue",
@@ -162387,7 +162387,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/1000120a01",
         "text_original": "......",
-        "text_translation": "A tömeg ismét éljenez."
+        "text_translation": "......"
       },
       {
         "type": "narrative",
@@ -162395,7 +162395,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Everyone is staring at his face on the screens. Where before there was raucous cheering, now the crowd seems entranced.",
-        "text_translation": "Toue befejezi a beszédét."
+        "text_translation": "Mindenki az arcát bámulja a képernyőkön. Ahol korábban hangos éljenzés volt, most a tömeg elbűvöltnek tűnik."
       },
       {
         "type": "narrative",
@@ -162403,7 +162403,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "On the screen, Sei blinks slowly.",
-        "text_translation": "Azt mondja, a holnapi nap lesz a nagy nap."
+        "text_translation": "A képernyőn Sei lassan pislog."
       },
       {
         "type": "narrative",
@@ -162411,7 +162411,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What...",
-        "text_translation": "A Szertartás napja."
+        "text_translation": "Mi..."
       },
       {
         "type": "narrative",
@@ -162419,7 +162419,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What the hell is happening?",
-        "text_translation": "Nem tudom, mit tervez, de borzalmas lehet."
+        "text_translation": "Mi a fene történik?"
       },
       {
         "type": "dialogue",
@@ -162430,7 +162430,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/1000130b02",
         "text_original": "Thank you. I know Sei appreciates your warm welcome.",
-        "text_translation": "Meg kell tudnom."
+        "text_translation": "Köszönöm. Tudom, hogy Sei értékeli a meleg fogadtatást."
       },
       {
         "type": "dialogue",
@@ -162441,7 +162441,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/1000140b02",
         "text_original": "I think I would like the entire island, not just Platinum Jail, to enjoy the main event tomorrow. On that note...",
-        "text_translation": "Ren halkan megérinti a kezem."
+        "text_translation": "Azt szeretném, ha holnap az egész sziget, ne csak a Platinum Jail, élvezhetné a fő eseményt. Ennek jegyében..."
       }
     ],
     "dm5220": [
@@ -162462,7 +162462,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/2000010a01",
         "text_original": "Hey...",
-        "text_translation": "A képernyőkön hirtelen megváltozik a kép."
+        "text_translation": "Hé..."
       },
       {
         "type": "narrative",
@@ -162470,7 +162470,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "That's... the Old Residential District?!",
-        "text_translation": "Hé..."
+        "text_translation": "Az... a Régi Lakónegyed?!"
       },
       {
         "type": "dialogue",
@@ -162481,7 +162481,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/2000030b02",
         "text_original": "Matters were tense between us for a time, but now, little by little, the islanders are coming around.",
-        "text_translation": "Az... a Régi Lakónegyed?!"
+        "text_translation": "Köztünk egy ideig feszült volt a viszony, de most, apránként, a szigetlakók kezdenek megnyílni a nézeteim előtt."
       },
       {
         "type": "dialogue",
@@ -162492,7 +162492,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/2000040b02",
         "text_original": "This event is being broadcasted to the Old Residential District, so that they may enjoy it as well. Please, observe.",
-        "text_translation": "Köztünk egy ideig feszült volt a viszony, de most, apránként, a szigetlakók kezdenek megnyílni."
+        "text_translation": "Ezt az eseményt közvetítjük a Régi Lakónegyedbe is, hogy ők is élvezhessék. Kérem, figyeljék a képernyőket."
       },
       {
         "type": "narrative",
@@ -162500,7 +162500,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Exuberant shouts and applause rise from the crowd.",
-        "text_translation": "Ezt az eseményt közvetítjük a Régi Lakónegyedbe is, hogy ők is élvezhessék. Kérem, figyeljék."
+        "text_translation": "Ujjongó kiáltások és taps tör elő a tömegből."
       },
       {
         "type": "narrative",
@@ -162508,7 +162508,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I stare open-mouthed at the screens, my headache forgotten.",
-        "text_translation": "Ujjongó kiáltások és taps tör elő a tömegből."
+        "text_translation": "Tátott szájjal bámulom a képernyőket, a fejfájásomat elfelejtve."
       },
       {
         "type": "narrative",
@@ -162516,7 +162516,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Those are the streets of my home. I know them like the back of my hand.",
-        "text_translation": "Tátott szájjal bámulom a képernyőket, a fejfájásomat elfelejtve."
+        "text_translation": "Azok az utcák az otthonom. Ismerem őket, mint a tenyeremet."
       },
       {
         "type": "narrative",
@@ -162524,7 +162524,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "But now... I hardly recognize them.",
-        "text_translation": "Azok az utcák az otthonom. Ismerem őket, mint a tenyeremet."
+        "text_translation": "De most... alig ismerek rájuk."
       },
       {
         "type": "narrative",
@@ -162532,7 +162532,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Everyone is standing still, staring at the closest screen―entranced, just like the people here were.",
-        "text_translation": "De most... alig ismerek rájuk."
+        "text_translation": "Mindenki mozdulatlanul áll, a legközelebbi képernyőt bámulva – elbűvölten, akárcsak az itteni emberek."
       },
       {
         "type": "dialogue",
@@ -162543,7 +162543,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/2000050a01",
         "text_original": "...No way.",
-        "text_translation": "Mindenki mozdulatlanul áll, a legközelebbi képernyőt bámulva, elbűvölten, akárcsak az itteni emberek."
+        "text_translation": "...Lehetetlen."
       },
       {
         "type": "narrative",
@@ -162551,7 +162551,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Toue claimed that they were \"coming around\" to his vision.",
-        "text_translation": "...Lehetetlen."
+        "text_translation": "Toue azt állította, hogy kezdenek megnyílni a látomása felé."
       },
       {
         "type": "narrative",
@@ -162559,7 +162559,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "But that was a lie. Almost nobody back home was on Toue's side. There's no way it could change this fast.",
-        "text_translation": "Toue azt állította, hogy kezdenek megnyílni a látomása felé."
+        "text_translation": "De ez hazugság volt. Otthon szinte senki sem volt Toue oldalán. Lehetetlen, hogy ilyen gyorsan megváltozott volna."
       },
       {
         "type": "narrative",
@@ -162567,7 +162567,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I feel numb, like I'm watching a bad comedy sketch.",
-        "text_translation": "De ez hazugság volt. Otthon szinte senki sem volt Toue oldalán. Lehetetlen, hogy ilyen gyorsan megváltozzon."
+        "text_translation": "Dermedten érzem magam, mintha egy rossz vígjátékot néznék."
       },
       {
         "type": "narrative",
@@ -162575,7 +162575,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "That blank look on everyone's faces...",
-        "text_translation": "Zombiként érzem magam, mintha egy rossz vígjátékot néznék."
+        "text_translation": "Az az üres tekintet mindenki arcán..."
       },
       {
         "type": "narrative",
@@ -162583,7 +162583,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "It reminds me of Mizuki when he was being controlled by Morphine.",
-        "text_translation": "Az az üres tekintet mindenki arcán..."
+        "text_translation": "Arra emlékeztet, amikor Mizukit irányította a Morphine."
       },
       {
         "type": "dialogue",
@@ -162594,7 +162594,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/2000060a01",
         "text_original": "...Ugh!",
-        "text_translation": "Arra emlékeztet, amikor Mizukit irányította a Morphine."
+        "text_translation": "...Ugh!"
       },
       {
         "type": "narrative",
@@ -162602,7 +162602,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "My headache is getting worse, but I have more important things to worry about.",
-        "text_translation": "...Ugh!"
+        "text_translation": "A fejfájásom egyre rosszabb, de fontosabb dolgokkal kell törődnöm."
       },
       {
         "type": "dialogue",
@@ -162613,7 +162613,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/2000070a01",
         "text_original": "Hey, Ren? I don't like the looks of this.",
-        "text_translation": "A fejfájásom egyre rosszabb, de fontosabb dolgokkal kell törődnöm."
+        "text_translation": "Hé, Ren? Nem tetszik ez nekem."
       },
       {
         "type": "narrative",
@@ -162621,7 +162621,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Ren is watching from inside my bag.",
-        "text_translation": "Hé, Ren? Nem tetszik ez nekem."
+        "text_translation": "Ren a táskámból figyel."
       },
       {
         "type": "dialogue",
@@ -162632,7 +162632,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm52/2000080a06",
         "text_original": "Yes. This isn't normal.",
-        "text_translation": "Ren a táskámból figyel."
+        "text_translation": "Igen. Ez nem normális."
       },
       {
         "type": "dialogue",
@@ -162643,7 +162643,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/2000090a01",
         "text_original": "Are they being controlled?",
-        "text_translation": "Igen. Ez nem normális."
+        "text_translation": "Irányítják őket?"
       },
       {
         "type": "dialogue",
@@ -162654,7 +162654,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm52/2000100a06",
         "text_original": "That seems highly probable.",
-        "text_translation": "Irányítják őket?"
+        "text_translation": "Az nagyon valószínű."
       },
       {
         "type": "narrative",
@@ -162662,7 +162662,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "It's just like Granny said. Toue is trying to control all the people on the island, including those back home.",
-        "text_translation": "Az nagyon valószínű."
+        "text_translation": "Pont mint Nagyi mondta. Toue megpróbálja irányítani az összes embert a szigeten, beleértve az otthon maradtakat is."
       },
       {
         "type": "narrative",
@@ -162670,7 +162670,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...Granny. Is she okay?",
-        "text_translation": "Pont mint Nagyi mondta. Toue megpróbálja irányítani az összes embert a szigeten, beleértve az otthoniakat is."
+        "text_translation": "...Nagyi. Jól van?"
       },
       {
         "type": "narrative",
@@ -162678,7 +162678,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Koujaku, Noiz, Mink, Clear...",
-        "text_translation": "...Nagyi. Jól van?"
+        "text_translation": "Koujaku, Noiz, Mink, Clear..."
       },
       {
         "type": "narrative",
@@ -162686,7 +162686,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Mr. Haga, Ms. Yoshie, the brats...\r\nEveryone...",
-        "text_translation": "Koujaku, Noiz, Mink, Clear... Haga úr, Yoshie asszony, a kölykök... Mindenki..."
+        "text_translation": "Haga úr, Yoshie asszony, a kölykök...\nMindenki..."
       },
       {
         "type": "narrative",
@@ -162734,7 +162734,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "A world without pain. Toue might call that happiness, but he couldn't be more wrong.",
-        "text_translation": "Egy fájdalom nélküli világ. Toue boldogságnak hívhatja, de téved."
+        "text_translation": "Egy fájdalom nélküli világ. Toue boldogságnak hívhatja, de nem tévedhetne nagyobbat."
       },
       {
         "type": "narrative",
@@ -162930,7 +162930,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Rage flares in my chest. Rage at Toue, rage at these fools watching him ruin my home with smiles on their faces...",
-        "text_translation": "Düh lobban a mellkasomban. Düh Toue ellen, düh ezekre a bolondokra, akik mosollyal az arcukon nézik, ahogy tönkreteszi az otthonom..."
+        "text_translation": "Düh lobban a mellkasomban. Düh Toue ellen, düh ezekre a bolondokra, akik mosollyal az arcukon nézik, ahogy tönkreteszi az otthonom."
       },
       {
         "type": "narrative",
@@ -163071,7 +163071,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/3000010a01",
         "text_original": "...What?!",
-        "text_translation": "Hirtelen megszólal a Coil-om."
+        "text_translation": "...Mi?!"
       },
       {
         "type": "narrative",
@@ -163079,7 +163079,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Mr. Haga?!",
-        "text_translation": "...Mi?!"
+        "text_translation": "Haga úr?!"
       },
       {
         "type": "narrative",
@@ -163087,7 +163087,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "But communication between Platinum Jail and the Old Residential District is blocked...",
-        "text_translation": "Haga úr?!"
+        "text_translation": "De a kommunikáció Platinum Jail és a Régi Lakónegyed között blokkolva van..."
       },
       {
         "type": "narrative",
@@ -163095,7 +163095,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I force my way out of the crowd and pick up once I've got some distance.",
-        "text_translation": "De a kommunikáció Platinum Jail és a Régi Lakónegyed között blokkolva van..."
+        "text_translation": "Kiverekedem magam a tömegből, és miután vagyok egy kis távolság, felveszem."
       },
       {
         "type": "dialogue",
@@ -163106,7 +163106,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/3000020a01",
         "text_original": "...Mr. Haga!",
-        "text_translation": "Kiverekedem magam a tömegből, és miután vagyok egy kis távolság, felveszem."
+        "text_translation": "...Haga úr!"
       },
       {
         "type": "dialogue",
@@ -163117,7 +163117,7 @@
         "voice_class": "羽賀",
         "voice_src": "voice/dm52/3000030b07",
         "text_original": "...Aoba? I'm disguising this call as direct from the mainland. We should be able to talk briefly.",
-        "text_translation": "...Haga úr!"
+        "text_translation": "...Aoba? Ezt a hívást közvetlenül a szárazföldről álcázom. Rövid ideig beszélhetünk."
       },
       {
         "type": "dialogue",
@@ -163128,7 +163128,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/3000040a01",
         "text_original": "Are you alright? I just saw some footage of the Old Residential District...",
-        "text_translation": "...Aoba? Ezt a hívást közvetlenül a szárazföldről álcázom. Rövid ideig beszélhetünk."
+        "text_translation": "Jól van? Most láttam felvételeket a Régi Lakónegyedről..."
       },
       {
         "type": "dialogue",
@@ -163139,7 +163139,7 @@
         "voice_class": "羽賀",
         "voice_src": "voice/dm52/3000050b07",
         "text_original": "Yes. Loud music started playing everywhere. And then everyone became fixated on the broadcast from Platinum Jail.",
-        "text_translation": "Jól van? Most láttam felvételeket a Régi Lakónegyedről..."
+        "text_translation": "Igen. Hangos zene kezdett szólni mindenhol. Aztán mindenki a Platinum Jail közvetítésére tapadt."
       },
       {
         "type": "dialogue",
@@ -163150,7 +163150,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/3000060a01",
         "text_original": "How's everyone else? Like Granny and Koujaku, and Ms. Yoshie. Are they okay?",
-        "text_translation": "Igen. Hangos zene kezdett szólni mindenhol. Aztán mindenki a Platinum Jail közvetítésére tapadt."
+        "text_translation": "Hogy van mindenki más? Nagyi, Koujaku, Yoshie asszony? Jól vannak?"
       },
       {
         "type": "dialogue",
@@ -163161,7 +163161,7 @@
         "voice_class": "羽賀",
         "voice_src": "voice/dm52/3000070b07",
         "text_original": "They're fine for the moment. Ms. Tae told everyone to cover their ears just before it started.",
-        "text_translation": "Hogy van mindenki más? Nagyi, Koujaku, Yoshie asszony? Jól vannak?"
+        "text_translation": "Egyelőre jól vannak. Tae asszony azt mondta mindenkinek, hogy fogják be a fülüket, mielőtt elkezdődött. A terv beválhatott."
       },
       {
         "type": "dialogue",
@@ -163172,7 +163172,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/3000080a01",
         "text_original": "Thank goodness...",
-        "text_translation": "Egyelőre jól vannak. Tae asszony azt mondta mindenkinek, hogy fogják be a fülüket, mielőtt elkezdődött."
+        "text_translation": "Hála istennek..."
       },
       {
         "type": "dialogue",
@@ -163183,7 +163183,7 @@
         "voice_class": "羽賀",
         "voice_src": "voice/dm52/3000090b07",
         "text_original": "Are you okay?",
-        "text_translation": "Hála istennek..."
+        "text_translation": "Te jól vagy?"
       },
       {
         "type": "dialogue",
@@ -163194,7 +163194,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/3000100a01",
         "text_original": "I'm alright.",
-        "text_translation": "Te jól vagy?"
+        "text_translation": "Rendben vagyok."
       },
       {
         "type": "dialogue",
@@ -163205,7 +163205,7 @@
         "voice_class": "羽賀",
         "voice_src": "voice/dm52/3000110b07",
         "text_original": "Good. But take care of yourself. Remember, you're not alone. We're working on a countermeasure. We'll manage somehow.",
-        "text_translation": "Rendben vagyok."
+        "text_translation": "Jó. De vigyázz magadra. Ne felejtsd, nem vagy egyedül. Dolgozunk egy ellenintézkedésen. Majd megoldjuk, amit lehet."
       },
       {
         "type": "dialogue",
@@ -163216,7 +163216,7 @@
         "voice_class": "羽賀",
         "voice_src": "voice/dm52/3000120b07",
         "text_original": "I don't believe he's going to try anything else today. It seems he plans to make his real move tomorrow at the main event.",
-        "text_translation": "Jó. De vigyázz magadra. Ne felejtsd, nem vagy egyedül. Dolgozunk egy ellenintézkedésen. Majd megoldjuk valahogy."
+        "text_translation": "Nem hiszem, hogy ma mást fog próbálni. Úgy tűnik, a holnapi fő eseményre tartogatja az igazi lépését."
       },
       {
         "type": "dialogue",
@@ -163227,7 +163227,7 @@
         "voice_class": "羽賀",
         "voice_src": "voice/dm52/3000130b07",
         "text_original": "We have some time to prepare. So please stay calm on your end, too. Panicking won't do anyone any good.",
-        "text_translation": "Nem hiszem, hogy ma mást fog próbálni. Úgy tűnik, a holnapi fő eseményre tartogatja az igazi lépését."
+        "text_translation": "Van egy kis időnk felkészülni. Szóval kérlek, te is maradj nyugodt. A pánik senkinek sem tesz jót."
       },
       {
         "type": "dialogue",
@@ -163238,7 +163238,7 @@
         "voice_class": "羽賀",
         "voice_src": "voice/dm52/3000140b07",
         "text_original": "Ms. Tae would be devastated if anything happened to you. I would be too, of course. So please―",
-        "text_translation": "Van egy kis időnk felkészülni. Szóval kérlek, te is maradj nyugodt. A pánik senkinek sem tesz jót."
+        "text_translation": "Tae asszony összetörne, ha bármi történne veled. Én is, persze. Szóval kérlek..."
       },
       {
         "type": "dialogue",
@@ -163249,7 +163249,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/3000150a01",
         "text_original": "Mr. Haga? Mr. Haga!",
-        "text_translation": "Tae asszony összetörne, ha bármi történne veled. Én is, persze. Szóval kérlek..."
+        "text_translation": "Haga úr? Haga úr!"
       },
       {
         "type": "narrative",
@@ -163257,7 +163257,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "No response. I immediately try to redial.",
-        "text_translation": "Haga úr? Haga úr!"
+        "text_translation": "Semmi válasz. Azonnal megpróbálom újrahívni."
       },
       {
         "type": "narrative",
@@ -163265,7 +163265,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "But it won't connect! Shit!",
-        "text_translation": "Semmi válasz. Azonnal megpróbálom újrahívni."
+        "text_translation": "De nem kapcsolódik! A francba!"
       },
       {
         "type": "narrative",
@@ -163273,7 +163273,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Just as I'm about to try again, another roar goes up from the crowd.",
-        "text_translation": "De nem kapcsolódik! A francba!"
+        "text_translation": "Ahogy megpróbálom újra, újabb üdvrivalgás tör fel a tömegből."
       },
       {
         "type": "dialogue",
@@ -163284,7 +163284,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm52/3000160b02",
         "text_original": "We stand on the eve of a great day. Please, enjoy the festivities. I'll see you all... tomorrow.",
-        "text_translation": "Ahogy megpróbálom újra, újabb üdvrivalgás tör fel a tömegből."
+        "text_translation": "Egy nagy nap előestéjén állunk. Kérem, élvezzék az ünnepséget. Holnap találkozunk."
       },
       {
         "type": "narrative",
@@ -163292,7 +163292,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "With a parting smile, Toue vanishes into the tower with Sei and his entourage of guards.",
-        "text_translation": "Egy nagy nap előestéjén állunk. Kérem, élvezzék az ünnepséget. Holnap találkozunk."
+        "text_translation": "Egy búcsúmosollyal Toue eltűnik a toronyban Sei és az őrgárdája kíséretében."
       },
       {
         "type": "dialogue",
@@ -163303,7 +163303,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/3000170a01",
         "text_original": "......",
-        "text_translation": "Egy búcsúmosollyal Toue eltűnik a toronyban Sei és az őrgárdája kíséretében."
+        "text_translation": "......"
       },
       {
         "type": "narrative",
@@ -163311,7 +163311,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "For a while, the crowd keeps clapping like they're hoping for an encore, but finally people start to split off.",
-        "text_translation": "......"
+        "text_translation": "Egy darabig a tömeg még tapsol, mintha ráadást remélne, de végül az emberek kezdenek szétszéledni."
       },
       {
         "type": "narrative",
@@ -163319,7 +163319,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I stand there, dazed, as the throngs move past.",
-        "text_translation": "Egy darabig a tömeg még tapsol, mintha ráadást remélne, de végül az emberek kezdenek szétszéledni."
+        "text_translation": "Dermedten állok, ahogy a sokaság elsöprődik mellettem."
       },
       {
         "type": "narrative",
@@ -163327,7 +163327,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Too much is happening. My head feels like it's going to burst.",
-        "text_translation": "Dermedten állok, ahogy a sokaság elsöprődik mellettem."
+        "text_translation": "Túl sok minden történik. A fejem majd szétrobban."
       },
       {
         "type": "narrative",
@@ -163335,7 +163335,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What am I supposed to do?",
-        "text_translation": "Túl sok minden történik. A fejem majd szétrobban."
+        "text_translation": "Mit kéne tennem?"
       },
       {
         "type": "dialogue",
@@ -163346,7 +163346,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm52/3000180a06",
         "text_original": "We should go back to Glitter and rest.",
-        "text_translation": "Mit kéne tennem?"
+        "text_translation": "Vissza kell mennünk a Glitterbe pihenni."
       },
       {
         "type": "dialogue",
@@ -163357,7 +163357,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/3000181a01",
         "text_original": "We don't have time for that!",
-        "text_translation": "Vissza kell mennünk a Glitterbe pihenni."
+        "text_translation": "Nincs erre időnk!"
       },
       {
         "type": "dialogue",
@@ -163368,7 +163368,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm52/3000182a06",
         "text_original": "Aoba.",
-        "text_translation": "Nincs erre időnk!"
+        "text_translation": "Aoba."
       },
       {
         "type": "dialogue",
@@ -163379,7 +163379,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm52/3000190a01",
         "text_original": "...Sorry. You're right.",
-        "text_translation": "Aoba."
+        "text_translation": "...Bocs. Igazad van."
       },
       {
         "type": "narrative",
@@ -163387,7 +163387,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I need to get my thoughts in order...",
-        "text_translation": "...Bocs. Igazad van."
+        "text_translation": "Rendbe kell szednem a gondolataimat..."
       },
       {
         "type": "narrative",
@@ -163395,7 +163395,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Swallowing my panic, I slowly make my way out of the crowd.",
-        "text_translation": "Rendbe kell szednem a gondolataimat..."
+        "text_translation": "Lenyelve a pánikomat, lassan kifelé araszolok a tömegből."
       },
       {
         "type": "narrative",
@@ -163403,7 +163403,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "My feet feel heavy... like they're sticking to the pavement.",
-        "text_translation": "Lenyelve a pánikomat, lassan kifelé araszolok a tömegből."
+        "text_translation": "Olyan nehéz a lábam... mintha odaragadna az aszfalthoz."
       },
       {
         "type": "narrative",
@@ -163411,7 +163411,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "At the same time, I can't shake the sense that this is all a dream...",
-        "text_translation": "Olyan nehéz a lábam... mintha odaragadna az aszfalthoz."
+        "text_translation": "Ugyanakkor nem tudok szabadulni az érzéstől, hogy ez az egész csak egy álom..."
       }
     ],
     "dm5240": [
@@ -166495,7 +166495,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...I know what this is.",
-        "text_translation": "......"
+        "text_translation": "...Tudom, mi ez."
       },
       {
         "type": "narrative",
@@ -166503,7 +166503,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "That dream again.",
-        "text_translation": "......"
+        "text_translation": "Megint az az álom."
       },
       {
         "type": "narrative",
@@ -166511,7 +166511,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The one where I can't move. Where my body is being eaten.",
-        "text_translation": "......"
+        "text_translation": "Amiben nem tudok mozogni. Ahol a testemet falják fel."
       },
       {
         "type": "narrative",
@@ -166519,7 +166519,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...It's happening.",
-        "text_translation": "......"
+        "text_translation": "...Kezdődik."
       },
       {
         "type": "narrative",
@@ -166527,7 +166527,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "My right arm is already gone. And my left leg, as well.",
-        "text_translation": "......"
+        "text_translation": "A jobb karom már nincs meg. És a bal lábam is eltűnt."
       },
       {
         "type": "narrative",
@@ -166535,7 +166535,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Now the darkness nibbles at my remaining limbs, inching closer and closer to my core.",
-        "text_translation": "......"
+        "text_translation": "Most a sötétség a megmaradt végtagjaimat rágcsálja, egyre közelebb a magomhoz."
       },
       {
         "type": "narrative",
@@ -166543,7 +166543,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "There's no pain, only the shock of loss.",
-        "text_translation": "......"
+        "text_translation": "Nincs fájdalom, csak a veszteség sokkja."
       },
       {
         "type": "narrative",
@@ -166551,7 +166551,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "And a sound that I can't hear, only feel. The sound of bones crunching...",
-        "text_translation": "......"
+        "text_translation": "És egy hang, amit nem hallok, csak érzek. A csontok ropogásának hangja..."
       },
       {
         "type": "narrative",
@@ -166559,7 +166559,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "My limbs are gone. Next comes my...",
-        "text_translation": "......"
+        "text_translation": "A végtagjaim eltűntek. Következik a..."
       },
       {
         "type": "narrative",
@@ -166567,7 +166567,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...my...",
-        "text_translation": "......"
+        "text_translation": "...az én..."
       },
       {
         "type": "narrative",
@@ -166575,7 +166575,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...With each bite the darkness takes from my torso, something seems to grow inside of me.",
-        "text_translation": "......"
+        "text_translation": "...Minden egyes harapással, amit a sötétség a törzsemből vesz, valami nőni kezd bennem."
       },
       {
         "type": "narrative",
@@ -166583,7 +166583,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "An impulse.",
-        "text_translation": "......"
+        "text_translation": "Egy késztetés."
       },
       {
         "type": "narrative",
@@ -166591,7 +166591,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The impulse to destroy.",
-        "text_translation": "......"
+        "text_translation": "A késztetés, hogy pusztítsak."
       },
       {
         "type": "narrative",
@@ -166599,7 +166599,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Just like the darkness consuming me, I want to destroy... everything.",
-        "text_translation": "......"
+        "text_translation": "Ahogy a sötétség felemészt engem, én is pusztítani akarok... mindent."
       },
       {
         "type": "narrative",
@@ -166607,7 +166607,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy. ",
-        "text_translation": "......"
+        "text_translation": "Pusztítani.<K> Pusztítani.<K> Pusztítani.<K> Pusztítani.<K> Pusztítani.<K> Pusztítani.<K> Pusztítani.<K> Pusztítani.<K> Pusztítani.<K> Pusztítani.<K> Pusztítani.<K> Pusztítani.<K> Pusztítani.<K> Pusztítani.<K> Pusztítani.<K>"
       },
       {
         "type": "narrative",
@@ -166615,7 +166615,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "That's my true desire.",
-        "text_translation": "......"
+        "text_translation": "Ez az igazi vágyam."
       },
       {
         "type": "narrative",
@@ -166623,7 +166623,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "My... true desire?",
-        "text_translation": "......"
+        "text_translation": "Az... igazi vágyam?"
       },
       {
         "type": "narrative",
@@ -166631,7 +166631,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "My... true...",
-        "text_translation": "......"
+        "text_translation": "Az... igazi..."
       },
       {
         "type": "narrative",
@@ -166639,7 +166639,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. <wait=50>\r\n<?>",
-        "text_translation": "......"
+        "text_translation": "Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. <wait=50><?>"
       },
       {
         "type": "narrative",
@@ -166647,7 +166647,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy.  <wait=50>\r\n<?>",
-        "text_translation": "......"
+        "text_translation": "Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. Pusztítani. <wait=50><?>"
       },
       {
         "type": "narrative",
@@ -166655,7 +166655,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "<center>　――――　DESTROY　――――</center>",
-        "text_translation": "......"
+        "text_translation": "<center>　――――　PUSZTÍTANI　――――</center>"
       }
     ],
     "dm5320": [
@@ -166690,7 +166690,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/2000030a01",
         "text_original": "...Huh...?",
-        "text_translation": "A fájdalom még mindig lüktet a halántékomban."
+        "text_translation": "...Huh...?"
       },
       {
         "type": "narrative",
@@ -166698,7 +166698,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What was I just...",
-        "text_translation": "De erőt veszek magamon, és felkelek."
+        "text_translation": "Mit is csináltam..."
       },
       {
         "type": "narrative",
@@ -166706,7 +166706,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I don't...",
-        "text_translation": "Nem engedhetem, hogy ez megállítson."
+        "text_translation": "Nem tudom..."
       },
       {
         "type": "narrative",
@@ -166714,7 +166714,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Did I fall asleep? Here?",
-        "text_translation": "Ren még mindig a táskámban van. Érzem a súlyát."
+        "text_translation": "Elaludtam? Itt?"
       },
       {
         "type": "narrative",
@@ -166722,7 +166722,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I feel like I just had a nightmare. My heart is pounding and I'm drenched in sweat.",
-        "text_translation": "Rendben vagyok. Még mindig."
+        "text_translation": "Úgy érzem, mintha egy rémálomból ébredtem volna. A szívem hevesen ver, és csurom vagyok."
       },
       {
         "type": "narrative",
@@ -166730,7 +166730,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "<center>　――――　DESTROY　――――</center>",
-        "text_translation": "Folytatom az utam a folyosón."
+        "text_translation": "<center>　――――　PUSZTÍTANI　――――</center>"
       },
       {
         "type": "narrative",
@@ -166738,7 +166738,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "A word rises to the surface of my thoughts.",
-        "text_translation": "Erős akarok lenni. Renért."
+        "text_translation": "Egy szó bukkan a felszínre a gondolataimban."
       },
       {
         "type": "narrative",
@@ -166746,7 +166746,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Destroy?",
-        "text_translation": "Mindenkiért."
+        "text_translation": "Pusztítani?"
       },
       {
         "type": "narrative",
@@ -166754,7 +166754,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Destroy what?",
-        "text_translation": "Az ajtó a folyosó végén sötéten ásít."
+        "text_translation": "Mit pusztítsak el?"
       },
       {
         "type": "dialogue",
@@ -166765,7 +166765,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/2000040a01",
         "text_original": "...Ugh.",
-        "text_translation": "De mögötte van a válasz."
+        "text_translation": "...Ugh."
       },
       {
         "type": "narrative",
@@ -166773,7 +166773,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I need to take my medicine...",
-        "text_translation": "Toue. Sei. Az igazság."
+        "text_translation": "Be kell vennem a gyógyszerem..."
       },
       {
         "type": "dialogue",
@@ -166784,7 +166784,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/2000050a01",
         "text_original": "...?!",
-        "text_translation": "Kinyitom az ajtót."
+        "text_translation": "...?!"
       },
       {
         "type": "narrative",
@@ -166792,7 +166792,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "That's when it finally hits me.",
-        "text_translation": "Egy fehér szoba."
+        "text_translation": "Akkor döbbenek rá igazán."
       },
       {
         "type": "narrative",
@@ -166800,7 +166800,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The ballroom is silent. Everyone has collapsed.",
-        "text_translation": "Hatalmas képernyők a falakon."
+        "text_translation": "A bálterem néma. Mindenki összeesett."
       },
       {
         "type": "dialogue",
@@ -166811,7 +166811,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/2000060a01",
         "text_original": "What... Why...?",
-        "text_translation": "Egy szék a közepén. Benne egy férfi."
+        "text_translation": "Mi... Miért...?"
       },
       {
         "type": "narrative",
@@ -166819,7 +166819,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "How did this happen?",
-        "text_translation": "Toue."
+        "text_translation": "Hogy történhetett ez?"
       },
       {
         "type": "narrative",
@@ -166827,7 +166827,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I remember coming in here after Ren... and then...",
-        "text_translation": "Vártalak."
+        "text_translation": "Emlékszem, hogy Ren után jöttem be ide... és aztán..."
       },
       {
         "type": "dialogue",
@@ -166838,7 +166838,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/2000070a01",
         "text_original": "...Ugh!",
-        "text_translation": "Tudtam, hogy eljössz."
+        "text_translation": "...Ugh!"
       },
       {
         "type": "narrative",
@@ -166846,7 +166846,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "A memory rides the pain into my skull. It's vague, like a dream from long ago. I can't make heads or tails of it.",
-        "text_translation": "Hol van Sei?"
+        "text_translation": "A fájdalommal együtt egy emlék hasít a koponyámba. Homályos, mint egy réges-régi álom. Nem tudok se fejet se farkát érteni."
       },
       {
         "type": "narrative",
@@ -166854,7 +166854,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What am I doing on the floor?",
-        "text_translation": "Itt. Mindig is itt volt."
+        "text_translation": "Mit csinálok a földön?"
       },
       {
         "type": "narrative",
@@ -166862,7 +166862,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What in the world happened here?",
-        "text_translation": "A képernyőkön Sei arca jelenik meg."
+        "text_translation": "Mi a fene történt itt?"
       },
       {
         "type": "narrative",
@@ -166870,7 +166870,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I scan the hall. A short distance away, I see a blue shape also lying on the floor.",
-        "text_translation": "Alszik."
+        "text_translation": "Körülnézek a teremben. Nem messze egy kék alakot látok szintén a földön feküdni."
       },
       {
         "type": "narrative",
@@ -166878,7 +166878,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "That's―",
-        "text_translation": "Mit tettél vele?"
+        "text_translation": "Az―"
       },
       {
         "type": "dialogue",
@@ -166889,7 +166889,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/2000080a01",
         "text_original": "Ren!",
-        "text_translation": "Semmit. Ő magától alszik."
+        "text_translation": "Ren!"
       },
       {
         "type": "narrative",
@@ -166897,7 +166897,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I jump up and run to his side, the pain in my head forgotten.",
-        "text_translation": "De nem lesz örökké."
+        "text_translation": "Felugrom és az oldalához rohanok, a fejfájásom elfelejtve."
       },
       {
         "type": "dialogue",
@@ -166908,7 +166908,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/2000090a01",
         "text_original": "Ren! Are you okay?! Ren!",
-        "text_translation": "Már nagyon gyenge."
+        "text_translation": "Ren! Jól vagy?! Ren!"
       },
       {
         "type": "narrative",
@@ -166916,7 +166916,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I scoop his limp body up, but he doesn't respond.",
-        "text_translation": "Nem!"
+        "text_translation": "Felemelem az élettelen testét, de nem reagál."
       },
       {
         "type": "narrative",
@@ -166924,7 +166924,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "No matter how many times I try to start him, his eyes won't open.",
-        "text_translation": "Meg kell mentenem."
+        "text_translation": "Bárhányszor próbálom elindítani, a szemei nem nyílnak ki."
       },
       {
         "type": "dialogue",
@@ -166935,7 +166935,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/2000100a01",
         "text_original": "...No way.",
-        "text_translation": "Még van időd."
+        "text_translation": "...Ne már."
       },
       {
         "type": "narrative",
@@ -166943,7 +166943,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The blood drains from my face.",
-        "text_translation": "De előbb..."
+        "text_translation": "A vér kifut az arcomból."
       },
       {
         "type": "narrative",
@@ -166951,7 +166951,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Is this related to the issues he's been having?",
-        "text_translation": "Lássuk, mire vagy képes."
+        "text_translation": "Összefügg ez a problémákkal, amik mostanában voltak?"
       },
       {
         "type": "narrative",
@@ -166959,7 +166959,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "But it happened so suddenly...",
-        "text_translation": "A szoba eltűnik körülöttem."
+        "text_translation": "De olyan hirtelen történt..."
       },
       {
         "type": "dialogue",
@@ -166970,7 +166970,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/2000110a01",
         "text_original": "...Ugh.",
-        "text_translation": "Rhyme."
+        "text_translation": "...Ugh."
       },
       {
         "type": "narrative",
@@ -166978,7 +166978,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I swallow the lump in my throat and stick Ren in my bag.",
-        "text_translation": "Most azonnal meg akarom javítani..."
+        "text_translation": "Lenyelem a gombócot a torkomban, és beteszem Rent a táskámba."
       },
       {
         "type": "narrative",
@@ -166986,7 +166986,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I want to repair him right this second, but it's too dangerous to stay here any longer.",
-        "text_translation": "De túl veszélyes."
+        "text_translation": "Azonnal meg akarom javítani, de túl veszélyes itt maradni tovább."
       }
     ],
     "dm5330": [
@@ -166996,7 +166996,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I need to find somewhere safe, so I head for the door at the back of the ballroom.",
-        "text_translation": "Meg kell találnom egy biztonságos helyet, ezért a bálterem hátsó ajtaja felé veszem az irányt."
+        "text_translation": "Találnom kell egy biztonságos helyet, ezért a bálterem hátsó ajtaja felé veszem az irányt."
       },
       {
         "type": "narrative",
@@ -167004,7 +167004,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Behind the door is a staircase. I climb to the next floor, keeping an ear out for any guards who might be following me.",
-        "text_translation": "Senki sem figyel rám. Mindenki a színpadot bámulja."
+        "text_translation": "Az ajtó mögött egy lépcső található. Felmegyek a következő szintre, fülelve, hogy követ-e bármelyik őr."
       },
       {
         "type": "narrative",
@@ -167012,7 +167012,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "My headache gets worse with each step I take, but I somehow manage to keep moving.",
-        "text_translation": "Ahogy a hátsó ajtó felé osontam, senki sem vesz észre."
+        "text_translation": "A fejfájásom egyre rosszabb minden lépéssel, de valahogy tovább tudok menni."
       },
       {
         "type": "dialogue",
@@ -167023,7 +167023,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/3000010a01",
         "text_original": "...Ugh...",
-        "text_translation": "Kinyitom az ajtót, és egy sötét folyosóra lépek."
+        "text_translation": "...Ugh..."
       },
       {
         "type": "narrative",
@@ -167031,7 +167031,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Shit. Getting dizzy...",
-        "text_translation": "Csendes. Túl csendes."
+        "text_translation": "Francba. Kezdek szédülni..."
       },
       {
         "type": "narrative",
@@ -167039,7 +167039,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "My strength gives out as I reach the landing. I stumble into the wall and slide to the floor.",
-        "text_translation": "De legalább nincsenek őrök."
+        "text_translation": "Ahogy a lépcsőfordulóhoz érek, elhagy az erőm. Belebotlom a falba, és a padlóra csúszom."
       },
       {
         "type": "dialogue",
@@ -167050,7 +167050,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/3000020a01",
         "text_original": "Haah, haa...",
-        "text_translation": "Végigmegyek a folyosón."
+        "text_translation": "Haah, haa..."
       },
       {
         "type": "narrative",
@@ -167058,7 +167058,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Desperate, I dig through my bag for my pills.",
-        "text_translation": "Több ajtó is van. Próbálom kinyitni őket, de zárva vannak."
+        "text_translation": "Kétségbeesetten túrok a táskámban a gyógyszeremért."
       },
       {
         "type": "narrative",
@@ -167066,7 +167066,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I quickly cram a few down my throat, hoping they'll work fast.",
-        "text_translation": "A folyosó végén van egy lépcső."
+        "text_translation": "Gyorsan betuszkolok néhányat a torkomon, remélve, hogy hamar hatnak."
       },
       {
         "type": "dialogue",
@@ -167077,7 +167077,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/3000030a01",
         "text_original": "Urgh...",
-        "text_translation": "Felmegyek."
+        "text_translation": "Urgh..."
       },
       {
         "type": "narrative",
@@ -167085,7 +167085,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Sweat streams down my forehead to my chin.",
-        "text_translation": "Az emeleten van egy ablak."
+        "text_translation": "Verejték csorog a homlokomtól az államig."
       },
       {
         "type": "narrative",
@@ -167093,7 +167093,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "All I can do now is wait for it to work.",
-        "text_translation": "Kinézek rajta. A város fényei csillognak az éjszakában."
+        "text_translation": "Már csak várnom kell, hogy hasson."
       },
       {
         "type": "narrative",
@@ -167101,7 +167101,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I'm still breathing hard when I open my bag and set Ren in my lap.",
-        "text_translation": "De nem gyönyörködhetek a kilátásban."
+        "text_translation": "Még mindig zihálok, amikor kinyitom a táskám és Rent az ölembe teszem."
       },
       {
         "type": "narrative",
@@ -167109,7 +167109,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I try to start him up again, but his limp body won't move.",
-        "text_translation": "Tovább kell mennem."
+        "text_translation": "Megpróbálom újra elindítani, de a bágyadt teste nem mozdul."
       },
       {
         "type": "narrative",
@@ -167117,7 +167117,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "My heart aches to see him this way.",
-        "text_translation": "De hova?"
+        "text_translation": "A szívem szakad meg, így látni őt."
       },
       {
         "type": "narrative",
@@ -167125,7 +167125,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What happened to you, Ren?",
-        "text_translation": "Hová tűnt Ren?"
+        "text_translation": "Mi történt veled, Ren?"
       },
       {
         "type": "narrative",
@@ -167133,7 +167133,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I open my Coil to check his status.",
-        "text_translation": "Még mindig a bálteremben van?"
+        "text_translation": "Kinyitom a Coil-om, hogy ellenőrizzem az állapotát."
       },
       {
         "type": "narrative",
@@ -167141,7 +167141,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The diagnostic is a mess of error messages. Basically, nothing is working.",
-        "text_translation": "Vagy elkaphatták?"
+        "text_translation": "A diagnosztika tele van hibaüzenetekkel. Alapvetően semmi sem működik."
       },
       {
         "type": "dialogue",
@@ -167152,7 +167152,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/3000040a01",
         "text_original": "Ren...",
-        "text_translation": "Nem. Ren okos. Elbújt."
+        "text_translation": "Ren..."
       },
       {
         "type": "narrative",
@@ -167160,7 +167160,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I try to use the diagnostic tool to restart him, but that doesn't work either.",
-        "text_translation": "De hol?"
+        "text_translation": "Megpróbálom a diagnosztikai eszközzel újraindítani, de az sem működik."
       },
       {
         "type": "dialogue",
@@ -167171,7 +167171,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/3000050a01",
         "text_original": "......",
-        "text_translation": "Meg kell találnom."
+        "text_translation": "......"
       },
       {
         "type": "narrative",
@@ -167179,7 +167179,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Exhausted beyond measure, I close the diagnostic and hug Ren tight.",
-        "text_translation": "Visszamegyek a lépcsőhöz."
+        "text_translation": "Teljesen kimerülve bezárom a diagnosztikát, és szorosan magamhoz ölelem Rent."
       },
       {
         "type": "narrative",
@@ -167187,7 +167187,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Like this, Ren is little more than a stuffed animal, an empty shell. It's unbearable.",
-        "text_translation": "Ahogy lefelé megyek, lépteket hallok."
+        "text_translation": "Így Ren alig több egy plüssállatnál, egy üres buroknál. Kibírhatatlan."
       },
       {
         "type": "narrative",
@@ -167195,7 +167195,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What if... What if I can't bring him back?",
-        "text_translation": "Valaki jön."
+        "text_translation": "Mi van, ha... Mi van, ha nem tudom visszahozni?"
       },
       {
         "type": "narrative",
@@ -167203,7 +167203,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I'll do what I can, but Ren's an old model, so a lot of his parts are out of production.",
-        "text_translation": "Gyorsan elbújok egy sarokba."
+        "text_translation": "Megteszem, amit tudok, de Ren régi modell, szóval sok alkatrésze már nem gyártják."
       },
       {
         "type": "narrative",
@@ -167211,7 +167211,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I can't imagine having an Allmate... a partner, other than Ren.",
-        "text_translation": "Egy őr megy el mellettem."
+        "text_translation": "El sem tudok képzelni egy Allmate-ot... egy társat... Renen kívül."
       },
       {
         "type": "narrative",
@@ -167219,7 +167219,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Something I've always taken for granted is slipping away. Reality is an inescapable mire of despair.",
-        "text_translation": "Nem vesz észre."
+        "text_translation": "Valami, amit mindig is természetesnek vettem, kezd kicsúszni a kezemből. A valóság egy elkerülhetetlen mocsara a kétségbeesésnek."
       },
       {
         "type": "narrative",
@@ -167227,7 +167227,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "It's not like I've <I>never</I> thought about living without Ren, but imagining it is totally different from having it actually happen.",
-        "text_translation": "Fú..."
+        "text_translation": "Nem mintha <I>soha</I> nem gondoltam volna Ren nélküli életre, de elképzelni teljesen más, mint amikor tényleg megtörténik."
       },
       {
         "type": "narrative",
@@ -167235,7 +167235,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I'm only now starting to realize how much I depend on him.",
-        "text_translation": "Amikor eltűnik, előjövök."
+        "text_translation": "Most kezdem csak igazán felismerni, mennyire függök tőle."
       },
       {
         "type": "dialogue",
@@ -167246,7 +167246,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/3000060a01",
         "text_original": "What the hell am I supposed to do now?!",
-        "text_translation": "Folytatom az utam."
+        "text_translation": "Mi a francot csináljak most?!"
       },
       {
         "type": "narrative",
@@ -167254,7 +167254,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "When I close my eyes, a familiar face comes to mind.",
-        "text_translation": "Aztán meglátom."
+        "text_translation": "Ahogy lehunyom a szemem, egy ismerős arc jut eszembe."
       },
       {
         "type": "narrative",
@@ -167262,7 +167262,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Granny...",
-        "text_translation": "Egy kis kék szőrpamacsot."
+        "text_translation": "Nagyi..."
       },
       {
         "type": "narrative",
@@ -167270,7 +167270,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What am I supposed to do?",
-        "text_translation": "Ren!"
+        "text_translation": "Mit csináljak?"
       },
       {
         "type": "dialogue",
@@ -167281,7 +167281,7 @@
         "voice_class": "タエ",
         "voice_src": "voice/dm53/3000070b03",
         "text_original": "No matter what happens, do not falter. Believe in the path you chose and keep pushing forward.",
-        "text_translation": "De amikor odaérek, rájövök, hogy ez nem Ren."
+        "text_translation": "Bármi történjék is, ne inogj meg. Bízz a választott utadban, és nyomulj tovább előre."
       },
       {
         "type": "narrative",
@@ -167289,7 +167289,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Believe in the path I chose and keep pushing forward...",
-        "text_translation": "Csak egy másik Allmate."
+        "text_translation": "Bízz a választott utamban, és nyomuljak tovább előre..."
       },
       {
         "type": "narrative",
@@ -167297,7 +167297,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...That's right. I can't stop here.",
-        "text_translation": "Csalódtam."
+        "text_translation": "...Igaz. Nem állhatok meg itt."
       },
       {
         "type": "narrative",
@@ -167305,7 +167305,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I have to stop Toue and save everyone back home.",
-        "text_translation": "De akkor hol van Ren?"
+        "text_translation": "Meg kell állítanom Toue-t, és megmenteni mindenki mást otthon."
       },
       {
         "type": "narrative",
@@ -167313,7 +167313,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "No matter how much it hurts, I can't hesitate.",
-        "text_translation": "Aggódni kezdek."
+        "text_translation": "Bármennyire is fáj, nem habozhatok."
       },
       {
         "type": "dialogue",
@@ -167324,7 +167324,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/3000080a01",
         "text_original": "...Ugh.",
-        "text_translation": "Mi van, ha baj történt?"
+        "text_translation": "...Ugh."
       },
       {
         "type": "narrative",
@@ -167332,7 +167332,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I put Ren in my bag and climb to my feet.",
-        "text_translation": "Nem. Biztosan jól van."
+        "text_translation": "Beteszem Rent a táskámba, és felállok."
       },
       {
         "type": "narrative",
@@ -167340,7 +167340,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "My headache is still going strong, but I start back up the stairs anyway.",
-        "text_translation": "Tudom, hogy jól van."
+        "text_translation": "A fejfájásom még mindig erős, de elindulok felfelé a lépcsőn."
       },
       {
         "type": "narrative",
@@ -167348,7 +167348,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I need to get higher.",
-        "text_translation": "De mégis..."
+        "text_translation": "Magasabbra kell jutnom."
       },
       {
         "type": "narrative",
@@ -167356,7 +167356,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I need to get to Toue.",
-        "text_translation": "Megnyugszom, amikor meghallom a mancsok neszezését a sötétben."
+        "text_translation": "El kell érnem Toue-t."
       },
       {
         "type": "narrative",
@@ -167364,7 +167364,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I don't have a choice. I'm the only one who can stop him.",
-        "text_translation": "Ren fut felém."
+        "text_translation": "Nincs más választásom. Én vagyok az egyetlen, aki megállíthatja."
       },
       {
         "type": "narrative",
@@ -167372,7 +167372,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I make my way up the stairs one step at a time, using the wall to support myself.",
-        "text_translation": "Ren!"
+        "text_translation": "Lépésről lépésre haladok fel a lépcsőn, a falba kapaszkodva."
       },
       {
         "type": "narrative",
@@ -167380,7 +167380,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...After what feels like forever, I find my path blocked by a door.",
-        "text_translation": "Megkönnyebbülten átölelem."
+        "text_translation": "...Örökkévalóságnak tűnik, mire az utamat egy ajtó állja."
       },
       {
         "type": "narrative",
@@ -167388,7 +167388,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Is this the top floor?",
-        "text_translation": "Ne csináld ezt többé!"
+        "text_translation": "Ez a legfelső szint?"
       },
       {
         "type": "narrative",
@@ -167396,7 +167396,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I approach the authentication screen and present the ID I pulled off that guard at the service entrance.",
-        "text_translation": "Sajnálom."
+        "text_translation": "Odalépek a hitelesítő képernyőhöz, és bemutatom az igazolványt, amit a szolgálati bejáratnál lévő őrről levettem."
       }
     ],
     "dm5340": [
@@ -167740,7 +167740,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000020a01",
         "text_original": "...Ugh.",
-        "text_translation": "A szoba hirtelen megváltozik."
+        "text_translation": "...Ugh."
       },
       {
         "type": "narrative",
@@ -167748,7 +167748,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...They're broken.",
-        "text_translation": "Körülöttem a levegő hullámozni kezd."
+        "text_translation": "...Összetörtem őket."
       },
       {
         "type": "narrative",
@@ -167756,7 +167756,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "<I>I</I> broke them.",
-        "text_translation": "Ez... Rhyme."
+        "text_translation": "<I>Én</I> törtem össze őket."
       },
       {
         "type": "narrative",
@@ -167764,7 +167764,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "This time, I saw what happened.",
-        "text_translation": "De nem én hoztam létre."
+        "text_translation": "Ezúttal láttam, mi történt."
       },
       {
         "type": "narrative",
@@ -167772,7 +167772,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I was aware, but I had no control over my actions.",
-        "text_translation": "Toue."
+        "text_translation": "Tudatánál voltam, de nem volt irányításom a tetteim felett."
       },
       {
         "type": "narrative",
@@ -167780,7 +167780,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I watched myself... destroy those men. Their minds.",
-        "text_translation": "Ő hozta létre."
+        "text_translation": "Láttam magam... ahogy elpusztítom azokat a férfiakat. Az elméjüket."
       },
       {
         "type": "narrative",
@@ -167788,7 +167788,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What happened to the party guests...",
-        "text_translation": "A pálya gyönyörű. Egy tengerpart naplementében."
+        "text_translation": "Mi történt a parti vendégekkel..."
       },
       {
         "type": "narrative",
@@ -167796,7 +167796,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "That must've been my fault too.",
-        "text_translation": "A hullámok lágyan csapódnak a partnak."
+        "text_translation": "Annak is az én hibámnak kell lennie."
       },
       {
         "type": "dialogue",
@@ -167807,7 +167807,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000030a01",
         "text_original": "Ngh...",
-        "text_translation": "A szellő simogatja az arcom."
+        "text_translation": "Ngh..."
       },
       {
         "type": "narrative",
@@ -167815,7 +167815,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "It hurts.",
-        "text_translation": "De tudom, hogy ez nem valódi."
+        "text_translation": "Fáj."
       },
       {
         "type": "narrative",
@@ -167823,7 +167823,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "It hurts so much...",
-        "text_translation": "Ez csak egy illúzió."
+        "text_translation": "Annyira fáj..."
       },
       {
         "type": "dialogue",
@@ -167834,7 +167834,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000040b01",
         "text_original": "It's <I>your</I> fault.",
-        "text_translation": "Toue játszik velem."
+        "text_translation": "<I>Te</I> vagy a hibás."
       },
       {
         "type": "dialogue",
@@ -167845,7 +167845,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000050a01",
         "text_original": "?!",
-        "text_translation": "De miért?"
+        "text_translation": "?!"
       },
       {
         "type": "narrative",
@@ -167853,7 +167853,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Am I hallucinating?",
-        "text_translation": "Mit akar?"
+        "text_translation": "Hallucinálok?"
       },
       {
         "type": "narrative",
@@ -167861,7 +167861,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "No, there was a voice in my head. <I>My</I> voice.",
-        "text_translation": "Gyönyörű, nem?"
+        "text_translation": "Nem, egy hang volt a fejemben. <I>A</I> hangom."
       },
       {
         "type": "dialogue",
@@ -167872,7 +167872,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000060b01",
         "text_original": "It's because you won't accept it.",
-        "text_translation": "Toue hangja a levegőből jön."
+        "text_translation": "Azért van, mert nem fogadod el."
       },
       {
         "type": "dialogue",
@@ -167883,7 +167883,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000070b01",
         "text_original": "That's why this is happening.",
-        "text_translation": "Ezt a helyet... Sei emlékeiből alkottam."
+        "text_translation": "Ezért történik ez."
       },
       {
         "type": "dialogue",
@@ -167894,7 +167894,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000080a01",
         "text_original": "...Ugh.",
-        "text_translation": "Sei?"
+        "text_translation": "...Ugh."
       },
       {
         "type": "narrative",
@@ -167902,7 +167902,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The room is spinning. The world goes dark.",
-        "text_translation": "Igen. Az ő emlékei. Az ő vágyai."
+        "text_translation": "A szoba forog. A világ elsötétül."
       },
       {
         "type": "narrative",
@@ -167910,7 +167910,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The voice grows to encompass everything.",
-        "text_translation": "Te és Sei... egyek vagytok."
+        "text_translation": "A hang kinő, hogy mindent betöltsön."
       },
       {
         "type": "dialogue",
@@ -167921,7 +167921,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000090b01",
         "text_original": "It's your fault.",
-        "text_translation": "A lelketek össze van kötve."
+        "text_translation": "A te hibád."
       },
       {
         "type": "dialogue",
@@ -167932,7 +167932,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000100b01",
         "text_original": "Your fault.",
-        "text_translation": "És én egyesíteni foglak benneteket."
+        "text_translation": "A te hibád."
       },
       {
         "type": "dialogue",
@@ -167943,7 +167943,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000110b01",
         "text_original": "It's all your fault.",
-        "text_translation": "Nem!"
+        "text_translation": "Mind a te hibád."
       },
       {
         "type": "narrative",
@@ -167951,7 +167951,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...Shut up.",
-        "text_translation": "Sei eltűnt. Továbblépett."
+        "text_translation": "...Kussolj."
       },
       {
         "type": "dialogue",
@@ -167962,7 +167962,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000120b01",
         "text_original": "It's your fault.",
-        "text_translation": "De a teste még itt van. És az erő."
+        "text_translation": "A te hibád."
       },
       {
         "type": "narrative",
@@ -167970,7 +167970,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Shut up.",
-        "text_translation": "Az erő, ami megváltoztathatja a világot."
+        "text_translation": "Kussolj."
       },
       {
         "type": "dialogue",
@@ -167981,7 +167981,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000130b01",
         "text_original": "Your fault.",
-        "text_translation": "Nem engedem."
+        "text_translation": "A te hibád."
       },
       {
         "type": "dialogue",
@@ -167992,7 +167992,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000140b01",
         "text_original": "Your fault!",
-        "text_translation": "Nincs választásod."
+        "text_translation": "A te hibád!"
       },
       {
         "type": "dialogue",
@@ -168003,7 +168003,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000150a01",
         "text_original": "Shut up!!!",
-        "text_translation": "A pálya körülöttem forogni kezd."
+        "text_translation": "Kussolj!!!"
       },
       {
         "type": "dialogue",
@@ -168014,7 +168014,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000160b01",
         "text_original": "...Heh.",
-        "text_translation": "A homok besüpped a lábam alatt."
+        "text_translation": "...Hah."
       },
       {
         "type": "dialogue",
@@ -168025,7 +168025,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000170a01",
         "text_original": "Who... Who are you?",
-        "text_translation": "Próbálok ellenállni, de az erő elsöprő."
+        "text_translation": "Ki... Ki vagy te?"
       },
       {
         "type": "dialogue",
@@ -168036,7 +168036,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000180b01",
         "text_original": "I'm you.",
-        "text_translation": "Aoba!"
+        "text_translation": "Én vagyok te."
       },
       {
         "type": "dialogue",
@@ -168047,7 +168047,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000190a01",
         "text_original": "......",
-        "text_translation": "Ren hangja."
+        "text_translation": "......"
       },
       {
         "type": "dialogue",
@@ -168058,7 +168058,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000200b01",
         "text_original": "You've been borrowing my power. That's how you made it this far.",
-        "text_translation": "Itt vagyok!"
+        "text_translation": "Az én erőmet kölcsönözted. Így jutottál el idáig."
       },
       {
         "type": "dialogue",
@@ -168069,7 +168069,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000210b01",
         "text_original": "So why don't you let me be you already.",
-        "text_translation": "Ahogy Ren hangját hallom, erőt érzek."
+        "text_translation": "Szóval miért nem hagyod, hogy én legyek te már?"
       },
       {
         "type": "dialogue",
@@ -168080,7 +168080,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000220a01",
         "text_original": "...No fucking way. I'm me!",
-        "text_translation": "Nem vagyok egyedül."
+        "text_translation": "...De még mindig nem. Én én vagyok!"
       },
       {
         "type": "dialogue",
@@ -168091,7 +168091,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000230b01",
         "text_original": "Heh. You don't even know what you are.",
-        "text_translation": "Ren!"
+        "text_translation": "Hah. Azt sem tudod, mi vagy."
       },
       {
         "type": "dialogue",
@@ -168102,7 +168102,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000240b01",
         "text_original": "Do you even know what's happening?",
-        "text_translation": "Segíts!"
+        "text_translation": "Tudod egyáltalán, mi történik?"
       },
       {
         "type": "dialogue",
@@ -168113,7 +168113,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000250a01",
         "text_original": "......",
-        "text_translation": "A pálya belőlem indulva kezd el megváltozni."
+        "text_translation": "......"
       },
       {
         "type": "dialogue",
@@ -168124,7 +168124,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000260b01",
         "text_original": "You <I>think</I> you don't know. But that's not true. You do know. You just don't want to admit it.",
-        "text_translation": "A naplemente elhalványul."
+        "text_translation": "Azt <I>hiszed</I>, nem tudod. De ez nem igaz. Tudod. Csak nem akarod beismerni."
       },
       {
         "type": "dialogue",
@@ -168135,7 +168135,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000270b01",
         "text_original": "Until you admit it, you're helpless. You'll never have answers. It will never be over.",
-        "text_translation": "A tenger visszahúzódik."
+        "text_translation": "Amíg be nem ismered, tehetetlen vagy. Soha nem lesz válaszod. Soha nem lesz vége."
       },
       {
         "type": "dialogue",
@@ -168146,7 +168146,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000280b01",
         "text_original": "But I know everything. I know better than anyone. Because I'm you.",
-        "text_translation": "A homok szilárd talajjá válik."
+        "text_translation": "De én mindent tudok. Jobban tudok mindenkinél. Mert én vagyok te."
       },
       {
         "type": "dialogue",
@@ -168157,7 +168157,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000290a01",
         "text_original": "......",
-        "text_translation": "Mi?"
+        "text_translation": "......"
       },
       {
         "type": "dialogue",
@@ -168168,7 +168168,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000300b01",
         "text_original": "It's time.",
-        "text_translation": "Ez a te erőd?"
+        "text_translation": "Itt az idő."
       },
       {
         "type": "dialogue",
@@ -168179,7 +168179,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000310b01",
         "text_original": "I'll take your place.",
-        "text_translation": "Igen. Ez az én Rhyme-om."
+        "text_translation": "Átveszem a helyed."
       },
       {
         "type": "dialogue",
@@ -168190,7 +168190,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000320b01",
         "text_original": "I know you better than you know yourself. I'll live your life better than you ever could.",
-        "text_translation": "És ezzel foglak legyőzni."
+        "text_translation": "Jobban ismerlek, mint te önmagadat. Jobban fogom élni az életed, mint te valaha is tudnád."
       },
       {
         "type": "dialogue",
@@ -168201,7 +168201,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000330b01",
         "text_original": "Give in.",
-        "text_translation": "Ne légy nevetséges."
+        "text_translation": "Add meg magad."
       },
       {
         "type": "dialogue",
@@ -168212,7 +168212,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000340a01",
         "text_original": "...Shut up.",
-        "text_translation": "Lássuk, mire vagy képes, Aoba."
+        "text_translation": "...Kussolj."
       },
       {
         "type": "dialogue",
@@ -168223,7 +168223,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000350b01",
         "text_original": "Give in.",
-        "text_translation": "Toue egy hatalmas hullámot küld felém."
+        "text_translation": "Add meg magad."
       },
       {
         "type": "dialogue",
@@ -168234,7 +168234,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000360a01",
         "text_original": "Shut up.",
-        "text_translation": "Ren! Most!"
+        "text_translation": "Kussolj."
       },
       {
         "type": "dialogue",
@@ -168245,7 +168245,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000370b01",
         "text_original": "Give in to me.",
-        "text_translation": "Rendben!"
+        "text_translation": "Add meg magad nekem."
       },
       {
         "type": "dialogue",
@@ -168256,7 +168256,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000380a01",
         "text_original": "Shut up... Shut up!!!",
-        "text_translation": "Együtt emeljük fel a kezünket, és a hullám kettéválik."
+        "text_translation": "Kussolj... Kussolj!!!"
       },
       {
         "type": "dialogue",
@@ -168267,7 +168267,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000390b01",
         "text_original": "Give in. Give in!",
-        "text_translation": "Mi?!"
+        "text_translation": "Add meg magad. Add meg magad!"
       },
       {
         "type": "dialogue",
@@ -168278,7 +168278,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/5000400a01",
         "text_original": "Shut up! Go away! Go away! GO AWAY!!!",
-        "text_translation": "Ez lehetetlen!"
+        "text_translation": "Kussolj! Menj innen! Menj innen! MENJ INNEN!!!"
       }
     ],
     "dm5360": [
@@ -168612,7 +168612,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I hesitate for a moment before entering.",
-        "text_translation": "Belépek egy másik szobába."
+        "text_translation": "Egy pillanatig habozok, mielőtt belépnék."
       },
       {
         "type": "narrative",
@@ -168620,7 +168620,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The room is dark except for the blinking lights of machines. It's eerie, like a bunch of eyes staring at me.",
-        "text_translation": "Ez kisebb, mint a trónterem."
+        "text_translation": "A szoba sötét, kivéve a gépek villogó fényeit. Nyomasztó, mintha egy csomó szem bámulna."
       },
       {
         "type": "narrative",
@@ -168628,7 +168628,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Large tanks of fluid line both sides of the room, their contents unidentifiable.",
-        "text_translation": "Egy ágy van benne. És egy asztal."
+        "text_translation": "Nagy folyadéktartályok sorakoznak a szoba mindkét oldalán, a tartalmuk azonosíthatatlan."
       },
       {
         "type": "narrative",
@@ -168636,7 +168636,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I see what looks like patchworks of different animals, big masses of hair, all sorts of horrible stuff―glistening, twitching.",
-        "text_translation": "És egy ember."
+        "text_translation": "Látok valamit, ami különböző állatok összefércelt darabjainak tűnik, nagy szőrtömegek, mindenféle szörnyű dolgok―csillogva, rángatózva."
       },
       {
         "type": "narrative",
@@ -168644,7 +168644,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I even see what looks like human body parts attached to other objects―for what purpose, I can't imagine.",
-        "text_translation": "Sei."
+        "text_translation": "Még emberi testrészekhez hasonló dolgokat is látok más tárgyakhoz erősítve―hogy milyen célból, el sem tudom képzelni."
       },
       {
         "type": "narrative",
@@ -168652,7 +168652,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What the hell is all this?",
-        "text_translation": "Az ágyon fekszik, szemét az ajtó felé fordítva."
+        "text_translation": "Mi a fene ez az egész?"
       },
       {
         "type": "narrative",
@@ -168660,7 +168660,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Once I'm sure that no one is inside, I cautiously enter the room.",
-        "text_translation": "Sei..."
+        "text_translation": "Miután meggyőződtem, hogy nincs bent senki, óvatosan belépek a szobába."
       },
       {
         "type": "narrative",
@@ -168668,7 +168668,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "They must be doing some kind of research here... but what?",
-        "text_translation": "Aoba."
+        "text_translation": "Valami kutatást kell itt végezniük... de mit?"
       },
       {
         "type": "narrative",
@@ -168676,7 +168676,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What purpose could these monsters serve? And where did the human parts here come from?",
-        "text_translation": "A hangja halk. Alig hallható."
+        "text_translation": "Milyen célt szolgálhatnak ezek a szörnyek? És honnan jöttek az emberi testrészek?"
       },
       {
         "type": "narrative",
@@ -168684,7 +168684,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "This is a fucking nightmare...",
-        "text_translation": "De mosolyog."
+        "text_translation": "Ez egy kibaszott rémálom..."
       },
       {
         "type": "narrative",
@@ -168692,7 +168692,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "My eyes are drawn to a woman with the tail of a fish where her legs should be. A mermaid.",
-        "text_translation": "Eljöttél értem."
+        "text_translation": "A tekintetem egy nőre terelődik, akinek hal farka van a lába helyén. Egy hableány."
       },
       {
         "type": "narrative",
@@ -168700,7 +168700,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "She's <I>looking</I> at me.",
-        "text_translation": "Persze."
+        "text_translation": "<I>Rám</I> néz."
       },
       {
         "type": "dialogue",
@@ -168711,7 +168711,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/7000020a01",
         "text_original": "!",
-        "text_translation": "Tudtam, hogy eljössz."
+        "text_translation": "!"
       },
       {
         "type": "narrative",
@@ -168719,7 +168719,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The mermaid with milky white eyes knocks on the glass with her hands.",
-        "text_translation": "Hogy vagy?"
+        "text_translation": "A tejfehér szemű hableány az üvegen kopogtat a kezével."
       },
       {
         "type": "narrative",
@@ -168727,7 +168727,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Her mouth flaps open and closed.",
-        "text_translation": "Jól. Most már."
+        "text_translation": "A szája nyílik-csukódik."
       },
       {
         "type": "dialogue",
@@ -168738,7 +168738,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/7000030a01",
         "text_original": "W-What the...",
-        "text_translation": "Most, hogy itt vagy."
+        "text_translation": "Mi-Mi a..."
       },
       {
         "type": "narrative",
@@ -168746,7 +168746,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Unless I've completely lost my mind... the other creatures are looking at me too.",
-        "text_translation": "Kiviszlek innen."
+        "text_translation": "Ha nem vesztettem volna teljesen el az eszem... a többi teremtmény is engem néz."
       },
       {
         "type": "dialogue",
@@ -168757,7 +168757,7 @@
         "voice_class": "セイ",
         "voice_src": "voice/dm53/7000040b14",
         "text_original": "...You... came...",
-        "text_translation": "Nem. Már nincs szükségem rá."
+        "text_translation": "...El... jöttél..."
       },
       {
         "type": "dialogue",
@@ -168768,7 +168768,7 @@
         "voice_class": "セイ",
         "voice_src": "voice/dm53/7000050b14",
         "text_original": "I've... been wait...ing... for... so long...",
-        "text_translation": "Mit értesz ez alatt?"
+        "text_translation": "Olyan... régen... vá... rlak..."
       },
       {
         "type": "dialogue",
@@ -168779,7 +168779,7 @@
         "voice_class": "セイ",
         "voice_src": "voice/dm53/7000060b14",
         "text_original": "Come... to me...",
-        "text_translation": "Én... már nem vagyok sokáig."
+        "text_translation": "Gyere... hozzám..."
       },
       {
         "type": "dialogue",
@@ -168790,7 +168790,7 @@
         "voice_class": "セイ",
         "voice_src": "voice/dm53/7000070b14",
         "text_original": "Destroy... me...",
-        "text_translation": "Mi?"
+        "text_translation": "Pusz...títs... el..."
       },
       {
         "type": "dialogue",
@@ -168801,7 +168801,7 @@
         "voice_class": "セイ",
         "voice_src": "voice/dm53/7000080b14",
         "text_original": "With your po...wer...",
-        "text_translation": "Aoba. Figyelj rám."
+        "text_translation": "Az erőd...del..."
       },
       {
         "type": "dialogue",
@@ -168812,7 +168812,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/7000090a01",
         "text_original": "...Nnngh!",
-        "text_translation": "Toue használta az erőmet."
+        "text_translation": "...Nnngh!"
       },
       {
         "type": "narrative",
@@ -168820,7 +168820,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "In my haste to flee, I crash into something solid.",
-        "text_translation": "De az erő kezd kimerülni."
+        "text_translation": "A sietségemben, hogy meneküljek, beleütközöm valami szilárdba."
       },
       {
         "type": "dialogue",
@@ -168831,7 +168831,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/7000100a01",
         "text_original": "?!",
-        "text_translation": "És velem együtt..."
+        "text_translation": "?!"
       },
       {
         "type": "narrative",
@@ -168839,7 +168839,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "A man has appeared behind me.",
-        "text_translation": "Nem!"
+        "text_translation": "Egy férfi jelent meg mögöttem."
       },
       {
         "type": "narrative",
@@ -168847,7 +168847,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "No! More than one!",
-        "text_translation": "Kérlek. Ne szállj szembe vele."
+        "text_translation": "Nem! Több is!"
       },
       {
         "type": "dialogue",
@@ -168858,7 +168858,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/7000110a01",
         "text_original": "Ugh! What are you―let me go!",
-        "text_translation": "Elfogadtam."
+        "text_translation": "Ugh! Mit akartok―engedjetek el!"
       },
       {
         "type": "narrative",
@@ -168866,7 +168866,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I try to escape, but they catch me and pin me to the floor.",
-        "text_translation": "De én nem!"
+        "text_translation": "Próbálok menekülni, de elkAPnak és a földre szorítanak."
       },
       {
         "type": "narrative",
@@ -168874,7 +168874,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Who the hell are these guys?!",
-        "text_translation": "Tudom. Ezért is szeretlek."
+        "text_translation": "Kik a francok ezek?!"
       },
       {
         "type": "narrative",
@@ -168882,7 +168882,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I turn my head to get a look at their faces, and that's when I see the mark on their jackets.",
-        "text_translation": "Testvér."
+        "text_translation": "Elfordítom a fejem, hogy megnézzem az arcukat, és ekkor meglátom a jelet a kabátjukon."
       },
       {
         "type": "narrative",
@@ -168890,7 +168890,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "That's...",
-        "text_translation": "Köszönök mindent."
+        "text_translation": "Az..."
       },
       {
         "type": "narrative",
@@ -168898,7 +168898,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Morphine!",
-        "text_translation": "Sei!"
+        "text_translation": "Morphine!"
       }
     ],
     "dm5380": [
@@ -170063,7 +170063,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I strain against my captors.",
-        "text_translation": "Feszítek a fogságot tartóim ellen."
+        "text_translation": "Feszítek a fogvatartóim ellen."
       },
       {
         "type": "narrative",
@@ -170071,7 +170071,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "They just like to be <I>entertained?!</I> They're insane!",
-        "text_translation": "Szóval, Aoba. Megint találkozunk."
+        "text_translation": "Csak szórakozni <I>akarnak?!</I> Őrültek!"
       },
       {
         "type": "dialogue",
@@ -170082,7 +170082,7 @@
         "voice_class": "ウイルス",
         "voice_src": "voice/dm53/8100020b04",
         "text_original": "My, you are feisty. I guess we'll just have to <I>make</I> you behave. ...Do it.",
-        "text_translation": "Ezúttal nem menekülsz."
+        "text_translation": "Hűha, milyen heves vagy. Azt hiszem, <I>rá kell vennünk</I>, hogy viselkedj. ...Csináljátok."
       },
       {
         "type": "dialogue",
@@ -170093,7 +170093,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm53/8100030a01",
         "text_original": "Gah!",
-        "text_translation": "Trip, fogd meg!"
+        "text_translation": "Gah!"
       },
       {
         "type": "dialogue",
@@ -170104,7 +170104,7 @@
         "voice_class": "ウイルス",
         "voice_src": "voice/dm53/8100040b04",
         "text_original": "Just don't kill him.",
-        "text_translation": "Igen!"
+        "text_translation": "Csak ne öljétek meg."
       }
     ],
     "dm5382": [
@@ -170641,7 +170641,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Fighting to lift my head through the pain, I see glassy eyes staring back at me.",
-        "text_translation": "Fájdalommal küzdve felemelem a fejem, és őröket látok."
+        "text_translation": "Fájdalommal küzdve felemelem a fejem, és üveges szemeket látok magamba bámulni."
       },
       {
         "type": "narrative",
@@ -170657,7 +170657,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "They're looking at me, but they aren't <I>seeing</I> me.",
-        "text_translation": "Az erő átjár."
+        "text_translation": "Rám néznek, de nem <I>látnak</I>."
       },
       {
         "type": "narrative",
@@ -170665,7 +170665,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Those are the eyes of robots, puppets.",
-        "text_translation": "Érzem, ahogy a testem elhagyom."
+        "text_translation": "Azok a robotok, bábuk szemei."
       },
       {
         "type": "narrative",
@@ -170673,7 +170673,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Someone kicks me in the face. The taste of blood fills my mouth.",
-        "text_translation": "A tudatom kitágul."
+        "text_translation": "Valaki arcon rúg. A vér íze tölti be a számat."
       },
       {
         "type": "narrative",
@@ -170681,7 +170681,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I curl up in a ball to protect myself as the blows keep on coming.",
-        "text_translation": "Körülöttem minden elhomályosul."
+        "text_translation": "Összegömbölyödöm, hogy védjem magam, ahogy a ütlegek zúdulnak rám."
       },
       {
         "type": "narrative",
@@ -170689,7 +170689,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The world is going dark...",
-        "text_translation": "De még hallom a harc hangjait."
+        "text_translation": "A világ elsötétül..."
       },
       {
         "type": "dialogue",
@@ -170700,7 +170700,7 @@
         "voice_class": "ウイルス",
         "voice_src": "voice/dm54/0000010b04",
         "text_original": "Think he's had enough?",
-        "text_translation": "Koujaku kiáltását."
+        "text_translation": "Szerinted elég volt neki?"
       },
       {
         "type": "dialogue",
@@ -170711,7 +170711,7 @@
         "voice_class": "トリップ",
         "voice_src": "voice/dm54/0000020b09",
         "text_original": "Probably.",
-        "text_translation": "Clear énekét."
+        "text_translation": "Valószínűleg."
       },
       {
         "type": "dialogue",
@@ -170722,7 +170722,7 @@
         "voice_class": "ウイルス",
         "voice_src": "voice/dm54/0000030b04",
         "text_original": "What do we do now?",
-        "text_translation": "Noiz billentyűzetének kattogását."
+        "text_translation": "Most mit csináljunk?"
       },
       {
         "type": "dialogue",
@@ -170733,7 +170733,7 @@
         "voice_class": "トリップ",
         "voice_src": "voice/dm54/0000040b09",
         "text_original": "Do?",
-        "text_translation": "Mink ütéseit."
+        "text_translation": "Csináljunk?"
       },
       {
         "type": "dialogue",
@@ -170744,7 +170744,7 @@
         "voice_class": "ウイルス",
         "voice_src": "voice/dm54/0000050b04",
         "text_original": "With Aoba.",
-        "text_translation": "És Ren hangját..."
+        "text_translation": "Aobával."
       },
       {
         "type": "dialogue",
@@ -170755,7 +170755,7 @@
         "voice_class": "トリップ",
         "voice_src": "voice/dm54/0000060b09",
         "text_original": "Hmm...",
-        "text_translation": "Aoba..."
+        "text_translation": "Hmm..."
       }
     ],
     "dm5400sl": [
@@ -170810,7 +170810,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I hate to admit it, but...",
-        "text_translation": "Itt vagyok, Aoba."
+        "text_translation": "Utálom beismerni, de..."
       },
       {
         "type": "narrative",
@@ -170818,7 +170818,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...I don't think I can fight anymore...",
-        "text_translation": "Várlak."
+        "text_translation": "...Nem hiszem, hogy tovább bírom harcolni..."
       }
     ],
     "dm5402": [
@@ -170839,7 +170839,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "My arms are trembling, but I muster the strength to push myself up.",
-        "text_translation": "Merre vagy?"
+        "text_translation": "A karjaim remegnek, de összeszedem az erőm, hogy felnyomjam magam."
       },
       {
         "type": "dialogue",
@@ -170850,7 +170850,7 @@
         "voice_class": "トリップ",
         "voice_src": "voice/dm54/0200030b09",
         "text_original": "You said it.",
-        "text_translation": "Kövesd a hangom."
+        "text_translation": "Ezt te mondod."
       },
       {
         "type": "dialogue",
@@ -170861,7 +170861,7 @@
         "voice_class": "ウイルス",
         "voice_src": "voice/dm54/0200040b04",
         "text_original": "We're very curious to see how long you can hold out.",
-        "text_translation": "Koncentrálj."
+        "text_translation": "Nagyon kíváncsiak vagyunk, meddig bírod."
       },
       {
         "type": "narrative",
@@ -170869,7 +170869,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "...Shit. I guess this is it.",
-        "text_translation": "Itt vagyok."
+        "text_translation": "...Francba. Azt hiszem, ennyi volt."
       }
     ],
     "dm5411": [
@@ -172125,7 +172125,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Just as I'm about to pass out, I hear a familiar voice.",
-        "text_translation": "Épp amikor elájulnék, egy ismerős hangot hallok."
+        "text_translation": "Abban a pillanatban, hogy elájulok, egy ismerős hangot hallok."
       },
       {
         "type": "narrative",
@@ -172133,7 +172133,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "No... more than one.",
-        "text_translation": "Aoba!"
+        "text_translation": "Nem... többen is."
       },
       {
         "type": "dialogue",
@@ -172144,7 +172144,7 @@
         "voice_class": "ミンク",
         "voice_src": "voice/dm54/2000020a05",
         "text_original": "Morphine, huh?",
-        "text_translation": "Hé, ébresztő!"
+        "text_translation": "Morphine, mi?"
       },
       {
         "type": "dialogue",
@@ -172155,7 +172155,7 @@
         "voice_class": "ノイズ",
         "voice_src": "voice/dm54/2000030a03",
         "text_original": "What a pain.",
-        "text_translation": "Aoba!"
+        "text_translation": "Micsoda macera."
       },
       {
         "type": "dialogue",
@@ -172166,7 +172166,7 @@
         "voice_class": "クリア",
         "voice_src": "voice/dm54/2000040a04",
         "text_original": "Master!",
-        "text_translation": "Felébredt!"
+        "text_translation": "Mester!"
       },
       {
         "type": "dialogue",
@@ -172177,7 +172177,7 @@
         "voice_class": "トリップ",
         "voice_src": "voice/dm54/2000050b09",
         "text_original": "Aw man.",
-        "text_translation": "Végre!"
+        "text_translation": "Jaj nekem."
       },
       {
         "type": "dialogue",
@@ -172188,7 +172188,7 @@
         "voice_class": "ウイルス",
         "voice_src": "voice/dm54/2000060b04",
         "text_original": "Seems we've been interrupted.",
-        "text_translation": "Aoba, hallasz?"
+        "text_translation": "Úgy tűnik, megzavartak minket."
       },
       {
         "type": "narrative",
@@ -172196,7 +172196,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "But before I can figure out what's going on, the darkness closes in.",
-        "text_translation": "Szállj ki belőle!"
+        "text_translation": "De mielőtt rájönnék, mi történik, a sötétség bezárul körülöttem."
       }
     ],
     "dm5430": [
@@ -174263,7 +174263,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Clear stands up and spreads his arms.",
-        "text_translation": "Clear stands up and spreads his arms."
+        "text_translation": "Clear feláll és széttárja a karját."
       },
       {
         "type": "narrative",
@@ -174271,7 +174271,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "What is he―<K>\r\nAnd then, Clear starts to sing.",
-        "text_translation": "What is he..."
+        "text_translation": "Mit csinál―<K> Aztán Clear énekelni kezd."
       },
       {
         "type": "narrative",
@@ -174279,7 +174279,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "His voice fills the space, drowning out all other sounds.",
-        "text_translation": "Aztán Clear énekelni kezd."
+        "text_translation": "A hangja betölti a teret, elnyomva az összes többi hangot."
       },
       {
         "type": "dialogue",
@@ -174290,7 +174290,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm54/9000010a01",
         "text_original": "Wow...",
-        "text_translation": "A hangja betölti a teret, elnyomva az összes többi hangot."
+        "text_translation": "Hűha..."
       },
       {
         "type": "dialogue",
@@ -174301,7 +174301,7 @@
         "voice_class": "紅雀",
         "voice_src": "voice/dm54/9000020a02",
         "text_original": "Whoa. You're canceling out the noise with your song? How's that even possible?",
-        "text_translation": "Hűha..."
+        "text_translation": "Hűha. Kiszűrőd a zajt az énekeddel? Hogy lehetséges ez?"
       },
       {
         "type": "dialogue",
@@ -174312,7 +174312,7 @@
         "voice_class": "紅雀",
         "voice_src": "voice/dm54/9000030a02",
         "text_original": "Shit! Back off!",
-        "text_translation": "Hűha. Kiszűröd a zajt az énekeddel? Hogy lehetséges ez?"
+        "text_translation": "A francba! Hátrálj!"
       },
       {
         "type": "narrative",
@@ -174320,7 +174320,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Some guards try to rush Clear, but Koujaku sends them and their Allmates flying.",
-        "text_translation": "A francba! Hátrálj!"
+        "text_translation": "Néhány őr megpróbál Clear-re rohanni, de Koujaku elküldi őket és az Allmate-jaikat a levegőbe."
       },
       {
         "type": "dialogue",
@@ -174331,7 +174331,7 @@
         "voice_class": "紅雀",
         "voice_src": "voice/dm54/9000040a02",
         "text_original": "Think you got it now?",
-        "text_translation": "Néhány őr megpróbál Clear-re rohanni, de Koujaku elküldi őket és az Allmate-jaikat a levegőbe."
+        "text_translation": "Megy most már?"
       },
       {
         "type": "dialogue",
@@ -174342,7 +174342,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm54/9000050a01",
         "text_original": "I'll give it another shot.",
-        "text_translation": "Megy most már?"
+        "text_translation": "Még egy próbát teszek."
       },
       {
         "type": "narrative",
@@ -174350,7 +174350,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I close my eyes again and try to concentrate. It feels like it might actually work this time.",
-        "text_translation": "Még egy próbát teszek."
+        "text_translation": "Újra lehunyom a szemem, és próbálok koncentrálni. Úgy érzem, ezúttal talán működhet."
       },
       {
         "type": "dialogue",
@@ -174361,7 +174361,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm54/9000060a01",
         "text_original": "...Ngh.",
-        "text_translation": "Újra lehunyom a szemem, és próbálok koncentrálni. Úgy érzem, ezúttal talán működhet."
+        "text_translation": "...Ngh."
       },
       {
         "type": "dialogue",
@@ -174372,7 +174372,7 @@
         "voice_class": "紅雀",
         "voice_src": "voice/dm54/9000070a02",
         "text_original": "Uryah!",
-        "text_translation": "...Ngh."
+        "text_translation": "Uryah!"
       },
       {
         "type": "narrative",
@@ -174380,7 +174380,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Koujaku forces back another group of guards.",
-        "text_translation": "Uryah!"
+        "text_translation": "Koujaku visszaszorít egy másik őrcsoportot."
       },
       {
         "type": "narrative",
@@ -174388,7 +174388,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Focus...",
-        "text_translation": "Koujaku visszaszorít egy másik őrcsoportot."
+        "text_translation": "Koncentrálj..."
       },
       {
         "type": "narrative",
@@ -174396,7 +174396,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Damn! It still isn't working.",
-        "text_translation": "Koncentrálj..."
+        "text_translation": "A francba! Még mindig nem működik."
       },
       {
         "type": "dialogue",
@@ -174407,7 +174407,7 @@
         "voice_class": "紅雀",
         "voice_src": "voice/dm54/9000080a02",
         "text_original": "No go?",
-        "text_translation": "A francba! Még mindig nem működik."
+        "text_translation": "Nem megy?"
       },
       {
         "type": "dialogue",
@@ -174418,7 +174418,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm54/9000090a01",
         "text_original": "I just need a little more...",
-        "text_translation": "Nem megy?"
+        "text_translation": "Még egy kicsit kell..."
       },
       {
         "type": "dialogue",
@@ -174429,7 +174429,7 @@
         "voice_class": "紅雀",
         "voice_src": "voice/dm54/9000100a02",
         "text_original": "Isn't there anything that could help you concentrate?",
-        "text_translation": "Még egy kicsit kell..."
+        "text_translation": "Nincs valami, ami segítene koncentrálni?"
       },
       {
         "type": "dialogue",
@@ -174440,7 +174440,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm54/9000110a01",
         "text_original": "Uh... Oh! I know! Maybe if I could see my own eyes.",
-        "text_translation": "Nincs valami, ami segítene koncentrálni?"
+        "text_translation": "Ó! Tudom! Ha látnám a saját szemem."
       },
       {
         "type": "dialogue",
@@ -174451,7 +174451,7 @@
         "voice_class": "紅雀",
         "voice_src": "voice/dm54/9000120a02",
         "text_original": "Your eyes... Like with a mirror?",
-        "text_translation": "Ó! Tudom! Ha látnám a saját szemem."
+        "text_translation": "A szemed... Mint egy tükörben?"
       },
       {
         "type": "narrative",
@@ -174459,7 +174459,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Koujaku thinks for a moment, then grins.",
-        "text_translation": "A szemed... Mint egy tükörben?"
+        "text_translation": "Koujaku gondolkodik egy pillanatig, aztán elvigyorodik."
       },
       {
         "type": "narrative",
@@ -174467,7 +174467,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "After he knocks back another set of guards, he crouches down in front of me and stabs his sword into the ground.",
-        "text_translation": "Koujaku gondolkodik egy pillanatig, aztán elvigyorodik."
+        "text_translation": "Miután visszaver egy újabb őrcsapatot, leguggol elém, és beledöfi a kardját a földbe."
       },
       {
         "type": "dialogue",
@@ -174478,7 +174478,7 @@
         "voice_class": "紅雀",
         "voice_src": "voice/dm54/9000130a02",
         "text_original": "How about this?",
-        "text_translation": "Miután visszaver egy újabb őrcsapatot, leguggol elém, és beledöfi a kardját a földbe."
+        "text_translation": "Mit szólsz ehhez?"
       },
       {
         "type": "narrative",
@@ -174486,7 +174486,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I see my face in the blade of the sword. I can use it as a mirror!",
-        "text_translation": "Mit szólsz ehhez?"
+        "text_translation": "A kard pengéjében meglátom az arcom. Használhatom tükörként!"
       },
       {
         "type": "dialogue",
@@ -174497,7 +174497,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm54/9000140a01",
         "text_original": "Thanks. I'll give it a try.",
-        "text_translation": "A kard pengéjében meglátom az arcom. Használhatom tükörként!"
+        "text_translation": "Kösz. Megpróbálom."
       },
       {
         "type": "narrative",
@@ -174505,7 +174505,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I stare into my reflection's eyes. The words fall from my lips unthinking.",
-        "text_translation": "Kösz. Megpróbálom."
+        "text_translation": "A tükörképem szemébe bámulok. A szavak önkéntelenül elhagyják a számat."
       },
       {
         "type": "dialogue",
@@ -174516,7 +174516,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm54/9000150a01",
         "text_original": "Let me in. Let me in.",
-        "text_translation": "A tükörképem szemébe bámulok. A szavak önkéntelenül elhagyják a számat."
+        "text_translation": "Engedj be. Engedj be."
       },
       {
         "type": "dialogue",
@@ -174527,7 +174527,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm54/9000160a01",
         "text_original": "Accept me. Let me in.",
-        "text_translation": "Engedj be. Engedj be."
+        "text_translation": "Fogadj el. Engedj be."
       },
       {
         "type": "dialogue",
@@ -174538,7 +174538,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm54/9000161a01",
         "text_original": "Let me in.",
-        "text_translation": "Fogadj el. Engedj be."
+        "text_translation": "Engedj be."
       },
       {
         "type": "narrative",
@@ -174546,7 +174546,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Little by little, the world around me fades.",
-        "text_translation": "Engedj be."
+        "text_translation": "Apránként a világ elhalványul körülöttem."
       },
       {
         "type": "narrative",
@@ -174554,7 +174554,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Clear's voice grows distant, swallowed by the sound of my heartbeat.",
-        "text_translation": "Apránként a világ elhalványul körülöttem."
+        "text_translation": "Clear hangja egyre távolabb kerül, elnyeli a szívverésem hangja."
       },
       {
         "type": "narrative",
@@ -174562,7 +174562,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "And beneath that, the faint sound of waves.",
-        "text_translation": "Clear hangja egyre távolabb kerül, elnyeli a szívverésem hangja."
+        "text_translation": "És az alatt, a hullámok halk zúgása."
       },
       {
         "type": "narrative",
@@ -174570,7 +174570,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I've heard this before...",
-        "text_translation": "És az alatt, a hullámok halk zúgása."
+        "text_translation": "Hallottam már ezt korábban..."
       },
       {
         "type": "narrative",
@@ -174578,7 +174578,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Long, long ago...",
-        "text_translation": "Hallottam már ezt korábban..."
+        "text_translation": "Réges-régen..."
       }
     ],
     "dm5500scr": [
@@ -182169,7 +182169,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm56/6000040a06",
         "text_original": "I don't know. I just got the sudden urge to do this.",
-        "text_translation": "Nem tudom. Hirtelen jött az urge, hogy ezt csináljam."
+        "text_translation": "Nem tudom. Csak hirtelen jött az urge, hogy ezt csináljam."
       },
       {
         "type": "dialogue",
@@ -182188,7 +182188,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I laugh a little and rest my head on Ren's shoulder.",
-        "text_translation": "Ren hozzám bújik, az arcomat nyalogatja."
+        "text_translation": "Kicsit felnevetek, és a fejem Ren vállára hajtom."
       },
       {
         "type": "narrative",
@@ -182196,7 +182196,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I can feel his heat... and all of a sudden, a loneliness wells up inside me.",
-        "text_translation": "Hé, ez csiklandoz!"
+        "text_translation": "Érzem a melegét... és hirtelen magány önt el."
       },
       {
         "type": "dialogue",
@@ -182207,7 +182207,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm56/6000060a01",
         "text_original": "...You're separate from me now, but this is still the only place I can see you in human form.",
-        "text_translation": "De nem hagyom abba."
+        "text_translation": "...Külön vagyok tőled, de ez még mindig az egyetlen hely, ahol emberi formában láthatlak."
       },
       {
         "type": "dialogue",
@@ -182218,7 +182218,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm56/6000070a06",
         "text_original": "Yes.",
-        "text_translation": "Mi történt veled?"
+        "text_translation": "Igen."
       },
       {
         "type": "dialogue",
@@ -182229,7 +182229,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm56/6000080a01",
         "text_original": "...It makes me kinda sad.",
-        "text_translation": "Nem tudom. Csak... közel akarok lenni hozzád."
+        "text_translation": "...Ez egy kicsit szomorúvá tesz."
       },
       {
         "type": "dialogue",
@@ -182240,7 +182240,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm56/6000090a06",
         "text_original": "......",
-        "text_translation": "De már itt vagy."
+        "text_translation": "......"
       },
       {
         "type": "dialogue",
@@ -182251,7 +182251,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm56/6000100a06",
         "text_original": "I'll still be with you as an Allmate, like always. Nothing's really going to change.",
-        "text_translation": "Nem elég közel."
+        "text_translation": "Továbbra is veled leszek Allmate-ként, mint mindig. Semmi sem változik igazán."
       },
       {
         "type": "dialogue",
@@ -182262,7 +182262,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm56/6000110a01",
         "text_original": "And I'm happy about that... but... um...",
-        "text_translation": "Ren szorosabban ölel."
+        "text_translation": "És ennek örülök... de... öhm..."
       },
       {
         "type": "dialogue",
@@ -182273,7 +182273,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm56/6000130a01",
         "text_original": "...It's not that I don't like the Allmate version of you...",
-        "text_translation": "A szívem hevesen ver."
+        "text_translation": "...Nem mintha nem szeretném az Allmate verziódat..."
       },
       {
         "type": "dialogue",
@@ -182284,7 +182284,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm56/6000140a01",
         "text_original": "But it makes me kinda sad that we can't, y'know, be together like this in the real world, I guess...",
-        "text_translation": "Ez... más, mint máskor."
+        "text_translation": "De egy kicsit szomorú, hogy nem lehetünk együtt, tudod, így a való világban... azt hiszem."
       },
       {
         "type": "dialogue",
@@ -182295,7 +182295,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm56/6000150a06",
         "text_original": "Aoba...",
-        "text_translation": "Igen. Mert ez valódi."
+        "text_translation": "Aoba..."
       },
       {
         "type": "dialogue",
@@ -182306,7 +182306,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm56/6000160a01",
         "text_original": "Never mind. I'm being weird.",
-        "text_translation": "Mindig is valódi volt."
+        "text_translation": "Felejtsd el. Fura vagyok."
       },
       {
         "type": "narrative",
@@ -182314,7 +182314,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I quickly pull away.",
-        "text_translation": "De soha nem éreztem így."
+        "text_translation": "Gyorsan elhúzódom."
       },
       {
         "type": "narrative",
@@ -182322,7 +182322,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I knew when I accepted Ren that this was how it would be. It's crazy to wish for something different now.",
-        "text_translation": "Én sem."
+        "text_translation": "Tudtam, amikor elfogadtam Rent, hogy ez lesz. Őrültség mást kívánni most."
       },
       {
         "type": "dialogue",
@@ -182333,7 +182333,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm56/6000170a01",
         "text_original": "Well, I guess it's about time for us to―",
-        "text_translation": "De most érzem."
+        "text_translation": "Nos, azt hiszem, itt az ideje, hogy―"
       },
       {
         "type": "dialogue",
@@ -182344,7 +182344,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm56/6000180a06",
         "text_original": "...!",
-        "text_translation": "És jó."
+        "text_translation": "...!"
       },
       {
         "type": "dialogue",
@@ -182355,7 +182355,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm56/6000190a01",
         "text_original": "R-Ren?!",
-        "text_translation": "Igen. Jó."
+        "text_translation": "R-Ren?!"
       },
       {
         "type": "narrative",
@@ -182363,7 +182363,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Before I can finish, Ren pulls me back.",
-        "text_translation": "Ren ajkai közelítenek az enyémekhez."
+        "text_translation": "Mielőtt befejezhetném, Ren visszahúz."
       },
       {
         "type": "narrative",
@@ -182371,7 +182371,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "His arms squeeze so tightly it hurts. His breath is hot against my ear.",
-        "text_translation": "......"
+        "text_translation": "Olyan szorosan ölel, hogy fáj. A lehelete forró a fülemnél."
       },
       {
         "type": "dialogue",
@@ -182382,7 +182382,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm56/6000200a06",
         "text_original": "...I don't want to go back.",
-        "text_translation": "A csók lágy és gyengéd."
+        "text_translation": "...Nem akarok visszamenni."
       },
       {
         "type": "dialogue",
@@ -182393,7 +182393,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm56/6000210a01",
         "text_original": "......",
-        "text_translation": "Mintha az egész világ eltűnt volna."
+        "text_translation": "......"
       },
       {
         "type": "dialogue",
@@ -182404,7 +182404,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm56/6000220a06",
         "text_original": "I want to be with you too. Like this.",
-        "text_translation": "Csak mi ketten."
+        "text_translation": "Én is veled akarok lenni. Így."
       },
       {
         "type": "dialogue",
@@ -182415,7 +182415,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm56/6000230a01",
         "text_original": "...Yeah.",
-        "text_translation": "Csak ez a pillanat."
+        "text_translation": "...Igen."
       },
       {
         "type": "dialogue",
@@ -182426,7 +182426,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm56/6000240a06",
         "text_original": "I know I shouldn't be saying this...",
-        "text_translation": "Aoba..."
+        "text_translation": "Tudom, hogy nem kéne ezt mondanom..."
       },
       {
         "type": "dialogue",
@@ -182437,7 +182437,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm56/6000250a06",
         "text_original": "But I want to... touch you more. That's how I feel.",
-        "text_translation": "Igen?"
+        "text_translation": "De jobban... hozzád akarok érni. Ezt érzem."
       },
       {
         "type": "narrative",
@@ -182445,7 +182445,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "His words surprise me, but they also make me happy.",
-        "text_translation": "Szeretlek."
+        "text_translation": "A szavai meglepnek, de boldoggá is tesznek."
       },
       {
         "type": "narrative",
@@ -182453,7 +182453,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I never thought I'd hear him say anything like that...",
-        "text_translation": "Én is szeretlek, Ren."
+        "text_translation": "Soha nem gondoltam, hogy ilyet mondana..."
       },
       {
         "type": "narrative",
@@ -182461,7 +182461,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Ren means everything to me. I want to show him how I feel.",
-        "text_translation": "Újra megcsókol."
+        "text_translation": "Ren mindent jelent nekem. Meg akarom mutatni neki, mit érzek."
       },
       {
         "type": "narrative",
@@ -182469,7 +182469,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I hug him back and press my cheek to his chest.",
-        "text_translation": "És hagyom, hogy elsodorjon az érzés."
+        "text_translation": "Visszaölelem, és az arcom a mellkasához nyomom."
       }
     ],
     "dm5661h": [
