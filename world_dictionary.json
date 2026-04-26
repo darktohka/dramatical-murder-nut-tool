@@ -275,7 +275,14 @@
         "dm0020 internal monologue: Uses casual/slang Hungarian (tegeződés) - 'pasas', 'nincs gáz', 'macerás'. Self-deprecating and sardonic about his voice attraction.",
         "dm0030: Casual Aoba at work, uses informal Hungarian (tegeződés) with Haga and the kids. Exasperated but fond with the kids.",
         "dm0090: Casual with Mizuki. Uses informal/slang Hungarian. Unfazed by Bug Bomb. Sarcastic about tattoos.",
-        "dm0100_vs: Witnesses Rhyme for first time. Curious but dismissive. Experiences sharp headache."
+        "dm0100_vs: Witnesses Rhyme for first time. Curious but dismissive. Experiences sharp headache.",
+        "dm0350sl-dm0360: Defiant with Noiz. Refuses to fight. Scared but stubborn. Internal monologue shows fear and indecision.",
+        "dm0361_vs: Relieved Koujaku arrived. Tries to break up fight between Koujaku and Noiz.",
+        "dm0362_vs: Confused by Clear's entrance. Tries to stop the escalating fight.",
+        "dm0370: Cowed by Granny's fury. No protest.",
+        "dm0380: Tired, reflective. Conversational with Koujaku about Mizuki. Exasperated with Noiz's cube spying.",
+        "dm0384: Exhausted, apathetic about the broken door.",
+        "dm0390: Tired at work. Sarcastic with the kids. Surprised by Noiz's arrival. Shocked by Noiz kissing Mio's hand."
       ]
     },
     "紅雀": {
@@ -284,10 +291,15 @@
       "speech_patterns": [
         "Very familiar with Aoba",
         "Supportive and protective",
-        "Elegant/refined manner of speaking"
+        "Elegant/refined manner of speaking",
+        "Easily provoked to violence around Noiz"
       ],
       "translation_notes": [
-        "dm0160: With fangirls. Flirty, protective of women. Notices Aoba looks sick. Mentions walking fans home."
+        "dm0160: With fangirls. Flirty, protective of women. Notices Aoba looks sick. Mentions walking fans home.",
+        "dm0361_vs: Bursts in to save Aoba. Aggressive and protective. Fights Noiz physically. Uses vulgar language when angry ('seggfej', 'kis szarházi').",
+        "dm0362_vs: Same scene, arrives after Clear. Threatens both intruders. Loses temper easily with Noiz.",
+        "dm0370: Cowed by Granny like everyone else.",
+        "dm0380: Conversational with Aoba about Mizuki. Worried friend. Almost fights Noiz again. Reveals Noiz is Ruff Rabbits. Apologetic for damaging Aoba's room."
       ]
     },
     "ミズキ": {
@@ -356,7 +368,8 @@
         "Whiny"
       ],
       "translation_notes": [
-        "dm0030: Kid trio member."
+        "dm0030: Kid trio member.",
+        "dm0390: Attacked at Hum-Drum with brothers. Gets hand kissed by Noiz. Face turns red, calls him 'pierced pervert'. Runs away screaming."
       ]
     },
     "ヨシエ": {
@@ -529,15 +542,22 @@
     },
     "Noiz": {
       "en_name": "Noiz",
-      "tone": "Taciturn, cold, repetitive.",
+      "tone": "Taciturn, cold, repetitive. Slightly more expressive around donuts.",
       "speech_patterns": [
         "Short commands ('Fight.')",
         "Dismissive ('What a joke.')",
-        "Repeats same word"
+        "Repeats same word",
+        "Surprisingly honest about liking sweet things"
       ],
       "translation_notes": [
         "dm0190_vs: Introduces himself via Aoba's handle. Demands fight.",
-        "dm0200_vs: Surprised by Ren's ability, retreats."
+        "dm0200_vs: Surprised by Ren's ability, retreats.",
+        "dm0350: Breaks into Aoba's room. Reveals he was the rabbit-headed ganker. Threatens Ren to force Aoba to fight.",
+        "dm0351-dm0360: Demands Aoba fight. Cold, dismissive. Tries to force Rhyme match. Twists Aoba's arm.",
+        "dm0361_vs-dm0362_vs: Fights Koujaku. Sarcastic ('Overcompensating?'). Dismissive of Clear.",
+        "dm0370: Silent. Pouts after Granny's scolding.",
+        "dm0380: Eats donut. Admits it's sweet. Reveals name 'Noiz' is Ruff Rabbits. Coldly dismissive of Rib. Leaves without goodbyes.",
+        "dm0390: Visits Hum-Drum Junk. Surprising gentle gesture - kisses Mio's hand. Says 'Violence isn't attractive for a girl.' Sarcastic about the pierced pervert comment."
       ]
     },
     "ウサギモドキリーダー": {
@@ -587,7 +607,12 @@
         "dm0300: First meeting. Calls Aoba Master. Gas mask. Fell from sky. Misterious.",
         "dm0301: Doesn't understand 'magician' joke.",
         "dm0302: Confused about umbrella question.",
-        "dm0310: Opens umbrella, spins it, walks away while spinning it. Says goodbye. Bizarre behavior continues."
+        "dm0310: Opens umbrella, spins it, walks away while spinning it. Says goodbye. Bizarre behavior continues.",
+        "dm0361_vs: Appears at window, calls 'Maaaaaster'. Bizarre timing.",
+        "dm0362_vs: Enters from balcony, sheared off lock. Oblivious to social norms. 'The door was closed, so I opened it.'",
+        "dm0370: Silent at Granny's scolding.",
+        "dm0380: Eats donut through gas mask (somehow). Thanks Master. Agrees to use front door next time. Bows formally before leaving.",
+        "dm0390: does not appear."
       ]
     },
   "story_events": {
@@ -1007,7 +1032,7 @@
       ]
     },
     "dm0320": {
-      "summary": "Aoba delivers a package to Mizuki at the Dry Juice base. They discuss forced Rhyme, Clear the gas-mask guy, Morphine rumors, and gang disappearances. Aoba gets a call from Yoshie — Granny collapsed.",
+      "summary": "Aoba delivers a package to Mizuki at the Dry Juice base. Mizuki warns about Morphine rumors, gang disappearances, and forced Rhyme. They discuss Clear. Aoba gets a call from Yoshie about Granny's collapse.",
       "characters": [
         "蒼葉",
         "ミズキ",
@@ -1051,6 +1076,127 @@
       ],
       "locations": [
         "Aoba's house"
+      ]
+    },
+    "dm0350sl": {
+      "summary": "Choice: Aoba fights back or calls Noiz a child.",
+      "characters": [
+        "蒼葉",
+        "Noiz"
+      ]
+    },
+    "dm0351": {
+      "summary": "Branch A: Aoba calls Noiz a tantrum-throwing child, insists on truth. Noiz throws him down mid-sentence.",
+      "characters": [
+        "蒼葉",
+        "Noiz"
+      ],
+      "locations": [
+        "Aoba's room"
+      ]
+    },
+    "dm0352": {
+      "summary": "Branch B: Aoba tries to knee Noiz, gets blocked and thrown to the floor. Noiz pins him.",
+      "characters": [
+        "蒼葉",
+        "Noiz"
+      ],
+      "locations": [
+        "Aoba's room"
+      ]
+    },
+    "dm0360": {
+      "summary": "Noiz pins Aoba down and twists his arm, demanding a Rhyme fight. Aoba refuses, doesn't want to involve Ren.",
+      "characters": [
+        "蒼葉",
+        "Noiz"
+      ],
+      "locations": [
+        "Aoba's room"
+      ]
+    },
+    "dm0360sl": {
+      "summary": "Choice: Aoba hears someone on the stairs or something on the roof.",
+      "characters": [
+        "蒼葉"
+      ],
+      "locations": [
+        "Aoba's room"
+      ]
+    },
+    "dm0361_vs": {
+      "summary": "Branch A: Koujaku bursts in from stairs, fights Noiz. They grapple. Clear appears at the window calling 'Master!'.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "Noiz",
+        "Clear"
+      ],
+      "locations": [
+        "Aoba's room"
+      ]
+    },
+    "dm0362_vs": {
+      "summary": "Branch B: Clear enters through the balcony (sheared off lock), then Koujaku bursts in. Three-way standoff with Noiz. Koujaku and Noiz nearly fight but Granny interrupts.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "Noiz",
+        "Clear"
+      ],
+      "locations": [
+        "Aoba's room"
+      ]
+    },
+    "dm0370": {
+      "summary": "Granny bursts in, roars at everyone to shut up, forces all four downstairs.",
+      "characters": [
+        "蒼葉",
+        "多江",
+        "紅雀",
+        "Noiz",
+        "Clear"
+      ],
+      "locations": [
+        "Aoba's room"
+      ]
+    },
+    "dm0380": {
+      "summary": "Granny serves donuts at the dining table. Noiz and Clear eat (Clear through his mask). Koujaku and Aoba talk about Mizuki acting weird. Noiz's listening cube eavesdrops. Noiz reveals he's Ruff Rabbits. Koujaku and Noiz almost fight. Granny ends it. Clear and Noiz leave. Aoba cleans up alone.",
+      "characters": [
+        "蒼葉",
+        "多江",
+        "紅雀",
+        "蓮",
+        "Noiz",
+        "Clear"
+      ],
+      "locations": [
+        "Aoba's house",
+        "Dining room"
+      ]
+    },
+    "dm0384": {
+      "summary": "Aoba notices the broken balcony door, decides to deal with it later.",
+      "characters": [
+        "蒼葉"
+      ],
+      "locations": [
+        "Aoba's room"
+      ]
+    },
+    "dm0390": {
+      "summary": "Next day at Hum-Drum Junk. The three kids (Kio, Nao, Mio) attack the shop. Noiz shows up, kids charge him. Noiz catches Mio and kisses her hand. Mio calls him a 'pierced pervert' and flees with her brothers.",
+      "characters": [
+        "蒼葉",
+        "キオ",
+        "ナオ",
+        "ミオ",
+        "Noiz",
+        "Junker"
+      ],
+      "locations": [
+        "Hum-Drum Junk"
       ]
     }
   },
