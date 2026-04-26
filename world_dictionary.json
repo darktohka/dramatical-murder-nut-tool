@@ -282,7 +282,20 @@
         "dm0370: Cowed by Granny's fury. No protest.",
         "dm0380: Tired, reflective. Conversational with Koujaku about Mizuki. Exasperated with Noiz's cube spying.",
         "dm0384: Exhausted, apathetic about the broken door.",
-        "dm0390: Tired at work. Sarcastic with the kids. Surprised by Noiz's arrival. Shocked by Noiz kissing Mio's hand."
+        "dm0390: Tired at work. Sarcastic with the kids. Surprised by Noiz's arrival. Shocked by Noiz kissing Mio's hand.",
+        "dm0400: Shocked and flustered after Noiz kisses him. Internal panic. Tries to rationalize the kiss. Confused by the gang recruitment offer.",
+        "dm0410_vs: Resists Noiz. No choice but to follow.",
+        "dm0420: Nervous witness to the standoff. Wants to stop the fight but powerless.",
+        "dm0421-dm0422: Tries to de-escalate the situation by calling to either Koujaku or Noiz.",
+        "dm0430_vs: Forced to fight in self-defense. Instinctively uses martial arts moves (karate chop, knee strike). Impressed by his own reflexes.",
+        "dm0440: Vulnerable and honest with Koujaku about the Rhyme voice. Anxious about work. Self-deprecating about being a failure as an adult.",
+        "dm0450: Shocked and horrified at Dry Juice's destruction. Emotional spiral seeing the empty territory. Furious about Mizuki's disappearance.",
+        "dm0460: Tense around Virus and Trip. Lets Koujaku take the lead with the yakuza.",
+        "dm0470: Runs from police with Koujaku. Resolute - swears to find who did this and make them pay.",
+        "dm0480: Reflects on danger at home. Panics at the threatening message about Mizuki. Almost runs out alone at midnight. Granny stops him. Ren calms him down.",
+        "dm0480: Annoyed by spam messages. Plays the mysterious game demo. Confused by the auto-playing character. Decides it's just spam and goes home.",
+        "dm0490: Anxious about Granny's safety after Dry Juice incident. Can't reach her by phone. Paranoia grows. Runs home frantically.",
+        "dm0020-dm0490: Aoba's speech in Hungarian becomes increasingly casual/slangy as he gets more comfortable. Uses 'az anyját', 'felbasz', 'rohadt', 'szar' etc. in stressful moments. Internal monologue is very colloquial."
       ]
     },
     "紅雀": {
@@ -299,7 +312,15 @@
         "dm0361_vs: Bursts in to save Aoba. Aggressive and protective. Fights Noiz physically. Uses vulgar language when angry ('seggfej', 'kis szarházi').",
         "dm0362_vs: Same scene, arrives after Clear. Threatens both intruders. Loses temper easily with Noiz.",
         "dm0370: Cowed by Granny like everyone else.",
-        "dm0380: Conversational with Aoba about Mizuki. Worried friend. Almost fights Noiz again. Reveals Noiz is Ruff Rabbits. Apologetic for damaging Aoba's room."
+        "dm0380: Conversational with Aoba about Mizuki. Worried friend. Almost fights Noiz again. Apologetic for damaging Aoba's room.",
+        "dm0420: Confronts Noiz at the Rhyme event. Protective of Aoba. Insults Noiz and Ruff Rabbits. Accepts Noiz's challenge. Uses 'kölök', 'seggfej', 'kis szarházi' for Noiz.",
+        "dm0421: Refuses to back down even when Aoba asks. Pride won't let him walk away from Noiz's insults.",
+        "dm0430_vs: Fights in the brawl alongside his crew. Escapes with Aoba when police arrive.",
+        "dm0440: Apologetic for losing his cool. Reassures Aoba about the Rhyme voice incident. Uses humor (Ren impression) to lighten the mood. Suggests visiting Dry Juice.",
+        "dm0450: Shocked by Dry Juice's destruction. Helps Aoba search. Angry at the perpetrators.",
+        "dm0460: Hostile toward Virus and Trip (yakuza). Spits on the ground. Deep-seated hatred for yakuza from his past.",
+        "dm0470: Escapes with Aoba when police raid. Supports Aoba's resolve to find the culprit.",
+        "dm0480: Not present (goes to talk to his gang)."
       ]
     },
     "ミズキ": {
@@ -337,7 +358,8 @@
         "Stutters when flustered"
       ],
       "translation_notes": [
-        "dm0030: Shop owner. Uses formal Hungarian. 180-degree personality flip when angered."
+        "dm0030: Shop owner. Uses formal Hungarian. 180-degree personality flip when angered.",
+        "dm0440: Answers phone call from Aoba. Perplexed but forgiving. Uses polite formal Hungarian."
       ]
     },
     "ナオ": {
@@ -467,7 +489,9 @@
         "Smooth-talking yakuza"
       ],
       "translation_notes": [
-        "dm0110_vs: Meets Aoba at Rhyme battle. Offers him to join yakuza."
+        "dm0110_vs: Meets Aoba at Rhyme battle. Offers him to join yakuza.",
+        "dm0460: Polite with Aoba, dismissive toward Koujaku. Defends yakuza as 'chill'. Reveals Dry Juice territory is under their protection.",
+        "dm0470: Helps Aoba and Koujaku escape police. Coordinates their getaway smoothly."
       ]
     },
     "トリップ": {
@@ -479,7 +503,9 @@
         "Forgets/misremembers things"
       ],
       "translation_notes": [
-        "dm0110_vs: With Virus. Calls Aoba his biggest fan."
+        "dm0110_vs: With Virus. Calls Aoba his biggest fan.",
+        "dm0460: Aggressive and accusatory toward Virus. Accuses him of betrayal. Fights with Virus.",
+        "dm0470: Coordinates escape from police. Signals 'One, two... three!' Charging into officers."
       ]
     },
     "芦島": {
@@ -557,7 +583,13 @@
         "dm0361_vs-dm0362_vs: Fights Koujaku. Sarcastic ('Overcompensating?'). Dismissive of Clear.",
         "dm0370: Silent. Pouts after Granny's scolding.",
         "dm0380: Eats donut. Admits it's sweet. Reveals name 'Noiz' is Ruff Rabbits. Coldly dismissive of Rib. Leaves without goodbyes.",
-        "dm0390: Visits Hum-Drum Junk. Surprising gentle gesture - kisses Mio's hand. Says 'Violence isn't attractive for a girl.' Sarcastic about the pierced pervert comment."
+        "dm0390: Visits Hum-Drum Junk. Surprising gentle gesture - kisses Mio's hand. Says 'Violence isn't attractive for a girl.' Sarcastic about the pierced pervert comment.",
+        "dm0400: Kisses Aoba on the lips without warning. Completely unfazed. Casually offers gang membership. Unbothered by Aoba's freakout. 'I kissed you.'",
+        "dm0401-dm0402: Insists Aoba join his gang. Stubborn. Will come back daily if refused.",
+        "dm0410_vs: Reveals he knows Aoba used to be strong. Drags Aoba to a Rhyme event. Uses Bunny Cube to pressure Aoba into fighting.",
+        "dm0420: Verbally spars with Koujaku. Insults Ribsteez as brain-dead and analog. Defends Ruff Rabbits as a business. Accepts Koujaku's challenge.",
+        "dm0422: Blames Koujaku for starting trouble. Dismissive.",
+        "dm0430_vs: Disappears when police arrive (leaves Aoba and Koujaku)."
       ]
     },
     "ウサギモドキリーダー": {
@@ -1197,6 +1229,191 @@
       ],
       "locations": [
         "Hum-Drum Junk"
+      ]
+    },
+    "dm0400": {
+      "summary": "Noiz kisses Aoba on the lips after the hand-kissing incident. Aoba freaks out. Noiz casually asks him to join his Rhyme gang (Ruff Rabbits).",
+      "characters": [
+        "蒼葉",
+        "蓮",
+        "Noiz"
+      ],
+      "locations": [
+        "Hum-Drum Junk"
+      ]
+    },
+    "dm0400sl": {
+      "summary": "Choice: Talk Noiz down or tell him to get lost.",
+      "characters": [
+        "蒼葉",
+        "Noiz"
+      ],
+      "locations": [
+        "Hum-Drum Junk"
+      ]
+    },
+    "dm0401": {
+      "summary": "Branch: Aoba tries to reason with Noiz. Noiz insists he'll only talk after Aoba joins. Standoff.",
+      "characters": [
+        "蒼葉",
+        "Noiz"
+      ],
+      "locations": [
+        "Hum-Drum Junk"
+      ]
+    },
+    "dm0402": {
+      "summary": "Branch: Aoba tells Noiz to get lost. Noiz says he'll come back every day until Aoba agrees. Aoba compares him to a stubborn child.",
+      "characters": [
+        "蒼葉",
+        "Noiz"
+      ],
+      "locations": [
+        "Hum-Drum Junk"
+      ]
+    },
+    "dm0410_vs": {
+      "summary": "Noiz mentions Aoba used to be strong, belongs in Rhyme. Aoba denies it. Noiz drags Aoba outside to a Rhyme event happening in front of the shop.",
+      "characters": [
+        "蒼葉",
+        "Noiz",
+        "蓮"
+      ],
+      "locations": [
+        "Hum-Drum Junk",
+        "Alleyway"
+      ]
+    },
+    "dm0420": {
+      "summary": "Aoba and Noiz watch a Rhyme event. Noiz pressures Aoba to fight by having a Bunny Cube steal his bag. Koujaku arrives and retrieves it. Ribsteez vs Ruff Rabbits standoff. Verbal confrontation escalates to near-violence. Crowd splits between Rhyme watchers and fight spectators.",
+      "characters": [
+        "蒼葉",
+        "Noiz",
+        "紅雀",
+        "蓮",
+        "Beni",
+        "Usui",
+        "Beni-Shigure members",
+        "Ruff Rabbit members"
+      ],
+      "locations": [
+        "Alleyway",
+        "Rhyme field"
+      ]
+    },
+    "dm0420sl": {
+      "summary": "Choice: Call out to Koujaku or to Noiz.",
+      "characters": [
+        "蒼葉"
+      ],
+      "locations": [
+        "Alleyway"
+      ]
+    },
+    "dm0421": {
+      "summary": "Branch: Aoba calls to Koujaku. Koujaku says he can't let Noiz talk shit, setting a bad example.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "Beni-Shigure members"
+      ],
+      "locations": [
+        "Alleyway"
+      ]
+    },
+    "dm0422": {
+      "summary": "Branch: Aoba tells Noiz to calm down. Noiz blames Koujaku and his crew, says they need to be sent to the junk heap.",
+      "characters": [
+        "蒼葉",
+        "Noiz"
+      ],
+      "locations": [
+        "Alleyway"
+      ]
+    },
+    "dm0430_vs": {
+      "summary": "Full brawl breaks out between Ribsteez and Ruff Rabbits. Aoba gets attacked, instinctively fights back (karate chops, knee strikes). Police led by Akushima raid the alley. Koujaku grabs Aoba and they escape.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "Noiz",
+        "悪島",
+        "Police officers",
+        "Beni-Shigure members",
+        "Ruff Rabbit members"
+      ],
+      "locations": [
+        "Alleyway"
+      ]
+    },
+    "dm0440": {
+      "summary": "Aftermath: Aoba tells Koujaku about hearing a voice in his head during Rhyme and instinctively knowing how to fight. Koujaku reassures him. Aoba remembers he abandoned work, calls Mr. Haga to apologize. They head to Dry Juice territory to check on Mizuki.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "蓮",
+        "Haga"
+      ],
+      "locations": [
+        "Old Residential District",
+        "Dry Juice territory"
+      ]
+    },
+    "dm0450": {
+      "summary": "Aoba and Koujaku arrive at Dry Juice territory to find it deserted. All Dry Juice tags painted over with Morphine symbols. They find bloodstains, evidence of struggle. Mizuki is missing.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "蓮"
+      ],
+      "locations": [
+        "Dry Juice territory"
+      ]
+    },
+    "dm0460": {
+      "summary": "Virus and Trip arrive. Koujaku is hostile toward yakuza. Virus reveals area is under their protection. They didn't see the attack happen. Rib vs yakuza tension. Offer to help.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "ウイルス",
+        "トリップ"
+      ],
+      "locations": [
+        "Dry Juice territory"
+      ]
+    },
+    "dm0470": {
+      "summary": "Police raid. Trip helps them escape by charging the officers. Aoba and Koujaku split from Virus/Trip. Aoba swears to find who did this and make them pay if Mizuki is hurt.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "ウイルス",
+        "トリップ",
+        "Police officers"
+      ],
+      "locations": [
+        "Yukisagi",
+        "Business district"
+      ]
+    },
+    "dm0480": {
+      "summary": "Aoba goes to Mizuki's shop. Gets bombarded with spam emails from 'Damsel in Distress'. Downloads a mysterious game demo that auto-plays. Confused, decides it's just spam and heads home.",
+      "characters": [
+        "蒼葉",
+        "蓮"
+      ],
+      "locations": [
+        "Old Residential District"
+      ]
+    },
+    "dm0490": {
+      "summary": "Evening in town. Aoba is anxious after the game demo showed an old woman kidnapped by bats. Can't reach Granny by phone. Paranoia about Dry Juice destruction makes him fear the worst. Runs home frantically.",
+      "characters": [
+        "蒼葉",
+        "蓮"
+      ],
+      "locations": [
+        "Old Residential District"
       ]
     }
   },
