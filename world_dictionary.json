@@ -46,11 +46,11 @@
     },
     "ウイルス": {
       "en": "Virus",
-      "notes": "Antagonist. Do not translate."
+      "notes": "Yakuza, four-eyes/glasses. Old acquaintance of Aoba. Calm, teasing demeanor."
     },
     "トリップ": {
       "en": "Trip",
-      "notes": "Virus's partner. Do not translate."
+      "notes": "Yakuza, big guy. Old acquaintance of Aoba. Casual, blunt, slightly dumb."
     },
     "竜峰": {
       "en": "Ryūhō",
@@ -95,6 +95,42 @@
     "卯水": {
       "en": "Usui",
       "notes": "Rhyme referee/judge. Eight-armed female figure with deep masculine voice. Presides over all Rhyme battles."
+    },
+    "芦島": {
+      "en": "Akushima",
+      "notes": "Corrupt detective. Loud, foul-mouthed. Called the Grim Reaper of the Old Residential District."
+    },
+    "Ashima": {
+      "en": "Akushima",
+      "notes": "Alternate spelling of 芦島."
+    },
+    "ベニ": {
+      "en": "Beni",
+      "notes": "Koujaku's Allmate. A white bird-like drone."
+    },
+    "紅雀メンバーＡ": {
+      "en": "Beni-Shigure Member A",
+      "notes": "Casual gang member."
+    },
+    "Noiz": {
+      "en": "Noiz",
+      "notes": "Blonde foreigner. Mysterious, taciturn. Knows Aoba's name. Handle: Sly Blue."
+    },
+    "ウサギモドキリーダー": {
+      "en": "Rabbit Leader",
+      "notes": "Rhyme opponent with rabbit head. Announcer-like, uses Rhyme commands."
+    },
+    "ウサギモドキ": {
+      "en": "Rabbit",
+      "notes": "Rabbit-headed enemy in Rhyme field."
+    },
+    "ナイン": {
+      "en": "Nine",
+      "notes": "Mysterious figure in Aoba's dream/memory. Appears on a beach."
+    },
+    "Clear": {
+      "en": "Clear",
+      "notes": "Mysterious man in gas mask. Calls Aoba 'Master'. Fell from the sky. Claims he carried Aoba back yesterday. Bizarre, childlike demeanor."
     }
   },
   "place_names": {
@@ -199,6 +235,30 @@
     "Fox Heel Drop": {
       "hu": "Fox Heel Drop",
       "notes": "Fighting technique Mizuki made up, attributing it to Aoba's skill."
+    },
+    "Akushima": {
+      "hu": "Akusima",
+      "notes": "Corrupt detective. Grim Reaper of the Old Residential District. Keep name as Akusima."
+    },
+    "Beni-Shigure": {
+      "hu": "Beni-Shigure",
+      "notes": "Koujaku's Rib gang. Name kept as-is. The Crimson Rain."
+    },
+    "JUBILATION": {
+      "hu": "JUBILATION",
+      "notes": "Rhyme attack command Aoba uses instinctively. Keep as-is."
+    },
+    "Sly Blue": {
+      "hu": "Sly Blue",
+      "notes": "Aoba's Rhyme handle. Keep as-is."
+    },
+    "Online Mode": {
+      "hu": "Online Mód",
+      "notes": "Rhyme battle mode where Allmates appear in humanoid form."
+    },
+    "ganking": {
+      "hu": "elrablás/rabolás",
+      "notes": "Forced Rhyme battles. No Usui, no rules. Used by Koujaku to describe what happened to Aoba."
     }
   },
   "character_speech_logs": {
@@ -226,7 +286,9 @@
         "Supportive and protective",
         "Elegant/refined manner of speaking"
       ],
-      "translation_notes": []
+      "translation_notes": [
+        "dm0160: With fangirls. Flirty, protective of women. Notices Aoba looks sick. Mentions walking fans home."
+      ]
     },
     "ミズキ": {
       "en_name": "Mizuki",
@@ -237,7 +299,8 @@
         "Occasional humor"
       ],
       "translation_notes": [
-        "dm0090: Rescues Aoba from Bug Bomb. Rough casual speech. Discusses Rhyme vs Rib, disappearances, Morphine. Uses tegeződés."
+        "dm0090: Rescues Aoba from Bug Bomb. Rough casual speech. Discusses Rhyme vs Rib, disappearances, Morphine. Uses tegeződés.",
+        "dm0320: At Dry Juice base. Warm with Aoba but serious about Morphine. Protective older-brother tone. Warns Aoba about danger seriously. Uses tegeződés with Aoba but shifts to serious tone when talking about disappearances."
       ]
     },
     "電話の人": {
@@ -381,8 +444,152 @@
       "translation_notes": [
         "dm0100_vs: Announcing Rhyme battle. Uses formal Hungarian, energetic announcer tone."
       ]
-    }
-  },
+    },
+    "ウイルス": {
+      "en_name": "Virus",
+      "tone": "Calm, teasing, polite but with an edge.",
+      "speech_patterns": [
+        "Polite Hungarian (önözés)",
+        "Teasing Aoba about his past",
+        "Smooth-talking yakuza"
+      ],
+      "translation_notes": [
+        "dm0110_vs: Meets Aoba at Rhyme battle. Offers him to join yakuza."
+      ]
+    },
+    "トリップ": {
+      "en_name": "Trip",
+      "tone": "Casual, blunt, slightly dumb.",
+      "speech_patterns": [
+        "Informal",
+        "Blunt observations",
+        "Forgets/misremembers things"
+      ],
+      "translation_notes": [
+        "dm0110_vs: With Virus. Calls Aoba his biggest fan."
+      ]
+    },
+    "芦島": {
+      "en_name": "Akushima",
+      "tone": "Loud, aggressive, foul-mouthed.",
+      "speech_patterns": [
+        "Yelling",
+        "Swearing heavily",
+        "Corrupt cop authority"
+      ],
+      "translation_notes": [
+        "dm0110_vs: Breaks up Rhyme battle. Mentions arresting everyone."
+      ]
+    },
+    "ファンの女子Ａ": {
+      "en_name": "Fan Girl A",
+      "tone": "Giggly, excitable, defends Koujaku.",
+      "speech_patterns": [
+        "Short excited phrases",
+        "Kyaaa sounds",
+        "Defends Koujaku's honor"
+      ],
+      "translation_notes": [
+        "dm0160: Koujaku fan. Comments on Aoba's long hair.",
+        "dm0060: With another fan and Koujaku."
+      ]
+    },
+    "ファンの女子Ｂ": {
+      "en_name": "Fan Girl B",
+      "tone": "Giggly, excitable, perceptive.",
+      "speech_patterns": [
+        "Short excited phrases",
+        "Notices details others miss"
+      ],
+      "translation_notes": [
+        "dm0160: Notices Aoba's long hair first. Says it's cute.",
+        "dm0060: With another fan and Koujaku."
+      ]
+    },
+    "ベニ": {
+      "en_name": "Beni",
+      "tone": "Playful, wise-cracking.",
+      "speech_patterns": [
+        "Short quips",
+        "Says man must accept women's affection"
+      ],
+      "translation_notes": [
+        "dm0160: Koujaku's Allmate. Brief lines."
+      ]
+    },
+    "紅雀メンバーＡ": {
+      "en_name": "Beni-Shigure Member A",
+      "tone": "Casual, friendly.",
+      "speech_patterns": [
+        "Short greeting"
+      ],
+      "translation_notes": [
+        "dm0160: Greets Aoba on the street."
+      ]
+    },
+    "Noiz": {
+      "en_name": "Noiz",
+      "tone": "Taciturn, cold, repetitive.",
+      "speech_patterns": [
+        "Short commands ('Fight.')",
+        "Dismissive ('What a joke.')",
+        "Repeats same word"
+      ],
+      "translation_notes": [
+        "dm0190_vs: Introduces himself via Aoba's handle. Demands fight.",
+        "dm0200_vs: Surprised by Ren's ability, retreats."
+      ]
+    },
+    "ウサギモドキリーダー": {
+      "en_name": "Rabbit Leader",
+      "tone": "Announcer-like, uses leetspeak/typo style.",
+      "speech_patterns": [
+        "Sets Rhyme parameters ('Set: DEATH!')",
+        "Reports stats"
+      ],
+      "translation_notes": [
+        "dm0190_vs: Oversees forced Rhyme match. Talks oddly.",
+        "dm0200_vs: Reports damage numbers, panics at shield recovery."
+      ]
+    },
+    "ウサギモドキ": {
+      "en_name": "Rabbit",
+      "tone": "Subordinate, echoes leader.",
+      "speech_patterns": [
+        "Echoes orders ('Roger!')",
+        "Simple phrases"
+      ],
+      "translation_notes": [
+        "dm0190_vs: Follows leader, attacks Aoba.",
+        "dm0200_vs: Participates in attack."
+      ]
+    },
+    "ナイン": {
+      "en_name": "Nine",
+      "tone": "Silent in this scene, only says ......",
+      "speech_patterns": [
+        "Silent"
+      ],
+      "translation_notes": [
+        "dm0220: First appearance. Aoba's dream/memory on a beach. Only says '......'"
+      ]
+    },
+    "Clear": {
+      "en_name": "Clear",
+      "tone": "Formal but strange, calls Aoba 'Master'. Innocent yet bizarre.",
+      "speech_patterns": [
+        "Calls Aoba 'Mester' (Master)",
+        "Formal Hungarian (önözi Aobát)",
+        "Oblivious to social norms",
+        "Repeats himself"
+      ],
+      "translation_notes": [
+        "dm0300: First meeting. Calls Aoba Master. Gas mask. Fell from sky. Misterious.",
+        "dm0301: Doesn't understand 'magician' joke.",
+        "dm0302: Confused about umbrella question.",
+        "dm0310: Opens umbrella, spins it, walks away while spinning it. Says goodbye. Bizarre behavior continues."
+      ]
+    },
   "story_events": {
     "dm0020": {
       "summary": "Aoba works at Hum-Drum Junk, takes a phone call from a customer. The customer is clearly attracted to Aoba's voice. Aoba skillfully manipulates the situation into a sale. Narrates his technique of using his voice to push products.",
@@ -486,6 +693,364 @@
       ],
       "locations": [
         "Aoyagi Street"
+      ]
+    },
+    "dm0110_vs": {
+      "summary": "Aoba bumps into Virus and Trip (yakuza, old acquaintances). They talk about Rhyme, Aoba's past fighting. Akushima (corrupt detective) raids the Rhyme event. Everyone scatters.",
+      "characters": [
+        "蒼葉",
+        "蓮",
+        "ウイルス",
+        "トリップ",
+        "卯水",
+        "芦島"
+      ],
+      "locations": [
+        "Aoyagi Street"
+      ]
+    },
+    "dm0120_vs": {
+      "summary": "Aoba nearly gets run over by a mysterious motorcyclist who stares at him intensely and drives off without speaking.",
+      "characters": [
+        "蒼葉",
+        "蓮"
+      ],
+      "locations": [
+        "Aoyagi Street"
+      ]
+    },
+    "dm0130": {
+      "summary": "Aoba returns home. Granny Tae scolds him for forgetting to lock the door. They have dinner. Aoba gets a headache and takes his medicine. Reflects on his absent parents and his simple life with Granny.",
+      "characters": [
+        "蒼葉",
+        "多江"
+      ],
+      "locations": [
+        "Aoba's house"
+      ]
+    },
+    "dm0140": {
+      "summary": "Aoba reflects on Midorijima history from the balcony. Toue Corporation built Platinum Jail, pushed residents out. Aoba plays the mysterious old RPG game from the email on his Coil.",
+      "characters": [
+        "蒼葉",
+        "蓮"
+      ],
+      "locations": [
+        "Aoba's house"
+      ]
+    },
+    "dm0150": {
+      "summary": "Next day at Hum-Drum. Aoba has a bad headache. Mr. Haga asks him to do an express delivery to the east quarter.",
+      "characters": [
+        "蒼葉",
+        "羽賀",
+        "凡人くん"
+      ],
+      "locations": [
+        "Hum-Drum Junk"
+      ]
+    },
+    "dm0160": {
+      "summary": "Aoba walks through Koujaku territory. Sees Beni-Shigure tags. Meets Koujaku with his fangirls. They walk together briefly. The fangirls comment on his long hair.",
+      "characters": [
+        "蒼葉",
+        "蓮",
+        "紅雀",
+        "ベニ",
+        "紅雀メンバーA",
+        "ファンの女子A",
+        "ファンの女子B"
+      ],
+      "locations": [
+        "Aoyagi Street",
+        "East Quarter"
+      ]
+    },
+    "dm0160sl": {
+      "summary": "Choice: Aoba either smacks the girl's hand away or hesitates when she reaches for his hair.",
+      "characters": [
+        "蒼葉"
+      ],
+      "locations": [
+        "East Quarter"
+      ]
+    },
+    "dm0161": {
+      "summary": "Aoba smacks the girl's hand away. Koujaku smooths things over, lies that Aoba is shy around women.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "ファンの女子Ａ",
+        "ファンの女子Ｂ"
+      ],
+      "locations": [
+        "East Quarter"
+      ]
+    },
+    "dm0162": {
+      "summary": "Aoba hesitates but Koujaku diverts the girl's attention before he has to act. Aoba is grateful.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "ファンの女子Ａ",
+        "ファンの女子Ｂ"
+      ],
+      "locations": [
+        "East Quarter"
+      ]
+    },
+    "dm0170": {
+      "summary": "Aoba thanks Koujaku, continues delivery. Sees a mumbling man on the roadside, notes there are more such people lately.",
+      "characters": [
+        "蒼葉"
+      ],
+      "locations": [
+        "East Quarter"
+      ]
+    },
+    "dm0180": {
+      "summary": "Aoba walks through dark alleys full of restaurants. Feels someone staring. Genuine worry from Ren about Aoba's stomach.",
+      "characters": [
+        "蒼葉",
+        "蓮"
+      ],
+      "locations": [
+        "East Quarter"
+      ]
+    },
+    "dm0189_vs": {
+      "summary": "Aoba is forcibly pulled into a Rhyme field against his will. World changes around him.",
+      "characters": [
+        "蒼葉"
+      ],
+      "locations": [
+        "Rhyme field"
+      ]
+    },
+    "dm0190_vs": {
+      "summary": "Aoba's first involuntary Rhyme battle. He sees Ren's Online form. Confronted by rabbit-headed enemies and a blonde foreigner named Noiz. Noiz knows Aoba's name and demands he fight.",
+      "characters": [
+        "蒼葉",
+        "蓮",
+        "Noiz",
+        "ウサギモドキ",
+        "ウサギモドキリーダー"
+      ],
+      "locations": [
+        "Rhyme field"
+      ]
+    },
+    "dm0200_vs": {
+      "summary": "Aoba instinctively fights in Rhyme. Sets JUBILATION. Ren attacks. Noiz is surprised by Ren's speed. Aoba blocks DEMOLISH, shield depletes but rapidly recovers. Noiz retreats alarmed.",
+      "characters": [
+        "蒼葉",
+        "蓮",
+        "Noiz",
+        "ウサギモドキ",
+        "ウサギモドキリーダー"
+      ],
+      "locations": [
+        "Rhyme field"
+      ]
+    },
+    "dm0210": {
+      "summary": "Aoba wakes up back at the shop. Ren's data is corrupted. Aoba's memories of the fight's end are corrupted too. He collapses from exhaustion/hallucinations (sees Ren with eight legs).",
+      "characters": [
+        "蒼葉",
+        "蓮"
+      ],
+      "locations": [
+        "Hum-Drum Junk"
+      ]
+    },
+    "dm0220": {
+      "summary": "Aoba rests at home after collapsing. Takes medicine, listens to music to relax. Falls into a dream memory of sitting on a beach with a person called Nine.",
+      "characters": [
+        "蒼葉",
+        "ナイン"
+      ],
+      "locations": [
+        "Aoba's house",
+        "Dream beach"
+      ]
+    },
+    "dm0230": {
+      "summary": "Aoba is woken up by Beni. Koujaku is visiting for dinner. They eat with Granny. Banter about Aoba sleeping in. Koujaku stays the night.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "ベニ",
+        "多江"
+      ],
+      "locations": [
+        "Aoba's house"
+      ]
+    },
+    "dm0240": {
+      "summary": "Aoba tells Granny his headaches are worse. She adjusts his prescription. Aoba heads upstairs to find Koujaku.",
+      "characters": [
+        "蒼葉",
+        "多江"
+      ],
+      "locations": [
+        "Aoba's house"
+      ]
+    },
+    "dm0250": {
+      "summary": "Koujaku smoking on the balcony. He teases Aoba about his long hair. Aoba explains he has feeling in his hair. He tells Koujaku about the forced Rhyme match. Koujaku explains 'ganking' and leaves, troubled.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "ベニ",
+        "蓮"
+      ],
+      "locations": [
+        "Aoba's house",
+        "Balcony"
+      ]
+    },
+    "dm0260": {
+      "summary": "Aoba reflects on Rhyme alone. Receives spam about new Allmate models. Performs maintenance on Ren, swapping chips. Has his forehead-nuzzling ritual with Ren.",
+      "characters": [
+        "蒼葉",
+        "蓮"
+      ],
+      "locations": [
+        "Aoba's room"
+      ]
+    },
+    "dm0261": {
+      "summary": "Aoba teases Ren that his response is 'just like him'.",
+      "characters": [
+        "蒼葉",
+        "蓮"
+      ],
+      "locations": [
+        "Aoba's room"
+      ]
+    },
+    "dm0262": {
+      "summary": "Ren tries a joke ('Thank you times five million, baby'). Aoba laughs and tells him to stick to the usual.",
+      "characters": [
+        "蒼葉",
+        "蓮"
+      ],
+      "locations": [
+        "Aoba's room"
+      ]
+    },
+    "dm0270": {
+      "summary": "Aoba nuzzles Ren and puts him to bed.",
+      "characters": [
+        "蒼葉",
+        "蓮"
+      ],
+      "locations": [
+        "Aoba's room"
+      ]
+    },
+    "dm0280": {
+      "summary": "Next day at Hum-Drum. Haga reveals the delivery customer doesn't exist - it may have been a prank. Aoba suspects it's related to the forced Rhyme match.",
+      "characters": [
+        "蒼葉",
+        "羽賀"
+      ],
+      "locations": [
+        "Hum-Drum Junk"
+      ]
+    },
+    "dm0290": {
+      "summary": "Aoba works alone at Hum-Drum. The three kids (Kio, Nao, Mio) come and cause chaos, breaking things. Aoba kicks them out.",
+      "characters": [
+        "蒼葉",
+        "キオ",
+        "ナオ",
+        "ミオ",
+        "凡人くん"
+      ],
+      "locations": [
+        "Hum-Drum Junk"
+      ]
+    },
+    "dm0300": {
+      "summary": "Clear crash-lands from the sky in front of the shop. He calls Aoba 'Master', claims he carried Aoba home yesterday. Gas mask, bizarre speech. Aoba kicks him. Clear pulls out a vinyl umbrella from his pocket.",
+      "characters": [
+        "蒼葉",
+        "Clear"
+      ],
+      "locations": [
+        "Hum-Drum Junk"
+      ]
+    },
+    "dm0301": {
+      "summary": "Aoba asks if Clear is a magician. Clear doesn't understand.",
+      "characters": [
+        "蒼葉",
+        "Clear"
+      ]
+    },
+    "dm0302": {
+      "summary": "Aoba asks about the umbrella. Clear says he'll try magic next time.",
+      "characters": [
+        "蒼葉",
+        "Clear"
+      ]
+    },
+    "dm0310": {
+      "summary": "Clear leaves spinning his umbrella. Aoba goes back inside to clean up the mess from the kids.",
+      "characters": [
+        "蒼葉",
+        "Clear"
+      ],
+      "locations": [
+        "Hum-Drum Junk"
+      ]
+    },
+    "dm0320": {
+      "summary": "Aoba delivers a package to Mizuki at the Dry Juice base. They discuss forced Rhyme, Clear the gas-mask guy, Morphine rumors, and gang disappearances. Aoba gets a call from Yoshie — Granny collapsed.",
+      "characters": [
+        "蒼葉",
+        "ミズキ",
+        "ヨシエ"
+      ],
+      "locations": [
+        "Dry Juice base",
+        "Black Needle"
+      ]
+    },
+    "dm0330": {
+      "summary": "Aoba rushes to Delivery Works. Granny threw out her back, not a stroke. Aoba carries her home. They have a heartfelt conversation about childhood and Granny raising him.",
+      "characters": [
+        "蒼葉",
+        "多江",
+        "蓮",
+        "紅雀"
+      ],
+      "locations": [
+        "Delivery Works",
+        "Streets"
+      ]
+    },
+    "dm0340": {
+      "summary": "Koujaku stays with Aoba at the hospital overnight. Aoba reflects on Clear's claim about recognizing his voice. Next day he goes to work.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "ヨシエ"
+      ],
+      "locations": [
+        "Hospital"
+      ]
+    },
+    "dm0350": {
+      "summary": "Aoba comes home to find Noiz has broken into his room. Noiz reveals he was the rabbit-headed ganker and orchestrated the false delivery. He demands a rematch and threatens Ren.",
+      "characters": [
+        "蒼葉",
+        "蓮",
+        "Noiz"
+      ],
+      "locations": [
+        "Aoba's house"
       ]
     }
   },
