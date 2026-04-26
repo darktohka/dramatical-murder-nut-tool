@@ -108,6 +108,51 @@ TRAP
 - The tail consists of: `*(this+7)` as u32 + `*(this+8)` as u8 + `*(this+33)` as u8
 - Source/name can be **null** (for anonymous inner closures), not just strings — this was a critical bug to fix
 
+### Tail Fields (6 bytes)
+
+The 6-byte tail at the end of each FunctionProto corresponds to three fields in the
+Squirrel `SQFunctionProto` struct (offsets relative to struct base):
+
+| Offset | Size | Field | Description |
+|--------|------|-------|-------------|
+| 28     | 4    | `_stacksize` | Maximum stack depth needed by the function (locals + temporaries) |
+| 32     | 1    | `_bgenerator` | Boolean: 1 if function contains `yield` (is a generator), 0 otherwise |
+| 33     | 1    | `_varparams` | Boolean: 1 if function uses `...` variadic arguments, 0 otherwise |
+
+Empirical observations across 1330 NUT files:
+- `_stacksize` varies from 1 to ~200+, correlates with function complexity
+- `_bgenerator` is 0 for almost all functions (generators are rare)
+- `_varparams` is typically 0, rarely 1 (seen on class constructors which accept any args)
+
+> **Note**: The struct offset 28 corresponds to `this[7]` in the game's 32-bit DWORD-based
+> struct layout. The standard Squirrel source places `_stacksize` at offset 24 and
+> `_bgenerator` at offset 28, but the game's binary has the fields reordered with
+> `_stacksize` at offset 28.
+
+### Extra Data (count[6] × 8 bytes)
+
+The `extra_data` section stores inline data at struct offset 96 (`this[24]`), immediately
+after the header fields. Each record is 8 bytes:
+
+```
+struct {
+    u32 position;   // instruction index or position marker
+    u32 metadata;   // 4 bytes encoding opcode/scope info
+};
+```
+
+The data appears to be related to per-opcode metadata or local variable scope
+information. The `position` field typically increments from 0 and the final entry
+often has the sentinel value `0x0000ff13`.
+
+In the standard Squirrel VM, the equivalent structure would be the `_lineinfos` or
+`_outervalues` arrays, but the game uses a compact 8-byte format instead of the
+standard structures.
+
+The extra data is stored **inline** in the struct's single malloc block — the
+FunctionProto allocator (`sub_4174B0`) reserves space at `this[24]` for
+`2 × count[6]` DWORDs before the literal/param/function/local/etc. array pointers.
+
 ### Why empty-string vs null matters
 
 Inner functions have their `name` field as `OT_NULL`, not `OT_STRING` with length 0. Converting null to empty `String` then writing it back changes the output (null → zero-length string), breaking byte-perfection.
