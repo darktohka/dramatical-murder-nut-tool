@@ -295,7 +295,16 @@
         "dm0480: Reflects on danger at home. Panics at the threatening message about Mizuki. Almost runs out alone at midnight. Granny stops him. Ren calms him down.",
         "dm0480: Annoyed by spam messages. Plays the mysterious game demo. Confused by the auto-playing character. Decides it's just spam and goes home.",
         "dm0490: Anxious about Granny's safety after Dry Juice incident. Can't reach her by phone. Paranoia grows. Runs home frantically.",
-        "dm0020-dm0490: Aoba's speech in Hungarian becomes increasingly casual/slangy as he gets more comfortable. Uses 'az anyját', 'felbasz', 'rohadt', 'szar' etc. in stressful moments. Internal monologue is very colloquial."
+        "dm0020-dm0490: Aoba's speech in Hungarian becomes increasingly casual/slangy as he gets more comfortable. Uses 'az anyját', 'felbasz', 'rohadt', 'szar' etc. in stressful moments. Internal monologue is very colloquial.",
+        "dm0500-dm0600: Under Mink's captivity. Defiant but scared. Internal monologue shows self-loathing for needing Mink's help.",
+        "dm0610: Uses his voice power on purpose for the first time to recruit Noiz. Hesitant but determined.",
+        "dm0620-dm0690: During Keisen rescue mission. Team player, exasperated by constant bickering. Shows growing leadership.",
+        "dm0700_scr-dm0710_scr: Inside Mizuki's mindscape. Confused and empathetic.",
+        "dm0780-dm0790: Vulnerable and reflective after returning home.",
+        "dm0800-dm0810: Learns truth about his power from Granny. Shocked, guilty, determined.",
+        "dm0830: Private moment with Granny. Emotionally open. Apologetic. Promises to return.",
+        "dm0840-dm0845: Alone in his room. Tormented by guilt. Resolves to move forward.",
+        "dm0850-dm0860: Woken by Virus's call. Scared but takes charge during police escape."
       ]
     },
     "紅雀": {
@@ -320,7 +329,14 @@
         "dm0450: Shocked by Dry Juice's destruction. Helps Aoba search. Angry at the perpetrators.",
         "dm0460: Hostile toward Virus and Trip (yakuza). Spits on the ground. Deep-seated hatred for yakuza from his past.",
         "dm0470: Escapes with Aoba when police raid. Supports Aoba's resolve to find the culprit.",
-        "dm0480: Not present (goes to talk to his gang)."
+        "dm0480: Not present (goes to talk to his gang).",
+        "dm0600: Furious at Mink being Scratch leader. Protective of Aoba. Willing to cooperate despite hatred.",
+        "dm0610: Reluctantly accepts Mink in the team. Suspicious of Noiz's arrival.",
+        "dm0620: Fights with Noiz and Mink. Frustrated with the team dysfunction. Calms down when Aoba yells.",
+        "dm0745: Stands near unconscious Mizuki with the team.",
+        "dm0790: Asks how Aoba feels. Exhausted but relieved.",
+        "dm0810: Shocked by Tae's revelations. Diesn't judge Aoba's power.",
+        "dm0841 (Koujaku route): Heartfelt talk on the stairs. Reassures Aoba about his power. Admits he's always worried. Supportive and brotherly."
       ]
     },
     "ミズキ": {
@@ -589,7 +605,11 @@
         "dm0410_vs: Reveals he knows Aoba used to be strong. Drags Aoba to a Rhyme event. Uses Bunny Cube to pressure Aoba into fighting.",
         "dm0420: Verbally spars with Koujaku. Insults Ribsteez as brain-dead and analog. Defends Ruff Rabbits as a business. Accepts Koujaku's challenge.",
         "dm0422: Blames Koujaku for starting trouble. Dismissive.",
-        "dm0430_vs: Disappears when police arrive (leaves Aoba and Koujaku)."
+        "dm0430_vs: Disappears when police arrive (leaves Aoba and Koujaku).",
+        "dm0610: Responds to Aoba's voice call. Joins the team.",
+        "dm0620: Hacks the Keisen network, finds the hidden zone. Compare Clear's hand-drawn map. Tactical support role outside while team breaches.",
+        "dm0641: Terse with Aoba before the breach. Warns him not to screw up.",
+        "dm0842 (Noiz route): Confronts Aoba about Scrap. Demands rematch. Coldly intense but accepts Aoba's eventual promise to fight. 'You better not run when that time comes.'"
       ]
     },
     "ウサギモドキリーダー": {
@@ -644,10 +664,36 @@
         "dm0362_vs: Enters from balcony, sheared off lock. Oblivious to social norms. 'The door was closed, so I opened it.'",
         "dm0370: Silent at Granny's scolding.",
         "dm0380: Eats donut through gas mask (somehow). Thanks Master. Agrees to use front door next time. Bows formally before leaving.",
-        "dm0390: does not appear."
+        "dm0390: does not appear.",
+        "dm0590-dm0592: Finds Aoba near Hum-Drum. Claims to have heard his voice from Mink's hideout. Enthusiastic, affectionate ('Mester!').",
+        "dm0630: Listens at walls, hears enemies inside the facility. Deadly serious. Scouts ahead.",
+        "dm0650_vs: Fights in the facility entrance battle. Cheerful attitude during combat ('Waaaaah!').",
+        "dm0682_vs: Follows Mink's orders without hesitation. Begs enemies to stop. 'Your wish is my command, Master!'",
+        "dm0745: Stands near the unconscious Mizuki with the team.",
+        "dm0844 (Clear route): Sings the Jellyfish Song on the roof. Talks about the old man who named him. Mentions Aoba's 'cool version' (White Aoba). Promises to protect Master forever. Closes umbrella, bows deeply before leaving. Sings Aoba to sleep."
       ]
     },
-  "story_events": {
+    "Mink": {
+      "en_name": "Mink",
+      "tone": "Cold, commanding, laconic. Scratch leader. Dangerous calm.",
+      "speech_patterns": [
+        "Extremely few words",
+        "Always in control",
+        "Gives orders, never asks",
+        "Speaks in short, blunt sentences"
+      ],
+      "translation_notes": [
+        "dm0500-dm0540: Brutally violent toward his own men. Cold with Aoba. 'Jössz velem.'",
+        "dm0550: Interrogates Aoba. Reveals he knows about Aoba's voice power. Proposes a deal.",
+        "dm0600: Revealed as Scratch leader. Calm despite Koujaku's hostility. Takes charge.",
+        "dm0610: Orders Aoba to recruit Noiz using his voice. Strategic.",
+        "dm0620: Directs the team. Gives orders to Noiz. 'Pontosan. Ezért kell egy információfüggő.'",
+        "dm0690_vs: Fights through the facility silently. Methodical. Punches through enemies.",
+        "dm0810: Reveals he suspected Aoba's power all along. '...Én úgy sejtettem.'",
+        "dm0843 (Mink route): Outside Aoba's house. Explains he heard Aoba's voice years ago. Warns Aoba to keep his end of the deal. Wants Aoba's power for his own goals. Cold, mysterious."
+      ]
+    },
+    "story_events": {
     "dm0020": {
       "summary": "Aoba works at Hum-Drum Junk, takes a phone call from a customer. The customer is clearly attracted to Aoba's voice. Aoba skillfully manipulates the situation into a sale. Narrates his technique of using his voice to push products.",
       "characters": [
@@ -1415,6 +1461,152 @@
       "locations": [
         "Old Residential District"
       ]
+    },
+    "dm0500-dm0530": {
+      "summary": "Aoba returns home to find Granny missing. Mink's men arrive and kidnap him. White Aoba takes over and fights back. Mink stops the attempted rape. Aoba regains control. Mink reveals his power - a fist that feels like a bullet.",
+      "characters": ["蒼葉", "Mink", "Mink's men"],
+      "locations": ["Aoba's house"]
+    },
+    "dm0540": {
+      "summary": "Mink drags Aoba through his base. Disciplines a subordinate by knocking him out cold. The room is filled with onlookers. Aoba fears he's next. Mink instead takes him away, leading to confusion among the men.",
+      "characters": ["蒼葉", "Mink", "Mink's men"],
+      "locations": ["Scratch base"]
+    },
+    "dm0550": {
+      "summary": "Mink interrogates Aoba in a private room. Confronts him about his voice power. Shows him Dry Juice members with Morphine tags - proving Morphine took Granny, not Scratch. Offers a deal: Aoba obeys Mink, gets help finding Granny.",
+      "characters": ["蒼葉", "Mink"],
+      "locations": ["Scratch base"]
+    },
+    "dm0550sl-dm0552": {
+      "summary": "Choice: accept Mink's deal or refuse. Aoba accepts out of necessity. Mink returns his medicine. Aoba realizes he's trapped but has no other option to save Granny.",
+      "characters": ["蒼葉", "Mink"],
+      "locations": ["Scratch base"]
+    },
+    "dm0560-dm0562": {
+      "summary": "Mink's cockatoo Allmate brings Aoba's bag. Ren is unharmed. Aoba gets missed calls from Koujaku and realizes how long he was gone.",
+      "characters": ["蒼葉", "Ren", "トリ(Mink's Allmate)"],
+      "locations": ["Scratch base"]
+    },
+    "dm0570": {
+      "summary": "Aoba calls Koujaku back. Koujaku is furious with worry. Aoba says he'll explain at Hum-Drum. Returns to reality - the nightmare is real.",
+      "characters": ["蒼葉", "紅雀"],
+      "locations": ["Scratch base"]
+    },
+    "dm0580-dm0582": {
+      "summary": "Mink escorts Aoba back through back alleys to avoid attention. Aoba struggles to keep up. Clear finds them and greets Aoba enthusiastically.",
+      "characters": ["蒼葉", "Mink", "Clear"],
+      "locations": ["Old Residential District"]
+    },
+    "dm0590-dm0592": {
+      "summary": "Clear insists he heard Aoba's voice from the hideout. Aoba is skeptical. They reach Hum-Drum together. Awkward tension with Mink.",
+      "characters": ["蒼葉", "Clear", "Mink"],
+      "locations": ["Hum-Drum Junk"]
+    },
+    "dm0600": {
+      "summary": "Koujaku and Haga rush to meet Aoba. Koujaku reveals Mink is leader of Scratch (escaped convicts). Tense standoff between Koujaku and Mink. Beni and cockatoo squabble. Everyone goes inside the basement.",
+      "characters": ["蒼葉", "紅雀", "Clear", "Mink", "Haga", "Beni"],
+      "locations": ["Hum-Drum Junk"]
+    },
+    "dm0610": {
+      "summary": "Team assembles in Hum-Drum basement. Aoba explains Granny's kidnapping by Morphine. Koujaku distrusts Mink. Aoba convinces him to cooperate. Mink's cockatoo detects Noiz's listening cube. Mink orders Aoba to use his voice to recruit Noiz. Aoba reluctantly calls out - it works, Noiz arrives.",
+      "characters": ["蒼葉", "紅雀", "Clear", "Mink", "Noiz"],
+      "locations": ["Hum-Drum Junk basement"]
+    },
+    "dm0620": {
+      "summary": "The ragtag team plans the rescue. Noiz traces Granny to a fake dead network zone in Keisen (old garbage processing facility). Clear draws an accurate map from memory. The four argue constantly. Aoba yells at them to stop - they actually listen. Everyone sets out for Keisen.",
+      "characters": ["蒼葉", "紅雀", "Clear", "Mink", "Noiz"],
+      "locations": ["Hum-Drum Junk basement", "Keisen"]
+    },
+    "dm0630": {
+      "summary": "Keisen is a ghost town. The garbage facility looms ahead. Clear hears people inside. Allmates are deactivated to avoid detection. Tense approach.",
+      "characters": ["蒼葉", "紅雀", "Clear", "Mink", "Noiz"],
+      "locations": ["Keisen garbage facility"]
+    },
+    "dm0640-dm0642": {
+      "summary": "Metal door found ajar. Plan: Koujaku, Mink, Clear, Aoba breach. Noiz handles network monitoring. Aoba checks on Noiz before entering. Noiz warns him not to screw up.",
+      "characters": ["蒼葉", "紅雀", "Mink", "Clear", "Noiz"],
+      "locations": ["Keisen garbage facility entrance"]
+    },
+    "dm0650_vs-dm0682_vs": {
+      "summary": "Team breaches the facility. Men in black (Morphine/Dry Juice) attack. They're like zombies - blank eyes, no speech, relentless. Koujaku, Mink, and Clear hold off waves. Aoba runs ahead deeper into the facility.",
+      "characters": ["蒼葉", "紅雀", "Mink", "Clear"],
+      "locations": ["Keisen facility interior"]
+    },
+    "dm0690_vs": {
+      "summary": "Aoba bursts outside to find Granny. Mizuki appears - leader of the Morphine-Dry Juice. He's been brainwashed. Gloats about Dry Juice's rebirth. Threatens Granny with a knife. Aoba charges instinctively - triggers his power and enters Mizuki's mind through Rhyme. Sees Toue. Flashbacks to Aoba's forgotten past in Rhyme.",
+      "characters": ["蒼葉", "Mizuki", "Tae", "Toue"],
+      "locations": ["Keisen facility exterior"]
+    },
+    "dm0700_scr-dm0710_scr": {
+      "summary": "Aoba enters Mizuki's inner mindscape. Sees Mizuki's shop overrun with faceless customers. Finds Mizuki's vulnerable true self. Mizuki confesses his fears about Rhyme overtaking Rib and his desperation to keep Dry Juice alive. Morphine approached him. He was lied to. His mind breaks down screaming.",
+      "characters": ["蒼葉", "Mizuki"],
+      "locations": ["Mizuki's mind"]
+    },
+    "dm0720-dm0745": {
+      "summary": "Aoba wakes up. Granny is safe. Mizuki face down, unconscious. Team gathers. Everyone exhausted but relieved. Granny is unharmed. Aoba collapses from exhaustion.",
+      "characters": ["蒼葉", "Tae", "紅雀", "Noiz", "Mink", "Clear", "Mizuki"],
+      "locations": ["Keisen facility"]
+    },
+    "dm0770-dm0775": {
+      "summary": "Aoba has a nightmare. Can't move, can't scream. Darkness consuming him. His arm vanishes. Wakes screaming (internally). Granny tells him to take his medicine and they go home.",
+      "characters": ["蒼葉", "Tae"],
+      "locations": ["Keisen facility", "Aoba's house"]
+    },
+    "dm0780-dm0790": {
+      "summary": "Aoba wakes in his own room. The team and Granny are there. Home-cooked meal. Everyone eats together except Mink. Aoba remembers he used to play Rhyme. Wants to confront his forgotten past.",
+      "characters": ["蒼葉", "Ren", "Tae", "紅雀", "Noiz", "Clear", "Mink"],
+      "locations": ["Aoba's house"]
+    },
+    "dm0800-dm0810": {
+      "summary": "Granny reveals the truth: Mizuki was controlled by Morphine, who work for Toue. Granny used to work in Toue's neuroscience lab researching neuroplasticity - but Toue wanted mind control. She fled to Midorijima. Toue has been kidnapping people, including Mizuki, and reprogramming them. Aoba has Scrap - the ability to enter and manipulate minds through his voice. He accidentally destroyed Mizuki's mind by triggering a trap. Toue will host an event at Platinum Jail to test mass brainwashing. The team must stop him. Mr. Haga knows a secret path to Platinum Jail.",
+      "characters": ["蒼葉", "Tae", "紅雀", "Noiz", "Mink", "Clear"],
+      "locations": ["Aoba's house"]
+    },
+    "dm0820-dm0824k1": {
+      "summary": "Team disperses for the night. Various characters head to different places. Everyone alone with their thoughts before the assault on Platinum Jail.",
+      "characters": ["紅雀", "Noiz", "Mink", "Clear"],
+      "locations": ["Aoba's house"]
+    },
+    "dm0830-dm0836": {
+      "summary": "Private moment between Aoba and Granny. She reveals Aoba was hospitalized for Rhyme as a child - he used Scrap on a nurse and erased her memory. The headaches started after that. Granny gave him suppressant medicine. He must come to terms with his power and who he is. Aoba promises to come back safely.",
+      "characters": ["蒼葉", "Tae"],
+      "locations": ["Aoba's house"]
+    },
+    "dm0840-dm0840sl": {
+      "summary": "Aoba alone in his room. Tormented by what he did to Mizuki. Can't sleep. Decides to talk to someone. Choice: seek out Koujaku, Noiz, Mink, or Clear (route selection).",
+      "characters": ["蒼葉"],
+      "locations": ["Aoba's house"]
+    },
+    "dm0841": {
+      "summary": "Koujaku route start. Aoba finds Koujaku on the stairs. Heartfelt talk about Aoba's power and Mizuki's fate. Koujaku reassures him - they'll save him. Plans to break into Platinum Jail tomorrow. Aoba feels better and goes to sleep.",
+      "characters": ["蒼葉", "紅雀"],
+      "locations": ["Aoba's house"]
+    },
+    "dm0842": {
+      "summary": "Noiz route start. Aoba bumps into Noiz in the living room. Noiz asks if Aoba used his power on him and demands a rematch. Heated argument about Scrap. Noiz eventually accepts Aoba's promise to fight when ready. Noiz leaves for a walk.",
+      "characters": ["蒼葉", "Noiz"],
+      "locations": ["Aoba's house"]
+    },
+    "dm0843": {
+      "summary": "Mink route start. Aoba finds Mink outside. Awkward conversation. Aoba thanks him for saving Granny. Mink warns him to keep his end of the deal - he wants Aoba's power. Mink has known about his voice for a while, heard it years ago. Leaves Aoba alone wondering what Mink truly wants.",
+      "characters": ["蒼葉", "Mink"],
+      "locations": ["Aoba's house exterior"]
+    },
+    "dm0844": {
+      "summary": "Clear route start. Clear singing on the roof. Strange conversation about the Jellyfish Song and the old man who raised him near the garbage facility. Clear mentions Aoba's 'cool version' - the White Aoba. Promises to protect his Master forever. Sings Aoba to sleep.",
+      "characters": ["蒼葉", "Clear"],
+      "locations": ["Aoba's house"]
+    },
+    "dm0845": {
+      "summary": "Ren route/end. Aoba talks to Ren about his guilt over Mizuki and his fears about his power. Ren comforts him with logic and loyalty. Aoba resolves to find out what Toue knows about him. One step at a time. Goes to sleep.",
+      "characters": ["蒼葉", "Ren"],
+      "locations": ["Aoba's house"]
+    },
+    "dm0850-dm0860": {
+      "summary": "Morning. Virus calls warning that police are coming. Akushima raids the house with a massive force on Toue's orders. Charge: terrorism. Granny, Haga, and Yoshie stay behind to hold them off. Aoba and the team escape through the back door into the alleys. Mink orders them to scatter. The group splits up.",
+      "characters": ["蒼葉", "Virus", "Ashima", "Tae", "Haga", "Yoshie", "紅雀", "Noiz", "Mink", "Clear"],
+      "locations": ["Aoba's house"]
+    }
     }
   },
   "consistency_notes": []
