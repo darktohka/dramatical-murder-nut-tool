@@ -1,0 +1,1513 @@
+dm5200[0]|I walk down the main street toward Oval Tower.
+dm5200[10]|Ahaha, isn't Toue the best?!
+dm5200[11]|I peel him off me and escape.
+dm5200[12]|What the hell? Was he drunk?
+dm5200[13]|Not a moment later...
+dm5200[14]|Mr. Toue is the best!
+dm5200[15]|H-Hey!
+dm5200[16]|This time, a woman tries to grab me. I push through the crowd to get away.
+dm5200[17]|Ow...!
+dm5200[18]|This was a bad idea. No way I'm making it through this crowd.
+dm5200[19]|And to make matters worse, while I'm struggling, everyone around me is having the time of their life.
+dm5200[1]|The air is charged with excitement as the parade passes by, mascots and musicians and dancers whipping the crowd into a frenzy.
+dm5200[20]|Something about it is really... unsettling.
+dm5200[21]|Just then, the big screens dotting the plaza fill with static.
+dm5200[22]|When it clears, I see a feed of the plaza. A jubilant roar goes up from the crowd.
+dm5200[23]|...It's time.
+dm5200[24]|Shouts and applause thunder in my ears as a man steps out onto the tower's balcony.
+dm5200[25]|The screens switch to a closeup. Toue is standing there, flanked by two guards.
+dm5200[26]|Another man stands a few steps behind him. His head is lowered, so I can't see his face.
+dm5200[27]|...My friends.
+dm5200[28]|Instantly, the roaring crowd falls silent.
+dm5200[29]|Everyone is hanging on Toue's next words.
+dm5200[2]|Some guests are dancing right along with them, while others are huddled together, embracing. It's even more over the top than it looked on TV.
+dm5200[30]|He sweeps his gaze over the crowd, his smile calm, indulgent.
+dm5200[31]|Time flies, doesn't it? Ten years have passed since Platinum Jail opened its doors.
+dm5200[32]|Indeed, time stops for no man. But that is precisely why I sought to create a paradise where you might all be happy for the time you have.
+dm5200[33]|But what is happiness, exactly? That question is never far from my mind. Happiness is not something that everyone can obtain with ease.
+dm5200[34]|Naturally, the path to happiness is different for each individual, but this is what I believe:
+dm5200[35]|Happiness is the freedom to laugh from the bottom of your heart, to know joy and forgiveness, and to feel safe and secure.
+dm5200[36]|Should all people come to know this freedom, strife shall vanish from the face of the earth.
+dm5200[37]|It is said that pain nourishes the soul. Perhaps that is true. But do you not find that anger, sorrow, and suffering take up more of your lives than joy?
+dm5200[38]|While you are here, I want you to forget all your pain, all your suffering, and give yourselves over to pure joy.
+dm5200[39]|I want this place to become a second home to you all. That is my wish.
+dm5200[3]|The streets get more crowded the closer I get to the tower.
+dm5200[40]|For all of you to know happiness.
+dm5200[41]|With a hand to his heart, Toue solemnly bows his head.
+dm5200[42]|After a brief silence, the crowd bursts into thunderous applause.
+dm5200[43]|Everyone is clapping their hands, shouting Toue's name, whistling and screaming.
+dm5200[44]|Even I join in, thinking it safest to play along.
+dm5200[45]|Honestly, though? It feels like a cult or something.
+dm5200[46]|After basking in the crowd's adulation for a time, Toue again motions for silence.
+dm5200[4]|By the time we reach the plaza, it's almost impossible to move.
+dm5200[5]|Well, fuck...
+dm5200[6]|Woah!
+dm5200[7]|Hurray for Platinum Jail!!!
+dm5200[8]|Someone bumps into me from behind, and then some guy I've never met pulls me into a hug.
+dm5200[9]|Let me go...!
+dm5210[0]|But before tomorrow arrives, I would like to give you all a taste of happiness unlike any you've ever experienced. ...If you please.
+dm5210[10]|Like last time, electricity shoots through my body.
+dm5210[11]|But this time, I can't tear my eyes away.
+dm5210[12]|Those eyes, blinking inside my skull...
+dm5210[13]|He's inside me...
+dm5210[14]|Staring deep...
+dm5210[15]|...deep...
+dm5210[16]|......
+dm5210[17]|Ow...!
+dm5210[18]|A sharp pain in my skull snaps me out of it. It feels like waking from a dream.
+dm5210[19]|Ouch...
+dm5210[1]|Toue beckons to the man behind him.
+dm5210[20]|What the hell was that?
+dm5210[21]|Ahh... He's so amazing...
+dm5210[22]|Sei...
+dm5210[23]|......
+dm5210[24]|Everyone is staring at his face on the screens. Where before there was raucous cheering, now the crowd seems entranced.
+dm5210[25]|On the screen, Sei blinks slowly.
+dm5210[26]|What...
+dm5210[27]|What the hell is happening?
+dm5210[28]|Thank you. I know Sei appreciates your warm welcome.
+dm5210[29]|I think I would like the entire island, not just Platinum Jail, to enjoy the main event tomorrow. On that note...
+dm5210[2]|This is Sei. He's like a son to me. I wouldn't be the man I am today if not for him.
+dm5210[3]|This Celebration is also my way of introducing him to you.
+dm5210[4]|He gives me hope. He is an emissary of joy. So I ask you to welcome him, and give him your blessing.
+dm5210[5]|A murmur ripples through the crowd as they turn their eyes on the young man named Sei.
+dm5210[6]|The cameras, too, focus on him. Slowly, he lifts his face.
+dm5210[7]|...!
+dm5210[8]|That's the guy I saw in the alley!
+dm5210[9]|...Ugh.
+dm5220[0]|The image on the screens suddenly changes.
+dm5220[10]|...No way.
+dm5220[11]|Toue claimed that they were "coming around" to his vision.
+dm5220[12]|But that was a lie. Almost nobody back home was on Toue's side. There's no way it could change this fast.
+dm5220[13]|I feel numb, like I'm watching a bad comedy sketch.
+dm5220[14]|That blank look on everyone's faces...
+dm5220[15]|It reminds me of Mizuki when he was being controlled by Morphine.
+dm5220[16]|...Ugh!
+dm5220[17]|My headache is getting worse, but I have more important things to worry about.
+dm5220[18]|Hey, Ren? I don't like the looks of this.
+dm5220[19]|Ren is watching from inside my bag.
+dm5220[1]|Hey...
+dm5220[20]|Yes. This isn't normal.
+dm5220[21]|Are they being controlled?
+dm5220[22]|That seems highly probable.
+dm5220[23]|It's just like Granny said. Toue is trying to control all the people on the island, including those back home.
+dm5220[24]|...Granny. Is she okay?
+dm5220[25]|Koujaku, Noiz, Mink, Clear...
+dm5220[26]|Mr. Haga, Ms. Yoshie, the brats...
+Everyone...
+dm5220[27]|The crowd cheers.
+dm5220[28]|...These people have no idea.
+dm5220[29]|They don't know a damn thing about what's really going on. They don't even care. They're just dancing to Toue's tune.
+dm5220[2]|That's... the Old Residential District?!
+dm5220[30]|This isn't even about his mind control tech or whatever. Even without that, these idiots here would swallow any shit he fed them.
+dm5220[31]|Anything that'll let them go on being happy, dancing zombies.
+dm5220[32]|A world without pain. Toue might call that happiness, but he couldn't be more wrong.
+dm5220[33]|And yet, these people think he's the fucking messiah.
+dm5220[34]|...What a joke.
+dm5220[35]|How can they be so fucking blind?!
+dm5220[36]|Hurray for the Old Residential District!!!
+dm5220[37]|I glare at the man next to me, but he keeps going.
+dm5220[38]|Hurray for the Old Residential District! Hurray for To―urk!
+dm5220[39]|Shut up.
+dm5220[3]|Matters were tense between us for a time, but now, little by little, the islanders are coming around.
+dm5220[40]|I grab him by the collar and pull his face close.
+dm5220[41]|Wh-What's your problem?
+dm5220[42]|Shut your fucking mouth.
+dm5220[43]|Shut up!!!
+dm5220[44]|Eek!
+dm5220[45]|Aoba!
+dm5220[46]|Ren's shout stops me just as I raise my fist.
+dm5220[47]|Calm down.
+dm5220[48]|...Ugh.
+dm5220[49]|Eeeek!
+dm5220[4]|This event is being broadcasted to the Old Residential District, so that they may enjoy it as well. Please, observe.
+dm5220[50]|I loosen my grip on his collar and the man scrambles away into the crowd.
+dm5220[51]|...Fuck!
+dm5220[52]|Rage flares in my chest. Rage at Toue, rage at these fools watching him ruin my home with smiles on their faces...
+dm5220[53]|But most of all, rage at myself for being powerless to stop it!
+dm5220[54]|If you cause a scene now, you'll lose your chance.
+dm5220[55]|I know! But I can't just...!
+dm5220[56]|Remember. You have a habit of letting your emotions get the better of you.
+dm5220[57]|Ugh, well what the fuck do you expect after hearing that shit?!
+dm5220[58]|...!
+dm5220[59]|What's happening to me? Lashing out at Ren?
+dm5220[5]|Exuberant shouts and applause rise from the crowd.
+dm5220[60]|I mean, sure, this headache's driving me crazy...
+dm5220[61]|...but that's not an excuse.
+dm5220[62]|......
+dm5220[63]|...Sorry. I just... You're right. I'm sorry.
+dm5220[64]|...It's fine.
+dm5220[6]|I stare open-mouthed at the screens, my headache forgotten.
+dm5220[7]|Those are the streets of my home. I know them like the back of my hand.
+dm5220[8]|But now... I hardly recognize them.
+dm5220[9]|Everyone is standing still, staring at the closest screen―entranced, just like the people here were.
+dm5230[0]|Suddenly, my Coil rings.
+dm5230[10]|They're fine for the moment. Ms. Tae told everyone to cover their ears just before it started.
+dm5230[11]|Thank goodness...
+dm5230[12]|Are you okay?
+dm5230[13]|I'm alright.
+dm5230[14]|Good. But take care of yourself. Remember, you're not alone. We're working on a countermeasure. We'll manage somehow.
+dm5230[15]|I don't believe he's going to try anything else today. It seems he plans to make his real move tomorrow at the main event.
+dm5230[16]|We have some time to prepare. So please stay calm on your end, too. Panicking won't do anyone any good.
+dm5230[17]|Ms. Tae would be devastated if anything happened to you. I would be too, of course. So please―
+dm5230[18]|Mr. Haga? Mr. Haga!
+dm5230[19]|No response. I immediately try to redial.
+dm5230[1]|...What?!
+dm5230[20]|But it won't connect! Shit!
+dm5230[21]|Just as I'm about to try again, another roar goes up from the crowd.
+dm5230[22]|We stand on the eve of a great day. Please, enjoy the festivities. I'll see you all... tomorrow.
+dm5230[23]|With a parting smile, Toue vanishes into the tower with Sei and his entourage of guards.
+dm5230[24]|......
+dm5230[25]|For a while, the crowd keeps clapping like they're hoping for an encore, but finally people start to split off.
+dm5230[26]|I stand there, dazed, as the throngs move past.
+dm5230[27]|Too much is happening. My head feels like it's going to burst.
+dm5230[28]|What am I supposed to do?
+dm5230[29]|We should go back to Glitter and rest.
+dm5230[2]|Mr. Haga?!
+dm5230[30]|We don't have time for that!
+dm5230[31]|Aoba.
+dm5230[32]|...Sorry. You're right.
+dm5230[33]|I need to get my thoughts in order...
+dm5230[34]|Swallowing my panic, I slowly make my way out of the crowd.
+dm5230[35]|My feet feel heavy... like they're sticking to the pavement.
+dm5230[36]|At the same time, I can't shake the sense that this is all a dream...
+dm5230[3]|But communication between Platinum Jail and the Old Residential District is blocked...
+dm5230[4]|I force my way out of the crowd and pick up once I've got some distance.
+dm5230[5]|...Mr. Haga!
+dm5230[6]|...Aoba? I'm disguising this call as direct from the mainland. We should be able to talk briefly.
+dm5230[7]|Are you alright? I just saw some footage of the Old Residential District...
+dm5230[8]|Yes. Loud music started playing everywhere. And then everyone became fixated on the broadcast from Platinum Jail.
+dm5230[9]|How's everyone else? Like Granny and Koujaku, and Ms. Yoshie. Are they okay?
+dm5240[0]|...The streets are a maze of revelers, but somehow I manage to make it back to Glitter.
+dm5240[10]|...Ugh!
+dm5240[11]|Aoba.
+dm5240[12]|Ren sets a comforting paw on my lap.
+dm5240[13]|...Sorry.
+dm5240[14]|I need to calm down and think this through.
+dm5240[15]|If Mr. Haga was telling the truth, then everyone should still be safe.
+dm5240[16]|I doubt there's anything I could do if I went home now. And it'd make everything I went through to get here meaningless.
+dm5240[17]|Mr. Haga reminded me not to go it alone. He knows that I can lose sight of the big picture when my blood is up.
+dm5240[18]|The main event starts tomorrow.
+dm5240[19]|I have to get to Toue before that...
+dm5240[1]|I head straight upstairs and take a few pills.
+dm5240[20]|I close my eyes and take a deep breath.
+dm5240[21]|But in the darkness, I can see his eyes... Sei's eyes, sparkling like stars.
+dm5240[22]|Toue said that Sei was like a son to him... but who is he, really?
+dm5240[23]|Looking into Sei's eyes, even through a screen, felt like being struck by lightning.
+dm5240[24]|The same thing happened when I saw him in that alley.
+dm5240[25]|And on top of that, the people in the square were so infatuated with him, it was like they were under some kind of spell.
+dm5240[26]|Those eyes... They were so... quiet, like the ocean after a storm.
+dm5240[27]|I have no idea what he is. The only thing I know for sure is that something insane is happening.
+dm5240[28]|I open my eyes and stroke Ren's back.
+dm5240[29]|Ren.
+dm5240[2]|Then I plop down on the sofa with Ren and just sit.
+dm5240[30]|Yes?
+dm5240[31]|I think I want to go to the tower tomorrow.
+dm5240[32]|How do you plan on getting inside?
+dm5240[33]|I guess just crashing in through the front door... probably won't work.
+dm5240[34]|It would be difficult.
+dm5240[35]|That leaves...
+dm5240[36]|...Well, there is one thing.
+dm5240[37]|...Aoba. Are you planning to use your power?
+dm5240[38]|...You always know what I'm thinking.
+dm5240[39]|It's dangerous.
+dm5240[3]|......
+dm5240[40]|But I don't have any other choice. If I don't <I>do</I> something―
+dm5240[41]|But what if you do something you regret?
+dm5240[42]|......
+dm5240[43]|I know exactly what he means. The last time I used my power...
+dm5240[44]|...I broke Mizuki.
+dm5240[45]|And it might be doing something to me, too.
+dm5240[46]|It's dangerous. Even so...
+dm5240[47]|Even if something might happen to you and make Tae and the others sad?
+dm5240[4]|Once I've calmed down a bit, I try to sort out my thoughts.
+dm5240[5]|First, the news from Mr. Haga.
+dm5240[6]|He said that some kind of music had flooded the streets, and then everyone had become fixated on the broadcast from Platinum Jail.
+dm5240[7]|That music must have been some form of mind control.
+dm5240[8]|It sounded like Granny and the others were safe... but I have no way of confirming that.
+dm5240[9]|I mean, what if something happens while I'm sitting here?
+dm5241[0]|...I'd still do it if it meant saving everyone.
+dm5241[1]|Ren doesn't reply, but he curls up in my lap and closes his eyes.
+dm5242[0]|Instead of replying, I gently pet Ren's head.
+dm5242[1]|After watching me expectantly for a bit, Ren curls up on my lap without another word.
+dm5300[0]|...!
+dm5300[10]|Ren!
+dm5300[11]|There he is!
+dm5300[12]|But just then, several guards appear in Ren's path.
+dm5300[13]|Gotcha, you little shit!
+dm5300[14]|!
+dm5300[15]|One guard's foot lashes out as Ren tries to escape. I hear a dull thwack and see his round body bounce across the floor.
+dm5300[16]|Ren!
+dm5300[17]|I dash to his side and scoop him up. The guards surround us with their guns drawn.
+dm5300[18]|Wait! Our orders are to capture him alive.
+dm5300[19]|The guards holster their guns and grab my arms.
+dm5300[1]|And then, just like that, everything is back to normal. Conversation washes over me. The world stops spinning. My feet move as they always have.
+dm5300[20]|Ngh, let go!
+dm5300[21]|Stop fighting!
+dm5300[22]|I clutch Ren tight to my chest, trying to protect him as I struggle to escape.
+dm5300[23]|Don't touch me!
+dm5300[24]|Let go of me!
+dm5300[25]|Ren!
+dm5300[26]|And then, suddenly, a searing heat flares inside my brain.
+dm5300[27]|Shit, my head...!
+dm5300[28]|Feels like it's gonna split open...!
+dm5300[29]|Ren...
+dm5300[2]|What...
+dm5300[30]|Ren...!
+dm5300[31]|...Hands off.
+dm5300[32]|What?
+dm5300[33]|I said, <I>hands off.</I>
+dm5300[34]|...Ngh... Hands... off...
+dm5300[35]|Hey...!
+dm5300[36]|Move.
+dm5300[37]|...Ngh... Move...
+dm5300[38]|All of you, listen up.
+dm5300[39]|Forget you ever saw me.
+dm5300[3]|What just happened?
+dm5300[40]|Yes...
+dm5300[41]|Forget...
+dm5300[42]|Forget...
+dm5300[4]|Hey, that's him!
+dm5300[5]|A guard points from the far end of the ballroom.
+dm5300[6]|Right. I have to find Ren and get out of here.
+dm5300[7]|I push my way through the confused guests, keeping a close eye on my feet.
+dm5300[8]|The guests part, trying to avoid me, and a path opens through the crowd.
+dm5300[9]|And that's when I see a small blue shape scamper by.
+dm5310[0]|......
+dm5310[10]|...my...
+dm5310[11]|...With each bite the darkness takes from my torso, something seems to grow inside of me.
+dm5310[12]|An impulse.
+dm5310[13]|The impulse to destroy.
+dm5310[14]|Just like the darkness consuming me, I want to destroy... everything.
+dm5310[15]|Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy.<K> Destroy. 
+dm5310[16]|That's my true desire.
+dm5310[17]|My... true desire?
+dm5310[18]|My... true...
+dm5310[19]|Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. <wait=50>
+<?>
+dm5310[1]|...I know what this is.
+dm5310[20]|Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy. Destroy.  <wait=50>
+<?>
+dm5310[21]|<center>　――――　DESTROY　――――</center>
+dm5310[2]|That dream again.
+dm5310[3]|The one where I can't move. Where my body is being eaten.
+dm5310[4]|...It's happening.
+dm5310[5]|My right arm is already gone. And my left leg, as well.
+dm5310[6]|Now the darkness nibbles at my remaining limbs, inching closer and closer to my core.
+dm5310[7]|There's no pain, only the shock of loss.
+dm5310[8]|And a sound that I can't hear, only feel. The sound of bones crunching...
+dm5310[9]|My limbs are gone. Next comes my...
+dm5320[0]|Ugh!!!
+dm5320[10]|Destroy what?
+dm5320[11]|...Ugh.
+dm5320[12]|I need to take my medicine...
+dm5320[13]|...?!
+dm5320[14]|That's when it finally hits me.
+dm5320[15]|The ballroom is silent. Everyone has collapsed.
+dm5320[16]|What... Why...?
+dm5320[17]|How did this happen?
+dm5320[18]|I remember coming in here after Ren... and then...
+dm5320[19]|...Ugh!
+dm5320[1]|......
+dm5320[20]|A memory rides the pain into my skull. It's vague, like a dream from long ago. I can't make heads or tails of it.
+dm5320[21]|What am I doing on the floor?
+dm5320[22]|What in the world happened here?
+dm5320[23]|I scan the hall. A short distance away, I see a blue shape also lying on the floor.
+dm5320[24]|That's―
+dm5320[25]|Ren!
+dm5320[26]|I jump up and run to his side, the pain in my head forgotten.
+dm5320[27]|Ren! Are you okay?! Ren!
+dm5320[28]|I scoop his limp body up, but he doesn't respond.
+dm5320[29]|No matter how many times I try to start him, his eyes won't open.
+dm5320[2]|...Huh...?
+dm5320[30]|...No way.
+dm5320[31]|The blood drains from my face.
+dm5320[32]|Is this related to the issues he's been having?
+dm5320[33]|But it happened so suddenly...
+dm5320[34]|...Ugh.
+dm5320[35]|I swallow the lump in my throat and stick Ren in my bag.
+dm5320[36]|I want to repair him right this second, but it's too dangerous to stay here any longer.
+dm5320[3]|What was I just...
+dm5320[4]|I don't...
+dm5320[5]|Did I fall asleep? Here?
+dm5320[6]|I feel like I just had a nightmare. My heart is pounding and I'm drenched in sweat.
+dm5320[7]|<center>　――――　DESTROY　――――</center>
+dm5320[8]|A word rises to the surface of my thoughts.
+dm5320[9]|Destroy?
+dm5330[0]|I need to find somewhere safe, so I head for the door at the back of the ballroom.
+dm5330[10]|Sweat streams down my forehead to my chin.
+dm5330[11]|All I can do now is wait for it to work.
+dm5330[12]|I'm still breathing hard when I open my bag and set Ren in my lap.
+dm5330[13]|I try to start him up again, but his limp body won't move.
+dm5330[14]|My heart aches to see him this way.
+dm5330[15]|What happened to you, Ren?
+dm5330[16]|I open my Coil to check his status.
+dm5330[17]|The diagnostic is a mess of error messages. Basically, nothing is working.
+dm5330[18]|Ren...
+dm5330[19]|I try to use the diagnostic tool to restart him, but that doesn't work either.
+dm5330[1]|Behind the door is a staircase. I climb to the next floor, keeping an ear out for any guards who might be following me.
+dm5330[20]|......
+dm5330[21]|Exhausted beyond measure, I close the diagnostic and hug Ren tight.
+dm5330[22]|Like this, Ren is little more than a stuffed animal, an empty shell. It's unbearable.
+dm5330[23]|What if... What if I can't bring him back?
+dm5330[24]|I'll do what I can, but Ren's an old model, so a lot of his parts are out of production.
+dm5330[25]|I can't imagine having an Allmate... a partner, other than Ren.
+dm5330[26]|Something I've always taken for granted is slipping away. Reality is an inescapable mire of despair.
+dm5330[27]|It's not like I've <I>never</I> thought about living without Ren, but imagining it is totally different from having it actually happen.
+dm5330[28]|I'm only now starting to realize how much I depend on him.
+dm5330[29]|What the hell am I supposed to do now?!
+dm5330[2]|My headache gets worse with each step I take, but I somehow manage to keep moving.
+dm5330[30]|When I close my eyes, a familiar face comes to mind.
+dm5330[31]|Granny...
+dm5330[32]|What am I supposed to do?
+dm5330[33]|No matter what happens, do not falter. Believe in the path you chose and keep pushing forward.
+dm5330[34]|Believe in the path I chose and keep pushing forward...
+dm5330[35]|...That's right. I can't stop here.
+dm5330[36]|I have to stop Toue and save everyone back home.
+dm5330[37]|No matter how much it hurts, I can't hesitate.
+dm5330[38]|...Ugh.
+dm5330[39]|I put Ren in my bag and climb to my feet.
+dm5330[3]|...Ugh...
+dm5330[40]|My headache is still going strong, but I start back up the stairs anyway.
+dm5330[41]|I need to get higher.
+dm5330[42]|I need to get to Toue.
+dm5330[43]|I don't have a choice. I'm the only one who can stop him.
+dm5330[44]|I make my way up the stairs one step at a time, using the wall to support myself.
+dm5330[45]|...After what feels like forever, I find my path blocked by a door.
+dm5330[46]|Is this the top floor?
+dm5330[47]|I approach the authentication screen and present the ID I pulled off that guard at the service entrance.
+dm5330[4]|Shit. Getting dizzy...
+dm5330[5]|My strength gives out as I reach the landing. I stumble into the wall and slide to the floor.
+dm5330[6]|Haah, haa...
+dm5330[7]|Desperate, I dig through my bag for my pills.
+dm5330[8]|I quickly cram a few down my throat, hoping they'll work fast.
+dm5330[9]|Urgh...
+dm5340[0]|This floor is nothing at all like the ballroom. It's just a cold, white hallway, absent decor.
+dm5340[10]|After dragging myself a fair way down the hall, I hear a door opening ahead of me.
+dm5340[11]|Two white-clad men come out.
+dm5340[12]|...Shit. There's nowhere to run.
+dm5340[13]|Hey, look.
+dm5340[14]|Who is that?
+dm5340[15]|I don't think he belongs here...
+dm5340[16]|Call security!
+dm5340[17]|...Ugh.
+dm5340[18]|Shit! I can't let myself get caught now!
+dm5340[19]|Not after I've gotten this far...
+dm5340[1]|Ngh... Haah, haa...
+dm5340[20]|......
+dm5340[21]|W-What the...
+dm5340[22]|Don't move! I'm calling security!
+dm5340[23]|...No. <I>You</I> don't move.
+dm5340[24]|...Huh?! I can't...!
+dm5340[25]|Out of my way.
+dm5340[26]|Who are you?!
+dm5340[27]|Your worst nightmare.
+dm5340[28]|A-Ahhhhh!
+dm5340[29]|I'll give you freedom from life. Freedom through destruction. I'll crush your mind, your memories, everything you are.
+dm5340[2]|I have to keep moving―guards could still be on my tail―but my headache keeps getting worse.
+dm5340[30]|Aaaaaaaaaah!
+dm5340[31]|Gaahhhhhhhh!!!
+dm5340[3]|I can't think straight. I took my pills. Why isn't it getting better?
+dm5340[4]|I pull the bottle from my bag, tilt my head back, and pour.
+dm5340[5]|A few spill out of my mouth to the floor.
+dm5340[6]|It's probably a bad idea to take so many at once, but all I can think about is making my headache stop.
+dm5340[7]|I drop the empty case back into my bag and slowly make my way down the hall.
+dm5340[8]|Ragged breaths spill from my lips as I stagger along. My vision is blurry and my throat is as dry as a desert.
+dm5340[9]|If they find me now, I doubt I could escape... still, I focus all my strength on pushing forward.
+dm5350[0]|...Ah...
+dm5350[10]|Ngh...
+dm5350[11]|It hurts.
+dm5350[12]|It hurts so much...
+dm5350[13]|It's <I>your</I> fault.
+dm5350[14]|?!
+dm5350[15]|Am I hallucinating?
+dm5350[16]|No, there was a voice in my head. <I>My</I> voice.
+dm5350[17]|It's because you won't accept it.
+dm5350[18]|That's why this is happening.
+dm5350[19]|...Ugh.
+dm5350[1]|...The men in white are lying on the floor, foaming at the mouth, their eyes wide open.
+dm5350[20]|The room is spinning. The world goes dark.
+dm5350[21]|The voice grows to encompass everything.
+dm5350[22]|It's your fault.
+dm5350[23]|Your fault.
+dm5350[24]|It's all your fault.
+dm5350[25]|...Shut up.
+dm5350[26]|It's your fault.
+dm5350[27]|Shut up.
+dm5350[28]|Your fault.
+dm5350[29]|Your fault!
+dm5350[2]|...Ugh.
+dm5350[30]|Shut up!!!
+dm5350[31]|...Heh.
+dm5350[32]|Who... Who are you?
+dm5350[33]|I'm you.
+dm5350[34]|......
+dm5350[35]|You've been borrowing my power. That's how you made it this far.
+dm5350[36]|So why don't you let me be you already.
+dm5350[37]|...No fucking way. I'm me!
+dm5350[38]|Heh. You don't even know what you are.
+dm5350[39]|Do you even know what's happening?
+dm5350[3]|...They're broken.
+dm5350[40]|......
+dm5350[41]|You <I>think</I> you don't know. But that's not true. You do know. You just don't want to admit it.
+dm5350[42]|Until you admit it, you're helpless. You'll never have answers. It will never be over.
+dm5350[43]|But I know everything. I know better than anyone. Because I'm you.
+dm5350[44]|......
+dm5350[45]|It's time.
+dm5350[46]|I'll take your place.
+dm5350[47]|I know you better than you know yourself. I'll live your life better than you ever could.
+dm5350[48]|Give in.
+dm5350[49]|...Shut up.
+dm5350[4]|<I>I</I> broke them.
+dm5350[50]|Give in.
+dm5350[51]|Shut up.
+dm5350[52]|Give in to me.
+dm5350[53]|Shut up... Shut up!!!
+dm5350[54]|Give in. Give in!
+dm5350[55]|Shut up! Go away! Go away! GO AWAY!!!
+dm5350[5]|This time, I saw what happened.
+dm5350[6]|I was aware, but I had no control over my actions.
+dm5350[7]|I watched myself... destroy those men. Their minds.
+dm5350[8]|What happened to the party guests...
+dm5350[9]|That must've been my fault too.
+dm5360[0]|...!
+dm5360[10]|He said that I've been "borrowing his power."
+dm5360[11]|Was he talking about Scrap?
+dm5360[12]|That's <I>his</I> power?
+dm5360[13]|Lately, I've been getting headaches whenever I use Scrap, or just before something crazy happens.
+dm5360[14]|Is that him too? Maybe the headaches are just a side effect.
+dm5360[15]|Is this like... having multiple personalities?
+dm5360[16]|He asked me to switch with him. What happens if we switch?
+dm5360[17]|Obviously, I won't be me anymore. He'll take over my mind and control my body.
+dm5360[18]|...I can't let that happen.
+dm5360[19]|If Scrap really is his power, then he'll probably be able to use it without limit. He'll destroy everyone.
+dm5360[1]|My vision suddenly clears, leaving me gasping for breath.
+dm5360[20]|But...
+dm5360[21]|I recall his words. They pierced my heart like thorns.
+dm5360[22]|You <I>think</I> you don't know. But that's not true. You do know. You just don't want to admit it.
+dm5360[23]|Until you admit it, you're helpless. You'll never have answers. It will never be over.
+dm5360[24]|Admit it? Admit what?
+dm5360[25]|The idea that he knows something... that deep down, I know it too...
+dm5360[26]|It frightens me.
+dm5360[27]|...Anyway, I have to avoid using Scrap from now on.
+dm5360[28]|...Ugh.
+dm5360[29]|My headache has receded somewhat. I set my sights on the door from which the men in white emerged.
+dm5360[2]|What...
+dm5360[30]|Beyond that door, the hallway continues. At its end, another door.
+dm5360[31]|I check on the men before I go. They're breathing, which is at least some relief.
+dm5360[32]|I stand and start walking.
+dm5360[33]|The next door is locked with an authentication screen.
+dm5360[34]|The card I stole from the security guard doesn't work.
+dm5360[35]|Seeing no other choice, I go back to the men in white and grab the card off one's neck.
+dm5360[3]|What just happened?
+dm5360[4]|Was that a dream?
+dm5360[5]|No... that was no dream.
+dm5360[6]|Those two men are still lying on the floor in front of me.
+dm5360[7]|......
+dm5360[8]|I really did this to them. He might have been in control, but still...
+dm5360[9]|I'm the one who destroyed these men.
+dm5370[0]|This time, the door opens.
+dm5370[10]|What purpose could these monsters serve? And where did the human parts here come from?
+dm5370[11]|This is a fucking nightmare...
+dm5370[12]|My eyes are drawn to a woman with the tail of a fish where her legs should be. A mermaid.
+dm5370[13]|She's <I>looking</I> at me.
+dm5370[14]|!
+dm5370[15]|The mermaid with milky white eyes knocks on the glass with her hands.
+dm5370[16]|Her mouth flaps open and closed.
+dm5370[17]|W-What the...
+dm5370[18]|Unless I've completely lost my mind... the other creatures are looking at me too.
+dm5370[19]|...You... came...
+dm5370[1]|......
+dm5370[20]|I've... been wait...ing... for... so long...
+dm5370[21]|Come... to me...
+dm5370[22]|Destroy... me...
+dm5370[23]|With your po...wer...
+dm5370[24]|...Nnngh!
+dm5370[25]|In my haste to flee, I crash into something solid.
+dm5370[26]|?!
+dm5370[27]|A man has appeared behind me.
+dm5370[28]|No! More than one!
+dm5370[29]|Ugh! What are you―let me go!
+dm5370[2]|I hesitate for a moment before entering.
+dm5370[30]|I try to escape, but they catch me and pin me to the floor.
+dm5370[31]|Who the hell are these guys?!
+dm5370[32]|I turn my head to get a look at their faces, and that's when I see the mark on their jackets.
+dm5370[33]|That's...
+dm5370[34]|Morphine!
+dm5370[3]|The room is dark except for the blinking lights of machines. It's eerie, like a bunch of eyes staring at me.
+dm5370[4]|Large tanks of fluid line both sides of the room, their contents unidentifiable.
+dm5370[5]|I see what looks like patchworks of different animals, big masses of hair, all sorts of horrible stuff―glistening, twitching.
+dm5370[6]|I even see what looks like human body parts attached to other objects―for what purpose, I can't imagine.
+dm5370[7]|What the hell is all this?
+dm5370[8]|Once I'm sure that no one is inside, I cautiously enter the room.
+dm5370[9]|They must be doing some kind of research here... but what?
+dm5380[0]|The sound of footsteps cuts through the terror.
+dm5380[100]|Why?
+dm5380[101]|Virus and Trip exchange confused glances.
+dm5380[102]|Hmm... I suppose you could say... we like to be entertained.
+dm5380[103]|Also, we like to have it easy.
+dm5380[104]|We have no particular interest in Toue's vision. We're here because Sei is practically a god, and being near a god is both entertaining and convenient.
+dm5380[105]|That's all there is to it.
+dm5380[106]|What he said.
+dm5380[10]|We're here because... we're Morphine.
+dm5380[11]|Yep.
+dm5380[12]|Morphine...?
+dm5380[13]|...He's fucking with me, right? How can they be part of Morphine?
+dm5380[14]|Of course, we aren't soldiers like these gentlemen here. You could say we're command and control.
+dm5380[15]|...You were playing me?
+dm5380[16]|That wasn't our intent, precisely, but I can't blame you for seeing it that way.
+dm5380[17]|We weren't lying when we said we were your fans.
+dm5380[18]|Anyway, enough about us. We don't really matter. You, my friend, are far more important.
+dm5380[19]|After all... you're Sei's other half.
+dm5380[1]|Guards? It's so dark, I can't really see.
+dm5380[20]|Sei's... other half?
+dm5380[21]|Sei... That's the guy who was with Toue...
+dm5380[22]|...How much do you know about the circumstances of your birth?
+dm5380[23]|......
+dm5380[24]|Virus smirks.
+dm5380[25]|I thought as much. Since I have your undivided attention right now, perhaps I should explain.
+dm5380[26]|Like I just said... Sei is your other half.
+dm5380[27]|Yes, that Sei. The culmination of Toue's research... and the source of his power.
+dm5380[28]|Just like Sei, you were born in one of Toue's labs. A designer baby, modified through genetic sequencing to amplify the desired abilities.
+dm5380[29]|Sei is your older brother. You're twins.
+dm5380[2]|But as the footsteps approach, two men emerge from the shadows.
+dm5380[30]|!!!
+dm5380[31]|I was... designed?
+dm5380[32]|And Sei is... my brother?
+dm5380[33]|My... twin?
+dm5380[34]|The enhancements made to you were based on your grandmother's research.
+dm5380[35]|You and your twin brother were designed with the power to control minds.
+dm5380[36]|But nature is... unpredictable. Thorough as their calculations were, not everything went as planned.
+dm5380[37]|While you were born with the abilities they wanted, the two of you were also born without any pigmentation.
+dm5380[38]|Additionally, you and Sei were conjoined by your hair. Your hair even had nerves, I hear.
+dm5380[39]|That would explain why you have sensation there.
+dm5380[3]|And the moment I realize who they are...
+dm5380[40]|You were born different from everyone else.
+dm5380[41]|And to make things worse, neither of you was born strictly alive.
+dm5380[42]|Sei began breathing the moment your hair was severed, but you were not so lucky.
+dm5380[43]|Your grandmother was deeply troubled. Not only had her research been used outside the scope she'd intended, but a child born of that research had died.
+dm5380[44]|So she left the lab and took your poor, lifeless body with her. Perhaps she thought that the least she could offer you was a proper human burial.
+dm5380[45]|However, before she could do you that small mercy, you suddenly started breathing. I'm sure your grandmother was... surprised and delighted.
+dm5380[46]|After all, she blamed herself for your condition. She entrusted you to a small church on this island―her hometown―and left.
+dm5380[47]|Why on earth did she do that? Was she hoping that would be the end of it? Now, this is just speculation, but... your grandmother was a scientist.
+dm5380[48]|I imagine she believed that no matter how deeply she cared for you, some part of her would always see you as an experiment. She couldn't stand the thought.
+dm5380[49]|After that, your skin and hair gained typical human pigmentation, and despite a tendency to retreat into your own little world, you grew up rather well.
+dm5380[4]|...my heart stops.
+dm5380[50]|And your powers... Oh, your powers were magnificent. You could control anyone―you with your voice, and Sei with his eyes.
+dm5380[51]|A power beyond what any of us baseline humans can hope for. You were truly blessed.
+dm5380[52]|...Ngh.
+dm5380[53]|That about sums up what I know. Any questions?
+dm5380[54]|You... You're making it up.
+dm5380[55]|Is that what you think? Well, I suppose I don't much care one way or the other. I simply spoke the truth as I understand it.
+dm5380[56]|......
+dm5380[57]|Virus... is probably telling the truth. He has nothing to gain by coming up with such an elaborate story.
+dm5380[58]|But it's too much for me to take in all at once. My heart hammers against my chest as I try to figure out how I'm supposed to react.
+dm5380[59]|...This whole time, you knew what I was?
+dm5380[5]|That's our Aoba.
+dm5380[60]|Not at all.
+dm5380[61]|Nope.
+dm5380[62]|They reply with perfect innocence.
+dm5380[63]|We weren't lying when we said we were your fans.
+dm5380[64]|You were a total badass, man, back when you did Rhyme. Could tell you loved it, crushing people like they were nothing.
+dm5380[65]|So we did a little research, and when we connected the dots, we realized that you had Scrap.
+dm5380[66]|It really was a shock. To think that our Aoba was blessed with the same potential as Sei.
+dm5380[67]|But you seemed so unaware of what you were. There was a danger that you could lose control at any moment.
+dm5380[68]|We couldn't let anyone else realize what you had. So we made sure you forgot your little... <I>accident</I> in Rhyme.
+dm5380[69]|Instead, you believe you were injured during a regular fight.
+dm5380[6]|You two...
+dm5380[70]|See, manipulating people is what Morphine's for. Fabricating memories is a piece of cake.
+dm5380[71]|Admittedly, Morphine ran a bit wild before we took charge... Remember all those disappearances?
+dm5380[72]|At any rate, we're the ones who erased your memories of Rhyme. You have my apologies.
+dm5380[73]|He couldn't sound less sorry if he tried.
+dm5380[74]|Toue already had Sei, so we figured we could keep you as our little secret.
+dm5380[75]|Of course, in the end, he found you too.
+dm5380[76]|......
+dm5380[77]|Now, why don't you come with us? We'll even let you see Sei.
+dm5380[78]|Is Sei always with Toue?
+dm5380[79]|Yes. Although he hardly has any life left in him now.
+dm5380[7]|Virus and Trip. Why are <I>they</I> here?
+dm5380[80]|!
+dm5380[81]|Sei's brain has undergone near-constant analysis since childhood. He spends very little time awake and moving.
+dm5380[82]|As a result, his body and mind have atrophied severely. He won't last much longer. Toue was hoping your grandmother might know how to prolong his life.
+dm5380[83]|No...
+dm5380[84]|But the electroluminescent device modeled after Sei's eyes has already been perfected, so worse comes to worst, losing him won't be too hard a blow.
+dm5380[85]|Electroluminescent device?
+dm5380[86]|Sei's eyes emit a special kind of light. This is what allows him to control people's minds.
+dm5380[87]|A device that emits the same kind of light would allow you to control a large number of people all at once.
+dm5380[88]|Well, it would be a shame to lose Sei. He's the original, after all.
+dm5380[89]|Of course, even if we were to lose him, it wouldn't really affect the plan... since now, we have you.
+dm5380[8]|Virus cocks his head to the side and smiles.
+dm5380[90]|Goosebumps rise all over my body.
+dm5380[91]|I'm not their fucking guinea pig!
+dm5380[92]|If you have no further questions... then I apologize, but it's time to bring you in.
+dm5380[93]|The men in black hoodies start to drag me out of the room.
+dm5380[94]|...Ngh, let me go..!
+dm5380[95]|Please behave.
+dm5380[96]|Virus is wearing this horrible smirk. And I just stare at it, unable to believe what's happening.
+dm5380[97]|I <I>trusted</I> them. I thought they were pretty good guys, for yakuza.
+dm5380[98]|But none of that mattered!
+dm5380[99]|Why are you working for someone like Toue?!
+dm5380[9]|You're wondering why we're here, aren't you? It's written all over your face. Well, it's quite simple, really.
+dm5381[0]|...You fucking assholes!
+dm5381[1]|I strain against my captors.
+dm5381[2]|They just like to be <I>entertained?!</I> They're insane!
+dm5381[3]|My, you are feisty. I guess we'll just have to <I>make</I> you behave. ...Do it.
+dm5381[4]|Gah!
+dm5381[5]|Just don't kill him.
+dm5382[0]|You like to be entertained...?
+dm5382[10]|If a stranger looked at you, they might think <I>you</I> were insane. What proof do you have that you aren't?
+dm5382[11]|You simply <I>believe</I> that your behavior is normal. You <I>believe</I> that you aren't insane.
+dm5382[12]|...Ugh...
+dm5382[13]|Now, it's about time we wrap this up, don't you think? ...Do it.
+dm5382[14]|Guh!
+dm5382[15]|Just don't kill him.
+dm5382[1]|They find this <I>entertaining?</I>
+dm5382[2]|What the fuck about this is entertaining?!
+dm5382[3]|...You're insane.
+dm5382[4]|Virus lifts an eyebrow.
+dm5382[5]|Well, I must say that hurts.
+dm5382[6]|Yeah. Hits right here.
+dm5382[7]|Trip taps his chest.
+dm5382[8]|Does anyone truly have the right to say who is sane and who is not?
+dm5382[9]|I, at least, can say that we are normal. From our perspective, that is.
+dm5390[0]|One of the men knees me in the stomach, blasting the air from my lungs.
+dm5391[0]|...There's no choice.
+dm5391[10]|Virus points to his eyes.
+dm5391[11]|A-o-ba!
+dm5391[12]|!
+dm5391[13]|Ugh, gah...
+dm5391[14]|Never look away in a fight, man.
+dm5391[15]|Trip's fist sinks into my gut. I double forward, gasping for breath.
+dm5391[16]|Ugh...!
+dm5391[17]|As my legs give out, he kicks me in the back. I tumble to the floor.
+dm5391[1]|I have to use my power.
+dm5391[2]|...Ugh!
+dm5391[3]|I lift my head and try to focus my mind.
+dm5391[4]|Here it comes. Trip!
+dm5391[5]|Just as I open my mouth, Trip appears in front of me.
+dm5391[6]|Gah!
+dm5391[7]|That's not gonna work, my friend. The way your throat moves tells me when you're about to use the power.
+dm5391[8]|?!
+dm5391[9]|It may surprise you to learn that we're in charge of looking after Sei. Why do you think that is?
+dm5392[0]|...There's no choice. I have to use my power.
+dm5392[10]|You'll just get the shit beaten out of you.
+dm5392[11]|Trip punches me in the stomach. My knees buckle.
+dm5392[12]|Ugh...!
+dm5392[13]|He kicks me in the back and I tumble to the floor.
+dm5392[1]|I lift my head and start to focus.<k>
+...But no. I can't.
+dm5392[2]|If I use my power, the other me will...
+dm5392[3]|In that moment of doubt, Trip closes the distance.
+dm5392[4]|Ugh!
+dm5392[5]|What's wrong? You seem distracted. Not sure what to do?
+dm5392[6]|If you take too long to make up your mind...
+dm5392[7]|Aoba.
+dm5392[8]|!
+dm5392[9]|Gah...!
+dm5411[0]|...The next time I open my eyes, I'm lying on a bed in an unfamiliar room.
+dm5411[10]|That's how much we love ya, man.
+dm5411[11]|Exactly. Don't worry, Aoba. We'll take very good care of you... for the rest of your life.
+dm5411[12]|...!
+dm5411[13]|Virus is looking at me like I'm some kind of precious treasure.
+dm5411[14]|My instincts scream at me to get away.
+dm5411[15]|They're insane. Who knows what they'll do?
+dm5411[16]|Oh, you don't have to be so frightened. Humans are surprisingly adaptable creatures.
+dm5411[17]|Your body and mind will accept us in time.
+dm5411[18]|We'll take it nice and slow.
+dm5411[19]|Indeed. So goodnight, Aoba... for now.
+dm5411[1]|Where am I...
+dm5411[20]|Ngh! ...Ugh...
+dm5411[2]|You're awake.
+dm5411[3]|...Ugh.
+dm5411[4]|You slept like a log.
+dm5411[5]|Trip is sitting on the bed beside me, stroking my cheek. Virus is standing next to him.
+dm5411[6]|The plan was originally to hand you to Toue, but we changed our minds.
+dm5411[7]|Seeing you lying there, helpless... Well, it gave us an idea.
+dm5411[8]|Like a fish on the chopping block... though perhaps 'served up on a silver platter' is the more applicable idiom here. Hehe.
+dm5411[9]|It's not like we pledged our allegiance to Toue. We simply like to be entertained.
+dm5412ed[0]|......
+dm5412ed[100]|The two of them continue to pound into my exhausted flesh. Eventually, they release their loads deep inside me.
+dm5412ed[101]|N-Nnngh... Aoba...
+dm5412ed[102]|Aoba...!
+dm5412ed[103]|...!
+dm5412ed[104]|I slowly close my eyes as I listen to the two of them pant.
+dm5412ed[105]|And amid the fathomless pleasure from which I might never be released...
+dm5412ed[106]|...a single tear rolls down my cheek.
+dm5412ed[10]|Trip is sitting by my feet, feeling up my stomach and legs.
+dm5412ed[11]|...Ngh...
+dm5412ed[12]|How long has it been since we whisked you away? Six months, perhaps?
+dm5412ed[13]|We've showered you with so much love since locking you up in this room. You struggled so fiercely at first, but now you've become so... compliant.
+dm5412ed[14]|It wasn't all that long ago that you needed a collar and restraints, but we have no need for such things now.
+dm5412ed[15]|The human capacity to adapt never ceases to amaze. I told you as much, didn't I?
+dm5412ed[16]|Look at what just a touch does to you now.
+dm5412ed[17]|Trip pokes my dripping erection, sending a jolt of sweet pleasure up my spine.
+dm5412ed[18]|...!
+dm5412ed[19]|Adorable. Come now, you two. Show Aoba your love.
+dm5412ed[1]|...My eyelids are heavy.
+dm5412ed[20]|At Virus's call, a black lion appears with a creaking of bedsprings. Trip's Allmate.
+dm5412ed[21]|The lion lies down beside me and starts licking my chest and stomach with its big, rough tongue.
+dm5412ed[22]|It doesn't matter how gently it licks me, the lion's tongue is painful against my skin.
+dm5412ed[23]|But even that sensation... turns to pleasure.
+dm5412ed[24]|Ahh! ...N-No... Haa...
+dm5412ed[25]|Hehe, you seem to be enjoying yourself.
+dm5412ed[26]|Virus wets his fingers with the lion's saliva, then smears it on my nipples as he pinches them.
+dm5412ed[27]|Ahh... Haa... Mmn...
+dm5412ed[28]|I hear a slithering as something moist wraps itself around my lower body.
+dm5412ed[29]|It's Virus's Allmate... a black snake.
+dm5412ed[2]|When I manage to get them open, I see Virus watching me.
+dm5412ed[30]|Its smooth, damp scales rub across my thighs and genitals. That alone is almost enough to make me climax.
+dm5412ed[31]|The snake's cold, forked tongue flicks against my inner thighs.
+dm5412ed[32]|N-Nnghh... Ngh, ahh, haa...
+dm5412ed[33]|We don't even need to do anything back <I>here</I> anymore.
+dm5412ed[34]|Trip suddenly sinks two fingers inside me.
+dm5412ed[35]|Nngaah! Ah... Ahh...
+dm5412ed[36]|This used to be excruciatingly painful, but now my body readily accepts Trip's fingers.
+dm5412ed[37]|The two of them have violated me in every way imaginable. At some point, it started to feel... good.
+dm5412ed[38]|Now just a light touch is all it takes to send waves of pleasure coursing through my body.
+dm5412ed[39]|Even now... with his fingers inside me, I'm on the verge of climax.
+dm5412ed[3]|Good morning, Aoba.
+dm5412ed[40]|...Ah! ...Ngh, uhha... Nn, ahh... Nnnngh!
+dm5412ed[41]|Hey, you came.
+dm5412ed[42]|Now it's your turn to entertain us.
+dm5412ed[43]|Ah, haa... Haa... Ngh... Hngh...!
+dm5412ed[44]|My body is completely exhausted from my orgasm, but Virus lifts me up and sits me in his lap facing him.
+dm5412ed[45]|He pulls himself out and lifts up both my legs.
+dm5412ed[46]|My body aches in anticipation of what's to come.
+dm5412ed[47]|Just as I hoped, his heat pushes into me where Trip's fingers were.
+dm5412ed[48]|A-Ahhhhhh...!
+dm5412ed[49]|I cry out at the force of his initial thrust, but it doesn't hurt at all.
+dm5412ed[4]|Good morning.
+dm5412ed[50]|Sure, there's some discomfort from being pried open, but that quickly vanishes beneath the pleasure rising from deep in my hips.
+dm5412ed[51]|Ah, ah, haa...!
+dm5412ed[52]|My body moves on autopilot, clinging to Virus's neck. I sense Trip moving around behind me.
+dm5412ed[53]|I want to try something a little different today.
+dm5412ed[54]|Sure... Go ahead.
+dm5412ed[55]|...?!
+dm5412ed[56]|Trip slides his hands along my hips and up my thighs, resting his hands under my knees.
+dm5412ed[57]|And then he pulls me up...
+dm5412ed[58]|Ah! No, it won't... fit! Ngh, aaaah...!
+dm5412ed[59]|Virus has already stretched me to the limit when I feel Trip trying to push his way in too.
+dm5412ed[5]|......
+dm5412ed[60]|Ah... Ahhhh...! H-Hnngh...
+dm5412ed[61]|...Ngh, not sure if it'll fit.
+dm5412ed[62]|Hurry up already. I don't like to be kept waiting.
+dm5412ed[63]|Pull out a little so I can get in.
+dm5412ed[64]|Don't be ridiculous.
+dm5412ed[65]|Ugh... Guh, ngh, ahh, ahh...!
+dm5412ed[66]|I can't believe it. Somehow, Trip is sliding inside me, little by little.
+dm5412ed[67]|I can almost hear my flesh straining around his width. I cling to Virus, drool and tears streaming down my face.
+dm5412ed[68]|Guh... Ngh, oww... Haa, ahh...
+dm5412ed[69]|Almost there...
+dm5412ed[6]|It takes a little while for my mind to process the words.
+dm5412ed[70]|Mmm...
+dm5412ed[71]|Ugh...
+dm5412ed[72]|It's... in. Barely.
+dm5412ed[73]|Trip's breath tickles my back. I'm in such pain, but even that sensation sends shivers up my spine.
+dm5412ed[74]|I can't move, and the more I relax my weight, the deeper they sink inside me.
+dm5412ed[75]|It's so painful and hot and stifling... I don't even know what to feel anymore.
+dm5412ed[76]|...I hope you're ready, Aoba.
+dm5412ed[77]|He's so cute like this.
+dm5412ed[78]|Heh.
+dm5412ed[79]|N-N-... Uhh, guh... Ngh, ahh, haa...!
+dm5412ed[7]|Oh.
+dm5412ed[80]|The savage heat is turning my vision red.
+dm5412ed[81]|My blood is seething, and I'm crying so hard I feel like I might vomit.
+dm5412ed[82]|But my body is reacting. I'm rock-hard and drenched in fluids.
+dm5412ed[83]|Ugh, ah, eeek... Ngh, agh, ahhh...!
+dm5412ed[84]|Ngh... You're so adorable...
+dm5412ed[85]|Cum for us, now. Hard as you can.
+dm5412ed[86]|Trip runs his tongue along my ear and cheek from behind, stroking my length firmly with his fingers.
+dm5412ed[87]|Meanwhile, Virus kisses me, drinking in my gasps and moans. I can barely breathe.
+dm5412ed[88]|...Nmph, mmph, uuh, nnnmm... Ngh, hngh, ahh...
+dm5412ed[89]|I know, of course, that this is torture, but my body has other ideas. I came only moments ago, and yet, I feel like I could keep cumming again and again.
+dm5412ed[8]|Good morning...
+dm5412ed[90]|I'm not myself anymore. They've driven me insane, like them.
+dm5412ed[91]|Aoba...
+dm5412ed[92]|Aoba...
+dm5412ed[93]|...Ugah... Ahhhhhhhhh...!
+dm5412ed[94]|My body climaxes of its own accord, almost like it has a mind of its own.
+dm5412ed[95]|I quiver as I ejaculate... and lean into Virus's shoulder as the intense afterglow washes over me.
+dm5412ed[96]|They continue to rock my limp body between them, breathing hard.
+dm5412ed[97]|Mn...
+dm5412ed[98]|...Ngh...
+dm5412ed[99]|After that, I lose track of time.
+dm5412ed[9]|Virus is sitting by my head, stroking my naked chest.
+dm5420[0]|Aoba!
+dm5420[1]|Just as I'm about to pass out, I hear a familiar voice.
+dm5420[2]|No... more than one.
+dm5420[3]|Morphine, huh?
+dm5420[4]|What a pain.
+dm5420[5]|Master!
+dm5420[6]|Aw man.
+dm5420[7]|Seems we've been interrupted.
+dm5420[8]|But before I can figure out what's going on, the darkness closes in.
+dm5430[0]|...When I open my eyes, the first thing I see is a gas mask.
+dm5430[10]|I grimace. Everything hurts.
+dm5430[11]|Those Morphine guys really beat the crap out of me...
+dm5430[12]|Looking around, I realize I'm not in the lab anymore.
+dm5430[13]|This room is much smaller and filled with shelves. It must be some kind of storage room.
+dm5430[14]|How did you all get here?
+dm5430[15]|You remember the passage that connects the Old Residential District to Platinum Jail?
+dm5430[16]|Noiz spoofed the gates to get us in.
+dm5430[17]|There's a lotta hackers who reverse-engineer Platinum Jail IDs. It's hard, so the money's good.
+dm5430[18]|I bought some throwaway creds, fixed 'em up a little. Only works once, but that was enough to get us in.
+dm5430[19]|Now we just have to find that Toue fucker and bash his fucking face―woah?!
+dm5430[1]|...Clear?
+dm5430[20]|I was so worried! It was awful, Master!
+dm5430[21]|Clear wraps his arms around me, squeezing tight.
+dm5430[22]|Oww!
+dm5430[23]|Hey, get off! Can't you see he's hurt?!
+dm5430[24]|Oh! I'm sorry, Master!
+dm5430[25]|Haha... It's fine.
+dm5430[26]|It feels nice to laugh again.
+dm5430[27]|Koujaku... <k><?>
+dm5430[28]|Clear... <k><?>
+dm5430[29]|Noiz... <k><?>
+dm5430[2]|Oh! Look everyone! Master's up!
+dm5430[30]| Mink...
+dm5430[31]|Everyone's safe.
+dm5430[32]|It's like a great weight has lifted from my shoulders.
+dm5430[33]|So those two were Morphine, huh?
+dm5430[34]|...Yeah.
+dm5430[35]|Virus and Trip...
+dm5430[36]|I never trusted those assholes...
+dm5430[37]|Umm...
+dm5430[38]|Clear is looking around like he's trying to find something.
+dm5430[39]|Where's Ren? I don't see him anywhere...
+dm5430[3]|Aoba!
+dm5430[40]|......
+dm5430[41]|Hey, what's wrong?
+dm5430[42]|Koujaku frowns when he sees my expression.
+dm5430[43]|Ren...
+dm5430[44]|As I'm trying to find the right words to explain... my bag starts to squirm.
+dm5430[4]|Then Koujaku's smiling face appears. Behind him, I see a white ceiling.
+dm5430[5]|Clear, Koujaku... Why are you...
+dm5430[6]|Don't forget about them.
+dm5430[7]|Koujaku helps me sit up, then points with his thumb over his shoulder.
+dm5430[8]|Noiz and Mink are leaning against the wall a few paces away.
+dm5430[9]|...Ugh.
+dm5440_vs[0]|Ah!
+dm5440_vs[10]|Ren? This doesn't feel right.
+dm5440_vs[11]|...Seems different.
+dm5440_vs[12]|Did you change his AI chip?
+dm5440_vs[13]|...Huh?!
+dm5440_vs[1]|Ren! Did he restart?
+dm5440_vs[2]|Struggling to contain my excitement, I pull Ren from my bag.
+dm5440_vs[3]|Ren. Are you okay?
+dm5440_vs[4]|But as I reach for him...
+dm5440_vs[5]|Grrrrrrrr!
+dm5440_vs[6]|He pulls back, growling, tail down and teeth bared.
+dm5440_vs[7]|Ren...
+dm5440_vs[8]|Whoa...
+dm5440_vs[9]|Ruff!
+dm5450_vs[0]|Rhyme again? But who...
+dm5450_vs[10]|I try to push his face away before his fangs sink into my flesh.
+dm5450_vs[11]|I really should just throw him off, but I don't want to do that to Ren. I can't.
+dm5450_vs[12]|Ren, let go! Hey... Gah!
+dm5450_vs[13]|A sharp pain shoots up my arm. He bit me!
+dm5450_vs[14]|But then...
+dm5450_vs[15]|...something very strange happens.
+dm5450_vs[16]|Something is... entering me through the wound?
+dm5450_vs[17]|What is this?
+dm5450_vs[18]|A flood of warmth and sorrow... joining the pain to strip my thoughts away.
+dm5450_vs[19]|Images flash across my eyes.
+dm5450_vs[1]|Ren?!
+dm5450_vs[20]|What are these?
+dm5450_vs[21]|My memories?
+dm5450_vs[22]|...No.
+dm5450_vs[23]|Ren's memories?
+dm5450_vs[24]|But why?
+dm5450_vs[25]|I recognized everything. So much so that they almost seemed like my own memories.
+dm5450_vs[26]|It's almost like Ren has always seen the world through my eyes...
+dm5450_vs[27]|...Ren?
+dm5450_vs[28]|...!
+dm5450_vs[29]|...Oh.
+dm5450_vs[2]|No way... I'm fighting Ren?!
+dm5450_vs[30]|So that's it...
+dm5450_vs[31]|!
+dm5450_vs[32]|My vision goes black for a moment.
+dm5450_vs[33]|The next thing I see is myself, flinging Ren away.
+dm5450_vs[34]|It's him! The other me!
+dm5450_vs[35]|How could he do that to Ren?!
+dm5450_vs[3]|But I've never heard of an Allmate starting a Rhyme match before. Is that even possible?
+dm5450_vs[4]|I'm still trying to figure it out when Ren charges, growling.
+dm5450_vs[5]|Ren! Wait! Hey!
+dm5450_vs[6]|Something occurs to me as I dodge his attack.
+dm5450_vs[7]|Why does he still look like a dog? He's always taken human form in Rhyme before.
+dm5450_vs[8]|Guh!
+dm5450_vs[9]|Ren lunges at my arm while I'm distracted. 
+dm5460[0]|Ren!
+dm5460[10]|Ren is inside me now, just like he always has been.
+dm5460[11]|The Allmate Ren was like a puppet the Ren inside me was controlling, or maybe even the... personification of that personality, somehow.
+dm5460[12]|I don't know how the Ren personality controlled the Allmate, or why.
+dm5460[13]|But Ren's mind isn't inside the Allmate anymore.
+dm5460[14]|He's inside me now.
+dm5460[15]|Inside my mind.
+dm5460[16]|I can hardly believe it... but I know it's true.
+dm5460[17]|I want to see Ren. Talk to him. But I can't do it like this.
+dm5460[18]|Ren has abandoned his Allmate shell and hidden himself away inside me.
+dm5460[19]|Which means...
+dm5460[1]|I run to Ren and scoop him up in my arms.
+dm5460[20]|Part of Rhyme's appeal is that it connects participants' minds directly. On the public field, you do battle with a projection of your opponent's psyche.
+dm5460[21]|In other words, it should be possible to use Rhyme to access someone else's mind.
+dm5460[22]|Which means I only have one option available.
+dm5460[23]|Of course, I've never done this before, and failing won't come without risks. There's probably a pretty high chance of failure, too.
+dm5460[24]|But I can't think of anything else.
+dm5460[25]|My only hope...
+dm5460[26]|...is to use Scrap on myself.
+dm5460[2]|I understand now why he's not in human form.
+dm5460[3]|When Ren bit me and his memories poured in, it all fell into place. I also understand why Ren and I share so many memories.
+dm5460[4]|The Allmate I'm holding in my arms... This is just Ren's <I>vessel.</I>
+dm5460[5]|Ren―the <I>true</I> Ren―isn't an Allmate. His mind, his soul, has been with me forever, has seen and felt all the same things I have...
+dm5460[6]|And now... that Ren is inside me again.
+dm5460[7]|Back when I was just a little kid, I used to talk to someone inside my head.
+dm5460[8]|At some point, as I got older, I stopped and gradually forgot.
+dm5460[9]|But now, it's all come back to me. That voice inside my head... was Ren.
+dm5470_vs[0]|!
+dm5470_vs[10]|Aoba!
+dm5470_vs[11]|Master!
+dm5470_vs[12]|The alarm sounds again, then Koujaku, Clear, and Mink appear.
+dm5470_vs[13]|This time, the alarm doesn't stop.
+dm5470_vs[14]|Here they come.
+dm5470_vs[15]|Security guards swarm the field, together with their Allmates.
+dm5470_vs[16]|It's not just one squad, either.
+dm5470_vs[17]|They keep coming...
+dm5470_vs[18]|When I forced the field open, it was like widening the mouth of a vacuum.
+dm5470_vs[19]|Now it's sucking up everyone who was in the area.
+dm5470_vs[1]|An alarm blares. The space begins to distort.
+dm5470_vs[20]|That sounds like a total disaster!
+dm5470_vs[21]|Not like I had a lotta time to play.
+dm5470_vs[22]|Still, something's strange. The guards are just standing there. It's their Allmates who are showing obvious hostility.
+dm5470_vs[23]|Aren't they acting a little weird?
+dm5470_vs[24]|It's an Allmate bug.
+dm5470_vs[25]|Huh?
+dm5470_vs[26]|It's been around for a while, but the symptoms suddenly started hitting hard this morning.
+dm5470_vs[27]|It's caused by a new worm that makes the bug worse. It's all over the news.
+dm5470_vs[28]|The worm makes Allmates go berserk. But the really weird thing is that, apparently, it also turns their owners into zombies.
+dm5470_vs[29]|You know how when you register an Allmate, you have to sync it to your ID chip? I think it's got something to do with that.
+dm5470_vs[2]|I brace myself for an attack... only to gasp when Noiz appears in front of me.
+dm5470_vs[30]|So, because we're connected to our Allmates wirelessly, the bug that corrupts them corrupts us too?
+dm5470_vs[31]|Yeah. They keep putting out new models of Allmate, but for some reason, they never fixed that bug that's been there since the beginning.
+dm5470_vs[32]|Now, if he planned for this and deliberately slipped the bug into the Allmates, then Toue's one demented psycho.
+dm5470_vs[33]|Maybe that bug has something to do with what happened to Ren...
+dm5470_vs[34]|Allmates affected by the bug start leaking a crystalline substance from their eyes.
+dm5470_vs[35]|!
+dm5470_vs[36]|That's exactly what happened to Ren...
+dm5470_vs[37]|So that was because of the bug...
+dm5470_vs[38]|It happened to Ren too?
+dm5470_vs[39]|Yeah...
+dm5470_vs[3]|Noiz?!
+dm5470_vs[40]|Hey. Isn't there something we can do?
+dm5470_vs[41]|They said something about a vaccine on the news, but I don't buy it.
+dm5470_vs[42]|Ren...
+dm5470_vs[43]|......
+dm5470_vs[44]|...There's only one thing to do.
+dm5470_vs[45]|I look at everyone in turn.
+dm5470_vs[46]|There is a way to help him.
+dm5470_vs[47]|I'll explain later. If I'm gonna save Ren... I need to use Scrap on myself.
+dm5470_vs[48]|...What?
+dm5470_vs[49]|......
+dm5470_vs[4]|Man, what the fuck is going on?
+dm5470_vs[50]|Master...
+dm5470_vs[51]|You're going to use it on yourself? Can you even do that?
+dm5470_vs[52]|You're not making sense.
+dm5470_vs[53]|Plus, if you use Scrap on yourself here and lose consciousness, the game will treat it as a loss and log you out. It's pointless.
+dm5470_vs[54]|He's right, Master. It's too dangerous.
+dm5470_vs[55]|I know it's dangerous. That's why I need your help. Please.
+dm5470_vs[56]|Back me up while I'm out.
+dm5470_vs[5]|How did you get here?!
+dm5470_vs[6]|You forget who you're talking to?
+dm5470_vs[7]|Noiz walks up to me with a smirk.
+dm5470_vs[8]|I forced this field open. The others should be here soon... plus a few uninvited guests.
+dm5470_vs[9]|Huh?
+dm5480_vs[0]|......
+dm5480_vs[10]|Of course!
+dm5480_vs[11]|Be lame to back out now.
+dm5480_vs[12]|Let's get it done.
+dm5480_vs[13]|......
+dm5480_vs[14]|A warmth spreads through my chest. I went through such hell to get here... but now, they have my back.
+dm5480_vs[15]|Hey. They're coming!
+dm5480_vs[16]|The guards and their Allmates are making their move.
+dm5480_vs[17]|Hey, nerd. Make sure he doesn't get logged out while he's in Scrap.
+dm5480_vs[18]|I'm not a fucking nerd.
+dm5480_vs[19]|Red, gas mask. Take out anyone who gets close.
+dm5480_vs[1]|It's Koujaku who breaks the silence.
+dm5480_vs[20]|After issuing his orders, Mink strides toward the guards and Allmates.
+dm5480_vs[21]|And then he starts smashing them flat.
+dm5480_vs[22]|Let's get this party started.
+dm5480_vs[23]|Noiz sits down, opens a screen on his Coil, and gets to work.
+dm5480_vs[24]|Hey, how are you gonna Scrap yourself?
+dm5480_vs[25]|I dunno. But I have to try.
+dm5480_vs[26]|I get down on my knees, close my eyes, and try to concentrate.
+dm5480_vs[27]|But there's too much going on around me.
+dm5480_vs[28]|...Shit. I can't focus.
+dm5480_vs[29]|What if you cover your ears?
+dm5480_vs[2]|I don't understand what's going on, but is that really the only way?
+dm5480_vs[30]|I try covering my ears with my hands, but I can still hear the noise.
+dm5480_vs[31]|It doesn't help that I'm also tense as hell.
+dm5480_vs[32]|Nope.
+dm5480_vs[33]|So the noise is bothering you.
+dm5480_vs[34]|Yeah.
+dm5480_vs[3]|It's the only idea I've got.
+dm5480_vs[4]|And you're gonna do it, even knowing how dangerous it is?
+dm5480_vs[5]|Yeah. If you guys hadn't showed up, I'd have tried it on my own. I have to save him. I have to.
+dm5480_vs[6]|I know it's dangerous... but I can't give up.
+dm5480_vs[7]|...Alright. If you're that sure, I'm not gonna stop you.
+dm5480_vs[8]|Koujaku...
+dm5480_vs[9]|Listen, you guys gotta help out too!
+dm5490_vs[0]|Clear stands up and spreads his arms.
+dm5490_vs[10]|...Ngh.
+dm5490_vs[11]|Uryah!
+dm5490_vs[12]|Koujaku forces back another group of guards.
+dm5490_vs[13]|Focus...
+dm5490_vs[14]|Damn! It still isn't working.
+dm5490_vs[15]|No go?
+dm5490_vs[16]|I just need a little more...
+dm5490_vs[17]|Isn't there anything that could help you concentrate?
+dm5490_vs[18]|Uh... Oh! I know! Maybe if I could see my own eyes.
+dm5490_vs[19]|Your eyes... Like with a mirror?
+dm5490_vs[1]|What is he―<K>
+And then, Clear starts to sing.
+dm5490_vs[20]|Koujaku thinks for a moment, then grins.
+dm5490_vs[21]|After he knocks back another set of guards, he crouches down in front of me and stabs his sword into the ground.
+dm5490_vs[22]|How about this?
+dm5490_vs[23]|I see my face in the blade of the sword. I can use it as a mirror!
+dm5490_vs[24]|Thanks. I'll give it a try.
+dm5490_vs[25]|I stare into my reflection's eyes. The words fall from my lips unthinking.
+dm5490_vs[26]|Let me in. Let me in.
+dm5490_vs[27]|Accept me. Let me in.
+dm5490_vs[28]|Let me in.
+dm5490_vs[29]|Little by little, the world around me fades.
+dm5490_vs[2]|His voice fills the space, drowning out all other sounds.
+dm5490_vs[30]|Clear's voice grows distant, swallowed by the sound of my heartbeat.
+dm5490_vs[31]|And beneath that, the faint sound of waves.
+dm5490_vs[32]|I've heard this before...
+dm5490_vs[33]|Long, long ago...
+dm5490_vs[3]|Wow...
+dm5490_vs[4]|Whoa. You're canceling out the noise with your song? How's that even possible?
+dm5490_vs[5]|Shit! Back off!
+dm5490_vs[6]|Some guards try to rush Clear, but Koujaku sends them and their Allmates flying.
+dm5490_vs[7]|Think you got it now?
+dm5490_vs[8]|I'll give it another shot.
+dm5490_vs[9]|I close my eyes again and try to concentrate. It feels like it might actually work this time.
+dm5500scr[0]|Am I... inside my mind?
+dm5500scr[10]|......
+dm5500scr[11]|He answers me with a silent glare.
+dm5500scr[12]|His body has changed. The bug's doing, I'm sure. Parts of him look corrupted, somehow; his arm is a twisted, grotesque mass.
+dm5500scr[13]|It hurts to see him this way.
+dm5500scr[14]|Why... Why didn't I help him sooner?
+dm5500scr[15]|Before he ended up like this...
+dm5500scr[16]|Just as I open my mouth to speak again, Ren launches himself at me.
+dm5500scr[17]|Ugh!
+dm5500scr[18]|I roll to the side, barely avoiding his attack.
+dm5500scr[19]|As I start to get up, Ren slashes at me with blades that extend from his arms.
+dm5500scr[1]|I stare in awe at the world around me.
+dm5500scr[20]|Ngh!
+dm5500scr[21]|I manage to dodge the blades, but his attacks keep coming. He's not holding back.
+dm5500scr[22]|Guh...!
+dm5500scr[23]|Reaching the limit of my ability to evade, I try to deflect his blows with my fists.
+dm5500scr[24]|The force of his attacks numbs me to the bone. This is real. Ren's trying to kill me.
+dm5500scr[25]|His eyes are cold and empty.
+dm5500scr[26]|...I'm sorry.
+dm5500scr[27]|The words just fall from my mouth.
+dm5500scr[28]|An instant later, Ren knocks me away.
+dm5500scr[29]|...Ngh!
+dm5500scr[2]|Images of myself are projected all over the dome-like sky.
+dm5500scr[30]|I hit the ground hard.
+dm5500scr[31]|Ren approaches to finish me off.
+dm5500scr[32]|Ren...
+dm5500scr[33]|The pain, the danger―none of that matters. Ren has lost himself... and that hurts more than anything.
+dm5500scr[34]|...Ren, I'm sorry. I know you're suffering.
+dm5500scr[35]|......
+dm5500scr[36]|I'm sorry I never realized... I'm sorry I never understood.
+dm5500scr[37]|Fighting through the pain, I stand and face him.
+dm5500scr[38]|But I get it now. I remember who you are. Ren... you were always inside me. Always watching over me.
+dm5500scr[39]|......
+dm5500scr[3]|It looks kind of the Rhyme field, but not quite.
+dm5500scr[40]|I take a step. Ren snarls a warning.
+dm5500scr[41]|At the same time, I hear an explosive <I>crack,</I> and sparks fill the air before me.
+dm5500scr[42]|When I try to move forward, I find my path blocked by an invisible wall. 
+dm5500scr[4]|My first guess was only half right. This place is not entirely mine.
+dm5500scr[5]|I think... this place belongs to Ren.
+dm5500scr[6]|!
+dm5500scr[7]|I turn, and there he is.
+dm5500scr[8]|...In human form.
+dm5500scr[9]|Ren!
+dm5521[0]|...Ngh!
+dm5521[10]|Ah...
+dm5521[11]|I back away. But Ren closes the distance, one step at a time.
+dm5521[12]|This isn't Ren. Did I... break him?
+dm5521[13]|Graahhhh!
+dm5521[14]|...Ngh!
+dm5521[15]|Ren pounces. I can't get away!
+dm5521[16]|...Ren...!
+dm5521[1]|No...
+dm5521[2]|Did I fail?
+dm5521[3]|When I return to the field, Ren is still standing there, head lowered, eyes hidden.
+dm5521[4]|Ren...?
+dm5521[5]|......
+dm5521[6]|Grrrr...
+dm5521[7]|!
+dm5521[8]|When Ren lifts his head and I see his face, a spike of terror shoots through me.
+dm5521[9]|His eyes are bloodshot, his teeth bared. He licks his lips and growls with naked malice.
+dm5522ed[0]|...Ngh...
+dm5522ed[10]|He's already consumed me utterly... more times than I can remember. Each time, I return from the darkness, and it begins again.
+dm5522ed[11]|Grhhh... Guh...
+dm5522ed[12]|Ugh... Hnngh...!
+dm5522ed[13]|Ren laps up the blood gushing from my shoulder. He wriggles his tongue into the wound.
+dm5522ed[14]|And then he takes his rigid lust and forces it deep inside me.
+dm5522ed[15]|Eeek! A-Ahh... Ngh, ugh...
+dm5522ed[16]|Grrr... Ngh...
+dm5522ed[17]|My flesh cries out in pain, tearing.
+dm5522ed[18]|Warm liquid trickles down my thighs and pools on the nonexistent floor.
+dm5522ed[19]|Even though my thoughts have faded, the pain remains perfectly clear.
+dm5522ed[1]|A-Agh... Ah...
+dm5522ed[20]|I just... want it to end.
+dm5522ed[21]|Why...
+dm5522ed[22]|Why did this happen...
+dm5522ed[23]|Ren...
+dm5522ed[24]|I've lost count of the times I've called his name. It never reaches. It never will.
+dm5522ed[25]|Not in this broken world.
+dm5522ed[26]|And still, I keep trying, even though my words have turned to blood.
+dm5522ed[27]|Ren...
+dm5522ed[28]|Grrrrgh...
+dm5522ed[29]|...Ngh... Why...
+dm5522ed[2]|...He's sucking the blood from my veins.
+dm5522ed[3]|It feels... cold. Terribly cold.
+dm5522ed[4]|Guh... Gruh...
+dm5522ed[5]|With a rumbling growl, he sinks his fangs into the muscle of my shoulder.
+dm5522ed[6]|He's starving, desperate for the taste of my flesh.
+dm5522ed[7]|I don't know where I am. Perhaps it's not a place at all.
+dm5522ed[8]|How long have I been here... That, too, I've forgotten.
+dm5522ed[9]|This has been my world―Ren's teeth and claws―ever since my Scrap attempt failed.
+dm5530scr[0]|......
+dm5530scr[10]|He's talking about my wild years, when I fought in Rhyme. I made Granny worry so much back then... I guess it wasn't easy on Ren, either.
+dm5530scr[11]|I was worried what might happen if you lost control completely.
+dm5530scr[12]|But then, when I was at my most desperate... that was when you found an Allmate.
+dm5530scr[13]|An Allmate... Ren's vessel. I found him abandoned on the side of the road.
+dm5530scr[14]|I realized this was an opportunity. When you register an Allmate, your mind and its mind are joined via your ID chip.
+dm5530scr[15]|I transferred my consciousness to the Allmate. At last, I could interact with you in the real world.
+dm5530scr[16]|So I did. As your Allmate, as Ren, I tried to protect you. I saw what you were doing in Rhyme. I wanted to stop you.
+dm5530scr[17]|But then, something erased my memories.
+dm5530scr[18]|When that happened, I forgot not only the Rhyme incidents, but also what I truly was.
+dm5530scr[19]|For years, I believed that I really was an Allmate. But now, I remember everything―what I am, my true purpose. All because of that worm.
+dm5530scr[1]|Ren...
+dm5530scr[20]|That worm was designed to fully activate an Allmate's emotional expression system.
+dm5530scr[21]|Emotional expression system? I've never heard of anything like that.
+dm5530scr[22]|No one knows about it, but all Allmates have had it since the start.
+dm5530scr[23]|Then it's Toue's doing. Of course.
+dm5530scr[24]|That bug Noiz mentioned must be related.
+dm5530scr[25]|When the Allmates' emotions awakened, so did my memories... together with feelings I had never known.
+dm5530scr[26]|I'd synchronized too deeply with the Allmate body.
+dm5530scr[27]|The Allmate's emotional expression system caused me to develop emotions as well.
+dm5530scr[28]|I could no longer be Ren <i>or</i> what I had been―not truly.
+dm5530scr[29]|What do you mean?
+dm5530scr[2]|When the barrier falls, Ren is standing there, looking at me with sad eyes.
+dm5530scr[30]|The first emotions I felt made me suffer. I... Ren was an old model. It's abilities were... inferior.
+dm5530scr[31]|Perhaps those were Ren's feelings more than my own. Either way...
+dm5530scr[32]|Each new thing I felt gave birth to another, and another... until finally, I was forced to face the fact... that I wanted you all to myself.
+dm5530scr[33]|I didn't want to let anyone else have you. I wanted to be with you―not just to protect you, but to share my heart with you. To become your equal.
+dm5530scr[34]|......
+dm5530scr[35]|I came to the conclusion that those desires were too far a departure from my proper role. But even knowing that, I couldn't change how I felt.
+dm5530scr[36]|Torn between my feelings and my duty, I opted to pick neither.
+dm5530scr[37]|I decided to make you reject me. I thought that if you rejected me strongly enough, I might vanish from inside you altogether.
+dm5530scr[38]|So that's why you ran away?
+dm5530scr[39]|......
+dm5530scr[3]|The rage from before is gone.
+dm5530scr[40]|Ren falls silent.
+dm5530scr[41]|It's a lot to take in...
+dm5530scr[42]|More than surprise, though... I feel anger.
+dm5530scr[43]|I mean, what an idiot.
+dm5530scr[44]|Man, you're such a dumbass.
+dm5530scr[45]|You spent all this time inside me. Shouldn't you know me better than anyone?
+dm5530scr[46]|Did you really think pushing me away a few times would make me hate you?
+dm5530scr[47]|......
+dm5530scr[48]|Why do you think I kept fixing you up? Why I kept using you even though you were obsolete? It's because I care about you, stupid.
+dm5530scr[49]|That's why I fixed you when you broke. Why even when parts were hard to find, I kept looking until I got what you needed.
+dm5530scr[4]|Finally, I can face him. The <i>real</i> him.
+dm5530scr[50]|I did it all because you're important to me! I don't want a new model. I never did.
+dm5530scr[51]|Is it really so wrong to feel something for me?
+dm5530scr[52]|...It directly contradicts the purpose of my existence. My duty is to maintain your mental balance, but I've become a disruptive influence.
+dm5530scr[53]|I can't exist like this. Your mind and body can't sustain the conflict I represent. Sooner or later, I'll disappear.
+dm5530scr[54]|No...
+dm5530scr[55]|I don't even want to think about that.
+dm5530scr[56]|Even without me, you'll still have Ren. The Allmate will return to factory settings. You can keep using it as you always have.
+dm5530scr[57]|You don't need me, Aoba.
+dm5530scr[58]|...Ugh.
+dm5530scr[59]|You're not listening! I don't care how well it functions! Get it through your thick skull!
+dm5530scr[5]|After a moment, Ren speaks.
+dm5530scr[60]|......
+dm5530scr[61]|But you're just gonna leave me?
+dm5530scr[62]|Aoba...
+dm5530scr[63]|I'm very happy that you feel that way, but...
+dm5530scr[64]|Ren looks down at his feet, lips drawn into a tight line.
+dm5530scr[65]|Words aren't going to be enough.
+dm5530scr[66]|So I walk up to him, reach out, and pull him into my embrace.
+dm5530scr[67]|Aoba...
+dm5530scr[68]|Stay with me.
+dm5530scr[69]|......
+dm5530scr[6]|We've been together since the beginning. I've watched over you all this time.
+dm5530scr[70]|This time, when I look up, I see Ren's expression change. Longing swirls in the depths of his eyes.
+dm5530scr[71]|Slowly, timidly, he raises his hand to touch my cheek... and then, he squeezes me tight.
+dm5530scr[72]|...Aoba...!
+dm5530scr[73]|We're only data in this world, so it's just the illusion of touch.
+dm5530scr[74]|But despite that, Ren's skin feels real beneath my hands.
+dm5530scr[75]|I can feel his warmth where our bodies touch.
+dm5530scr[76]|Ren hugs me back with surprising force. Though it's a little hard to breathe, it makes me happy.
+dm5530scr[77]|It tells me just how strong his feelings for me are. I hug him back every bit as tight.
+dm5530scr[78]|In this moment, we are together. And that means more to me than anything.
+dm5530scr[79]|Ren, promise me something. Promise me you'll never think about leaving, ever again.
+dm5530scr[7]|...Yeah.
+dm5530scr[80]|Aoba...
+dm5530scr[81]|Promise me.
+dm5530scr[82]|...Alright.
+dm5530scr[83]|Ren buries his face into my shoulder.
+dm5530scr[84]|Alright, Aoba. I promise.
+dm5530scr[85]|...Good.
+dm5530scr[86]|I slowly pull away and meet Ren's gaze.
+dm5530scr[87]|His amber eyes twinkle softly.
+dm5530scr[88]|Come on, let's go. Everyone's waiting.
+dm5530scr[89]|Right.
+dm5530scr[8]|That's why I was born. It was my job to keep you safe, to keep your mind in balance.
+dm5530scr[90]|I take Ren's hands. We exchange a nod, then the both of us close our eyes. 
+dm5530scr[91]|I focus my mind, and the two of us leap.
+dm5530scr[92]|Higher... higher...
+dm5530scr[93]|In my mind's eye, I see the ceiling shatter... and beyond it is...
+dm5530scr[94]|....d of, so... world.
+dm5530scr[95]|...rry. ...can ...always be destroy...
+dm5530scr[96]|...it, and... world... endless...
+dm5530scr[9]|But as you became more and more unstable, my voice stopped reaching you.
+dm5540_vs[0]|...Ngh.
+dm5540_vs[10]|Hey! Aoba's back!
+dm5540_vs[11]|Mink glances over his shoulder while fighting off a half-dozen guards and their Allmates.
+dm5540_vs[12]|Let's get wild!
+dm5540_vs[13]|Brandishing his sword, Koujaku charges into the fray.
+dm5540_vs[14]|...Wait. Where's Ren? He should have come back with me.
+dm5540_vs[15]|!
+dm5540_vs[16]|When I turn, I see him there. Though parts of his body are still corrupted, his eyes are sharp and clear.
+dm5540_vs[17]|I can't help but smile when I see the look on his face.
+dm5540_vs[18]|It worked. Those are the same eyes that have always given me the strength to fight.
+dm5540_vs[19]|I stand up and look at Ren and Clear.
+dm5540_vs[1]|Aoba!
+dm5540_vs[20]|Let's get in there too and finish this.
+dm5540_vs[21]|Right.
+dm5540_vs[22]|Yes, Master!
+dm5540_vs[23]|We dash into the fray.
+dm5540_vs[24]|Ohhhryahhhh!!!
+dm5540_vs[25]|......
+dm5540_vs[26]|Koujaku swings his blade in wide, sweeping arcs, sending enemies flying three or four at a time. 
+<p>
+Mink, meanwhile, lays about with his fists. No one he hits gets back up again.
+dm5540_vs[27]|Ren, set MERCY! Uryahh!
+dm5540_vs[28]|Roger.
+dm5540_vs[29]|We take position a little to the rear. While felling one guard with a roundhouse kick, I order Ren to unleash his power.
+dm5540_vs[2]|Master!
+dm5540_vs[30]|With his arms transformed into weapon mode, he cuts through Allmates like butter.
+dm5540_vs[31]|LOSS.
+dm5540_vs[32]|Set LOSS!
+dm5540_vs[33]|Roger!
+dm5540_vs[34]|Noiz backs us up with his own Allmates while hammering away on his keyboard.
+dm5540_vs[35]|Please stoooooooooooop!
+dm5540_vs[36]|Ren, block!
+dm5540_vs[37]|Roger.
+dm5540_vs[38]|Toryah! Almost there!
+dm5540_vs[39]|They didn't stand a chance.
+dm5540_vs[3]|When I open my eyes, I see Koujaku and Clear looking at me.
+dm5540_vs[40]|Please stay awaaaaaaaay!
+dm5540_vs[41]|DEMOLISH.
+dm5540_vs[42]|Set DEMOLISH!
+dm5540_vs[43]|Roger!
+dm5540_vs[44]|Ren! Focus fire! Set JUBILATION!
+dm5540_vs[45]|Roger.
+dm5540_vs[4]|Finally. We're almost out of time.
+dm5540_vs[5]|Noiz is tapping away at his keyboard, his rabbit Allmates scattered around him.
+dm5540_vs[6]|What the...
+dm5540_vs[7]|What? I've only got two hands.
+dm5540_vs[8]|Now that Aoba's back, we can let loose. Let's finish these guys and get outta here!
+dm5540_vs[9]|Koujaku retrieves his sword and flashes a bold smile.
+dm5550[0]|......
+dm5550[10]|Ren is looking at me, his tongue hanging out like always.
+dm5550[11]|My eyes grow hot, and I shut them tight to keep the tears from flowing.
+dm5550[12]|He made it...
+dm5550[13]|I'm so... so glad...
+dm5550[14]|Ren!
+dm5550[15]|I pick up his fluffy blue body and raise him to my face.
+dm5550[16]|Our foreheads meet. Ren doesn't push me away.
+dm5550[17]|...Thank goodness.
+dm5550[18]|I'm sorry.
+dm5550[19]|It's fine. Really.
+dm5550[1]|Finally, we're back in the real world.
+dm5550[20]|Aoba...
+dm5550[21]|Something has changed inside me. I know what it is.
+dm5550[22]|Before, Ren was part of my consciousness―in a very real sense, <I>me.</I>
+dm5550[23]|But now Ren has formed his own identity, and I've recognized him as existing apart from myself.
+dm5550[24]|It should have been impossible. No wonder my head feels strange.
+dm5550[25]|But I have no regrets. Losing Ren was unthinkable. This weight in my skull is <I>his</I> weight; I'll bear it gladly.
+dm5550[26]|Ow... So I guess it worked?
+dm5550[27]|Everyone's back. And Master's fine too! Hooray!
+dm5550[28]|Any longer and we'd have been in deep shit.
+dm5550[29]|Everyone... Thanks for coming.
+dm5550[2]|When I look around, I see everyone else waking up too.
+dm5550[30]|Don't sweat it, man. What're friends for?
+dm5550[31]|I didn't do it for you.
+dm5550[32]|I'm so glad Ren's back too!
+dm5550[33]|Yeah.
+dm5550[34]|Sorry for the trouble.
+dm5550[35]|You should be sorry, furball! Makin' me worry like that!
+dm5550[36]|I'm impressed you survived that bug.
+dm5550[37]|Phew. Looks like everyone's safe.
+dm5550[38]|What happened to the guards and their Allmates?
+dm5550[39]|Probably passed out somewhere. Don't worry about it.
+dm5550[3]|We're in a different area than before. Noiz did say he had to expand the field.
+<p>
+Maybe it warped space somehow, so we ended up moving farther than we thought.
+dm5550[40]|Now we get our hands on that bastard Toue. I can't wait to beat the shit outta him!
+dm5550[41]|Toue... That's right! How are things back home? Is everyone okay?
+dm5550[42]|For now. But at the end of the event today, they're gonna broadcast his closing statement across the entire island.
+dm5550[43]|He must have something big planned. Yesterday was music, so this time...
+dm5550[44]|Probably light <I>and</I> sound. He'll want to control as many people as possible.
+dm5550[45]|......
+dm5550[46]|I recall what Virus and Trip told me. Toue must be planning to use that device that mimics Sei's powers.
+dm5550[47]|We have to stop him.
+dm5550[48]|And... I want to save Sei, if we can.
+dm5550[49]|The only reason I'm here is because Granny saved me. Sei deserves a chance too.
+dm5550[4]|...Ugh.
+dm5550[50]|So, where is he? Upstairs?
+dm5550[51]|Toue's office should be on the highest floor.
+dm5550[52]|Probably compensating.
+dm5550[53]|But how do we get there?
+dm5550[5]|My head aches, though it's less pain and more a smothering weight.
+dm5550[6]|As I try to sit up, I feel something touch my hand.
+dm5550[7]|A small, blue paw.
+dm5550[8]|Aoba.
+dm5550[9]|...Ren.
+dm5560[0]|Suddenly, my Coil rings.
+dm5560[10]|I must say, I'm impressed you made it this far.
+dm5560[11]|You should be proud of your friends. They put on quite the show.
+dm5560[12]|But now, I have a small favor to ask... I would like you to come the rest of the way alone.
+dm5560[13]|The others are a bit too unruly for my taste. Oh, you have nothing to fear. You're my guest.
+dm5560[14]|I'll even make you a promise. Come alone, and I'll cancel my broadcast to the Old Residential District.
+dm5560[15]|Step into the elevator next to you once you've made up your mind. I'm on the top floor. ...I'll be waiting.
+dm5560[16]|The call ends and the elevator opens its doors.
+dm5560[17]|For a few seconds, no one moves.
+dm5560[18]|...What do you want to do?
+dm5560[19]|...I have to go.
+dm5560[1]|Caller unknown?
+dm5560[20]|It might be a trap!
+dm5560[21]|Definitely a trap.
+dm5560[22]|He promised to leave the Old Residential District alone.
+dm5560[23]|Can you really trust him?
+dm5560[24]|But if I don't cooperate, and something happens...
+dm5560[25]|......
+dm5560[26]|...Fine. Get going.
+dm5560[27]|Koujaku...
+dm5560[28]|You'll go no matter what I say. And I sure as hell don't trust Toue, but I do trust you.
+dm5560[29]|Just be sure to call when you're on your way down. We'll be making preparations.
+dm5560[2]|Who's it from?
+dm5560[30]|Preparations?
+dm5560[31]|Just a few surprises. All part of Mink's plan.
+dm5560[32]|One way or another, it ends today.
+dm5560[33]|I believe in you, Master! So please come back safe!
+dm5560[34]|Yeah.
+dm5560[35]|I nod to each of them in turn.
+dm5560[36]|Hey, Ren! You better protect him, ya hear?! And come back! That's what good Allmates do!
+dm5560[37]|I know.
+dm5560[38]|Hey, fuck you! Pretentious parrot motherfucker!
+dm5560[39]|Beni flaps his wings hard, cutting an irate loop through the air.
+dm5560[3]|Dunno.
+dm5560[40]|Alright, Aoba. Stick out your hand. We'll send you off in style.
+dm5560[41]|With an impish grin, Koujaku lays his hand atop mine.
+dm5560[42]|You guys, too! Hurry up!
+dm5560[43]|Okay!
+dm5560[44]|...What?
+dm5560[45]|This is stupid.
+dm5560[46]|Noiz and Mink reluctantly join in.
+dm5560[47]|We look at each other.
+dm5560[48]|See you soon, Aoba.
+dm5560[49]|Koujaku gives me an encouraging smile. There's no doubt in his eyes that we'll see each other again.
+dm5560[4]|When I answer, a video screen pops up unprompted.
+dm5560[50]|So I answer in kind.
+dm5560[51]|Yeah. You will.
+dm5560[5]|But even more surprising is who's on it.
+dm5560[6]|!
+dm5560[7]|Toue?!
+dm5560[8]|Hello there, Aoba. Welcome. How are you feeling?
+dm5560[9]|...!
+dm5570[0]|I put Ren in my bag and board the elevator.
+dm5570[1]|Slowly, the car ascends.
+dm5570[2]|Toue is up there. So is Sei. Alone, the pressure would have crushed me.
+dm5570[3]|But I'm not alone. Ren is with me. I know I'll be okay.
+dm5570[4]|Whoa...
+dm5570[5]|The first thing I see when I get off is a door. This floor is nothing like the others.
+<p>
+I curl my hands into fists.
+dm5570[6]|Let's go.
+dm5570[7]|Yes.
+dm5570[8]|Together, we approach the door.
+dm5580[0]|Behind it is a cavernous room. A man stands at its center.
+dm5580[10]|Dr. Seragaki... And what did you think when you learned of my plans?
+dm5580[11]|It's not gonna end with Midorijima, is it?
+dm5580[12]|Heh...
+dm5580[13]|Toue's smile grows.
+dm5580[14]|Smart man. You're correct. This island is just the beginning.
+dm5580[15]|I intend to declare independence, to make Midorijima a new nation.
+dm5580[16]|A nation?
+dm5580[17]|I require a powerful nation, and that means a powerful military. Weapons, troops, capital.
+dm5580[18]|But the more powerful a nation becomes, the more its people tend to rebel.
+dm5580[19]|They do not see the contradiction, that without a strong military, the nation would not exist.
+dm5580[1]|I've been waiting for you, Aoba.
+dm5580[20]|They don't like how their home makes them feel, so they tear it down, and without any thought as to where they'll live next.
+dm5580[21]|And even when they do give it some thought, they fail to put their vision into practice. It's sadly far too common a tale.
+dm5580[22]|I don't particularly care for half measures. If the will of my people is my greatest obstacle, then I must start by bringing them in line.
+dm5580[23]|Fortunately, I now have the means to create what every leader has dreamt of. A people that will not resist, because they will not <I>want</I> to resist.
+dm5580[24]|Rule through fear is inherently unstable. But I will need no secret police, no public executions.
+dm5580[25]|My people will give their lives with perfect―yes, <I>religious</I>―faith, never doubting for even a heartbeat that they do so of their own free will.
+dm5580[26]|As far as methods of murder go―
+dm5580[27]|―is there any more elegant, more <I>dramatic</I> than this?
+dm5580[28]|...!
+dm5580[29]|And I guess you'll be the glorious leader.
+dm5580[2]|......
+dm5580[30]|Inevitably, as I'm the one who planned it all.
+dm5580[31]|So you want your own country. What then? You gonna be satisfied playing king?
+dm5580[32]|You misunderstand. My ambitions are not so crass. I have no desire for wealth or even power.
+dm5580[33]|What I desire is a challenge. I want to see just how far I can go.
+dm5580[34]|A challenge... Who the hell are you fighting?
+dm5580[35]|No one in particular. Though at the risk of sounding hackneyed... I supposed you could say that I'm challenging fate itself.
+dm5580[36]|So long as fate is on my side, than nothing and no one can stop me.
+dm5580[37]|That I've made it this far proves that I remain fate's chosen.
+dm5580[38]|So you're gonna keep going until something stops you?
+dm5580[39]|Indeed. I want to know just how much control one man can exert over human minds.
+dm5580[3]|Toue!
+dm5580[40]|I will continue to expand the scope of my research until fate decides to end me.
+dm5580[41]|As is, however, my victory is all but assured. Rather boring, don't you think? A game needs obstacles to be fun.
+dm5580[42]|So this is a game to you? What does that make us? Pawns?
+dm5580[43]|<I>Life</I> is a game, Aoba. Not just for me. Everyone is fighting with everyone else for dominance.
+dm5580[44]|Am I wrong?
+dm5580[45]|...Ugh.
+dm5580[46]|Same goes for my friends. I'm not letting you use us any more.
+dm5580[47]|You crazy fuck, dragging us all into some kinda deranged experiment.
+dm5580[48]|I'm taking Sei back too!
+dm5580[49]|Sei...
+dm5580[4]|You kept your promise. I appreciate that.
+dm5580[50]|And now you, his other half, are standing before me. What else could you call this but fate?
+dm5580[51]|You twins are the finest pieces fate has seen fit to provide me.
+dm5580[52]|!
+dm5580[53]|What the hell is he saying?! Sei and I are just pieces?!
+dm5580[54]|Anger swells in my chest. No fucking way!
+dm5580[55]|...You piece of shit. You're not getting away with this. Where do you get off, huh? Treating people like tools... You really think I'm just gonna go along with that?!
+dm5580[56]|You're human, just like the rest of us!
+dm5580[57]|As a formality, I suppose I should ask.
+dm5580[58]|Do you have any inclination at all to join me?
+dm5580[59]|What do you <I>think?</I>
+dm5580[5]|...Yeah? I've got a few things to say to you too.
+dm5580[60]|Heh. I see that's out of the question. I take it you intend to be my enemy, then?
+dm5580[61]|A man with the same power as Sei... Yes, I suspect you'll be my greatest obstacle yet.
+dm5580[62]|Enough of your bullshit! I just can't stand you. That's all the reason I need.
+dm5580[63]|Very well. Either way, it's a simple question. You or me. Only one of us can win. And I know just the place for our climactic showdown.
+dm5580[64]|You know it well. That place where naked souls clash, where there is nowhere to run and nowhere to hide. Let's see then, shall we, which of us fate favors.
+dm5580[65]|!
+dm5580[66]|Aoba!
+dm5580[6]|Then our needs coincide. Excellent.
+dm5580[7]|I'll get right to the point. What are you after?
+dm5580[8]|Whatever do you mean?
+dm5580[9]|Granny told me what you've been doing on the island.

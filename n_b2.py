@@ -1,430 +1,891 @@
-#!/usr/bin/env python3
 import json
-with open("translations_for_hungarian.json") as f:
-    data = json.load(f)
 
-def ts(sid, t):
-    entries = data["scenes"][sid]
-    assert len(t) == len(entries), f"{sid}: {len(t)} != {len(entries)}"
-    for i, e in enumerate(entries):
-        e["text_translation"] = t[i]
+DATA = json.load(open('/home/user/DRAMAtical Murder/nut-tool/translations_for_hungarian.json'))
 
-ts("dm3130", [
-    "Mink már ismerősnek tűnik ezen az utcán. Egy ijesztgető, dobozszerű épülethez vezet. Nincs rajta tábla.",
-    "Ahogy utolérem, rögtön az épület bejárata felé indul.",
-    'Elnézést, uram, van tagsági kártyája?',
-    "Egy fekete öltönyös férfi áll az ajtóban, egyik karjával elzárva az utat.",
-    "Tagsági kártya? Persze, hogy nincs.",
-    "De Mink előhúz egy fekete kártyát a zsebéből.",
-    "Az öltönyös férfi elveszi Mink kártyáját és mindkét oldalát megvizsgálja.",
-    'Üdvözöljük, uram. Kérem, tartsa a Coil-ját a képernyőhöz.',
-    "Az ajtó melletti azonosító képernyőre mutat. Mink és én sorban megmutatjuk a Coil-jainkat.",
-    '...Köszönöm. Azonosításaik sikeresek. Üdvözöljük.',
-    "A fekete öltönyös férfi kecsesen kinyitja az ajtót.",
-    "Még mindig nem tudom, mi folyik itt, de Mink átsétál rajta, jéghidegen.",
-    "Az épületről kiderül, hogy valami klubféle.",
-    "Rögtön az ajtón belül van egy bárpult. Vásárlók állnak körül, iszogatnak és beszélgetnek.",
-    "Beljebb van egy másik ajtó. Az biztos a tánctérre vezet. Még innen is érzem a basszust.",
-    "Miért vonszolt ide...",
-    "Miért van neked ilyen kártyád?",
-    "Vettem egy őrtől. Az eredeti tulajdonosnak már nem kellett.",
-    "Miért nem?",
-    "Mert halott volt.",
-    "...Szóval végig ide akartál jönni.",
-    "Igen.",
-    "Mi van, szeretsz táncolni vagy mi?",
-    "Ebben a klubban fotonarkotikumokat használnak.",
-    "Fotonarkotikumok... Hallottam már róluk.",
-    "Emlékszem, hallottam egy pletykát valami ilyen új drogrol a Régi Lakónegyedben.",
-    "Nem olyanok, mint a hagyományos drogok. Ezek fény segítségével helyezik a tudatot egy fél-tudatos állapotba.",
-    "Állítólag olyan, mint egy éber álom.",
-    "Nem cseszi szét az agyad, mint a rendes drogok.",
-    "De mivel a hozzá szükséges felszerelés drága, nem sok ember fér hozzá.",
-    "Huh...",
-    "Az van az ajtó túloldalán. Megijedtél?",
-    "Én? Ugyan már.",
-    "Jó.",
-    "Mink elvigyorodik valamiért, aztán az ajtó felé indul.",
-    "...Nem értem, mi a baja, de utálom, ahogy néha gyerekként kezel.",
-    "Miután egy mérges pillantást vetek Mink hatalmas hátára, követem az ajtóhoz.",
-    "Van egy másik fekete öltönyös férfi is az ajtó mellett. Mink súg valamit a fülébe.",
-    "A férfi bólint, és kinyújtja a jobb kezét.",
-    "Nehéz kivenni a sötétben, de közelebbről nézve látok egy másik ajtót arrébb.",
-    "Mink arra az ajtóra tart, én meg követem.",
-])
+def tr(sid, idx, text):
+    DATA['scenes'][sid][idx]['text_translation'] = text
 
-ts("dm3140", [
-    "...Hűha.",
-    "Enyhe szédülést érzek, amint a tánctérre lépek.",
-    "A dübörgő basszus és a zajos dallamok rosszullétet okoznak.",
-    "A fények szabálytalanul villognak, nehézzé téve a fókuszálást. Mindez rendkívül kényelmetlen.",
-    "Ezek lennének a fotonarkotikumok?",
-    "Sokan vannak a parketten, a ritmusra táncolva.",
-    "Nem értem, hogy bírják...",
-    "Aoba, jól vagy?",
-    "...Egyelőre.",
-    "Ren hangját alig lehet kivenni a zenén keresztül.",
-    "Elhaladva a tánctér mellett, felmegyünk egy lépcsősoron.",
-    "Fent vannak a bokszok, jó kilátással a parkettre.",
-    "Egy férfi vár a lépcső tetején, és az ülőhelyünkhöz kísér.",
-    "Mink lezuhan egy kanapéra és keresztbe teszi a lábát. Leülök mellé.",
-    "Nyugodj már meg.",
-    "Meglepődve hallom ezeket a szavakat Mink szájából.",
-    "<i>Nyugodjak meg...?</i> Miért is jöttünk ide?",
-    "Hogy egy kicsit kiterjesszük a szárnyainkat.",
-    "Mi? ...Ez most vicc akar lenni?",
-    "Egy halvány mosoly suhan át Mink arcán.",
-    "A fények és a hangok már így is próbára teszik a türelmemet. Egy másodpercet sem akarok itt tölteni a szükségesnél tovább.",
-    "Még ha lenne is értelme, de csak hogy 'kitárjuk a szárnyainkat?' Mi a fasz.",
-    "Megpróbálok felkelni a kanapéról, de megtántorodok.",
-    "Szédülök. Valószínűleg a fények...",
-    "Már be is álltál? Ez nem lehet az első drogélményed.",
-    "...Ugh!",
-    "Megkapaszkodom a kanapé támlájában, hogy megtartsam magam. Bár becsukom a szemem és elfordulok, a villódzó fényeket a szemhéjamon keresztül is látom.",
-    "A zene szüntelenül áramlik a fülembe. Kezdek hányingert érezni. Érzem, ahogy a fejfájás erősödik.",
-    "...Remek. Tök jól be vagyok állva.",
-    "Előveszem a fejfájás elleni gyógyszeremet a táskámból és betuszkolok néhány tablettát.",
-    "Ahogy felemelem a fejem, elkapom Mink tekintetét.",
-    "A pillantása olyan hideg, hogy beleremegsz.",
-    "Normál esetben ki tudnám állni a pillantását... de most úgy hasít belém, mint egy kés...",
-    "...egyre mélyebbre... mélyebbre...",
-    "...egészen a lelkem legmélyéig... és azon is túl... még mélyebbre...",
-    "Elfordítom a fejem, de nem tudok szabadulni az érzéstől.",
-    "Szüntelenül bámuló szemek...",
-    "Vég nélkül...",
-    "...Kinek a szemei?",
-    "...Ughhhhaahh!",
-    "...Hé.",
-    "...Engem bámulnak.",
-    "Valaki engem bámul...",
-    "...egész idő alatt!",
-    "Ahhhhhhhh!",
-    "Kétségbeesetten próbálok elmenekülni a rajtam lévő szemek elől, kirontok a bokszból és lerohanok a lépcsőn.",
-    "......",
-    "Hé, haver, jól vagy?",
-    "......",
-    "Szedd össze magad, ember! Első járat? Eléggé szét vagy esve, öreg.",
-    "......",
-    "Haver, állítólag egy kis fényes beütésen kúrni agyrobbantó. Érzel már valamit?",
-    "Szóval arra gondoltam, miért ne próbálnánk ki?",
-    "...!",
-    "Ne ellenkezz, haver. Csak lazíts és élvezd az utazást.",
-    "...!",
-    "...Ne érj hozzám.",
-    "Mi?",
-    "Azt mondtam, ne érj hozzám. Vedd le a kezed.",
-    "Uh? ...!",
-    "Tűnj el rólam.",
-    "...O...kay.",
-])
+# ======================== dm4200 (38 entries) ========================
+sid = 'dm4200'
+tr(sid, 0, "Uh!")
+tr(sid, 1, "Clear kígyógyorsasággal megragadja a kezem.")
+tr(sid, 2, "......")
+tr(sid, 3, "Hé, mit csinálsz?!")
+tr(sid, 4, "Elengedlek, ha megígéred, hogy nem ordítozol. Megértetted?")
+tr(sid, 5, "Nyugi, Aoba. Nem akarlak bántani.")
+tr(sid, 6, "Honnan veszed, hogy ordítani fogok?! Engedj el!")
+tr(sid, 7, "Nem.")
+tr(sid, 8, "Te...!")
+tr(sid, 9, "Várj. Azt mondtad, nem ordítozol.")
+tr(sid, 10, "Akkor szépen megkérlek. Engedj el, kérlek.")
+tr(sid, 11, "Remek.")
+tr(sid, 12, "Clear leenged a földre, mintha egy törékeny tárgy lennék.")
+tr(sid, 13, "Köhögök és megdörzsölöm a torkom.")
+tr(sid, 14, "Mi a franc bajod van?!")
+tr(sid, 15, "Semmi. Csak látni akartalak.")
+tr(sid, 16, "Miért?")
+tr(sid, 17, "Mert a Mesterem vagy.")
+tr(sid, 18, "...És?")
+tr(sid, 19, "Szóval láttalak. Ennyi.")
+tr(sid, 20, "Nyugodtan menj, amerre akarsz. Nem foglak feltartani.")
+tr(sid, 21, "Hát... kösz.")
+tr(sid, 22, "Clear biccent, és elindul.")
+tr(sid, 23, "......")
+tr(sid, 24, "Utána nézek, ahogy távolodik.")
+tr(sid, 25, "Tudom, hogy ezt nem kéne, de utánaeredek.")
+tr(sid, 26, "Utánam jössz.")
+tr(sid, 27, "Hát, erre gondoltam.")
+tr(sid, 28, "...Akkor gyere.")
+tr(sid, 29, "Clear megáll, megvárja, míg beérem, majd együtt sétálunk tovább.")
+tr(sid, 30, "A Mesterem vagy. Van jogom veled lenni.")
+tr(sid, 31, "Ez... hát, igazából nem is tudom, mit válaszoljak.")
+tr(sid, 32, "Nem kell mondanod semmit. Elég, ha itt vagy.")
+tr(sid, 33, "Muszáj mindig ilyen furcsán beszélned?")
+tr(sid, 34, "Furcsán? Azt hiszem, elég egyértelmű vagyok.")
+tr(sid, 35, "Akarod, hogy máshogy beszéljek?")
+tr(sid, 36, "Nem, hagyd. Ez... ez így is oké.")
+tr(sid, 37, "Értem. Örülök, hogy elfogadsz olyannak, amilyen vagyok, Mester.")
 
-ts("dm3150", [
-    "......",
-    "...Mi?",
-    "Lábak vannak előttem, mozognak a sötétben.",
-    "Le...",
-    "...leestem a földre?",
-    "Aoba, jól vagy?",
-    "Ren hangját hallom a recsegő zenén keresztül.",
-    "Minden zaj ugyanolyan hangosnak tűnik. Az arcom a padlón van, a basszus egyenesen a fejembe száll.",
-    "A lüktetés megrázza az agyam, a magas hangok úgy hasítanak a gondolataimba, mint a fogorvosi fúró.",
-    "Piros és rózsaszín fényfoltok szóródnak szét a padlón. Hallom a zihálást, de olyan, mintha a zene része lenne.",
-    "Piros fény. Rózsaszín fény.",
-    "Nyögések. Basszus. Éles sikolyok.",
-    "Csak ismétlődik újra és újra...",
-    "...megbecstelenítve az elmém és eláztatva a látásom a fejemben áramló vértől.",
-    "Újra és újra, újra és újra...",
-    "Bennem van...",
-    "Behatol belém...",
-    "Behatol a testembe...",
-    "...Hé.",
-    "Valami az arcomhoz csapódik. Kinyitom a szemem.",
-    "Mink arcát látom, pirosra és rózsaszínre festve a fényektől.",
-    "...Pokoli fejfájás.",
-    "Kelj fel.",
-    "Mink megragadja a karom és felhúz.",
-    "De a lábaim mintha kocsonyából lennének. Nem tudok megállni. A padló olyan, mint egy szivacs.",
-    "Tss. Mi a bajod? Állj fel.",
-    "Átkarolja a törzsem, és végre felemel a padlóról.",
-    "...A gyógyszerem.",
-    "Mi?",
-    "Most... bevettem a gyógyszert... de nem hat... A fejem...",
-    "...Indulj el.",
-    "Mink megpróbál előrehúzni.",
-    "A lábaim nem igazán akarnak együttműködni, így vonszolnia kell, a lábaim csúsznak a padlón.",
-    "Csúúszkálnak.",
-    "Csúúszkálnak....",
-    "...Ez annyira hülyén néz ki.",
-    "Heh, hahahaha, ahaha, ahah!",
-    "......",
-    "Aha, ahahaha, hahahaha!",
-    "...Ennyire szét vagy esve?",
-    "Minden egyre furcsább és furcsább. Fáj a fejem. Mi történik?",
-    "Hisztérikusan nevetek, ahogy Mink vonszol.",
-    "Jaj ne, az a kölyök jól van? Teljesen ki van ütve!",
-    "......",
-    "Nem hiszem, hogy láttalak már erre! Játsszunk együtt!",
-    "Félre az útból.",
-    "Jaj!",
-    "Ellöki a tolakodó nőt, és továbbmegy.",
-    "De éppen amikor az ajtóhoz érünk, Mink kénytelen megállni.",
-    "......",
-    "Miért? Mert elbotlottam és majdnem elestem.",
-    "Mit csinálsz?",
-    "Mink megszorítja a karját körülöttem.",
-    "Valami ebben viccesnek tűnik, ezért átkarolom a nyakát.",
-    "Hehehehe, hehe, ahah!",
-    "...Hé.",
-    "Megragad a vállamnál és megpróbál lefejteni magáról.",
-    "Abban a pillanatban egy különös gondolat égeti át az agyam.",
-    "...El akarok pusztulni.",
-    "Azt akarom, hogy ő pusztítson el. Én akarok pusztítani.\r\nMindent.",
-    "Azt akarom, hogy törjön össze.",
-    "...Haa.",
-    "Lihegve nyögök Mink mellkasába.",
-    "Hagyd abba.",
-    "...Pusztíts el.",
-    "...Mi?",
-    "Pusztíts el. Azt akarom, hogy tegyél tönkre.",
-    "Törj darabokra, zúzz péppé, őrölj masszává... mindegy, hogyan.",
-    "Itt és most... tegyél tönkre.",
-    "A fények és hangok vernek. De ez nem elég.\r\n<p>\r\nValami <I>erősebbet</I> kell éreznem.",
-    "Valami olyan intenzívet... hogy többé ne is tudjak gondolkodni.",
-    "......",
-    "Mink egy pillanatra elhallgat, aztán hirtelen elindul, vonszolva maga után.",
-])
+# ======================== dm4210 (53 entries) ========================
+sid = 'dm4210'
+tr(sid, 0, "Toue épülete előtt állunk.")
+tr(sid, 1, "A plázában már sokan összegyűltek. Tüntetők, média, a szokásos.")
+tr(sid, 2, "Ren, mire számíthatunk?")
+tr(sid, 3, "Az épületben körülbelül húsz biztonsági őr van. A magasabb szinteken Toue felső vezetése tartózkodik.")
+tr(sid, 4, "Húsz ember... Az nem olyan sok.")
+tr(sid, 5, "A biztonsági rendszer a legmodernebb. Szerintem nem lesz könnyű.")
+tr(sid, 6, "Igen, várható volt.")
+tr(sid, 7, "Clear, te velünk jössz?")
+tr(sid, 8, "Persze, Mester. Bárhova követlek.")
+tr(sid, 9, "Rendben. Akkor menjünk.")
+tr(sid, 10, "De mielőtt beléphetnénk, a hangszórókból zene szólal meg.")
+tr(sid, 11, "Mi ez?")
+tr(sid, 12, "Ez a Dye Music.")
+tr(sid, 13, "Mi? Itt?")
+tr(sid, 14, "Igen. Toue tudja, hogy jövünk.")
+tr(sid, 15, "A zene nyomást gyakorol az agyamra. A fejem lüktetni kezd.")
+tr(sid, 16, "Mester! Önnek is fáj?")
+tr(sid, 17, "Igen... de kibírom.")
+tr(sid, 18, "Mindannyian érezzük. A zene elgyengít minket.")
+tr(sid, 19, "Nem szabad átadnunk magunkat.")
+tr(sid, 20, "A tömeg körülöttünk lassan mozogni kezd. Mintha mindenki transzban lenne.")
+tr(sid, 21, "Mi történik velük?")
+tr(sid, 22, "Irányítják őket. A Dye Music hatása alatt állnak.")
+tr(sid, 23, "Akkor ők... Toue bábjai lettek?")
+tr(sid, 24, "Igen. És mi leszünk a következők, ha nem vigyázunk.")
+tr(sid, 25, "Hogyan állíthatjuk meg?")
+tr(sid, 26, "Meg kell semmisítenünk a hangforrást.")
+tr(sid, 27, "A hangszórók az épület tetején vannak.")
+tr(sid, 28, "Akkor oda kell mennünk.")
+tr(sid, 29, "Pontosan.")
+tr(sid, 30, "Clear, tudsz segíteni?")
+tr(sid, 31, "Igen, Mester. Megvédem önt.")
+tr(sid, 32, "Nem kell megvédened. Együtt csináljuk.")
+tr(sid, 33, "De...")
+tr(sid, 34, "Nincs de. Együtt megyünk.")
+tr(sid, 35, "Rendben, Mester.")
+tr(sid, 36, "A tömeg felénk indul. Az arcuk üres, a szemük élettelen.")
+tr(sid, 37, "A fenébe! Jönnek!")
+tr(sid, 38, "Kitörünk a tömegből, és az épület felé rohanunk.")
+tr(sid, 39, "A bejáratot őrzik. Két őr áll az ajtó előtt.")
+tr(sid, 40, "Hogyan jutunk be?")
+tr(sid, 41, "Hagyd rám.")
+tr(sid, 42, "Előrelépek, és hangosan kiáltok.")
+tr(sid, 43, "Hé! Nyissátok ki!")  # updated
+tr(sid, 44, "Az őrök felém fordulnak. A szemük gyanakvó.")
+tr(sid, 45, "Ki vagy te?")
+tr(sid, 46, "Aoba. Azért jöttem, hogy beszéljek Toueval.")
+tr(sid, 47, "Mi a f*szt csináljak ezzel...")
+tr(sid, 48, "Vajon tényleg bejutott?")
+tr(sid, 49, "Úgy értem, ez ilyen egyszerű lenne?")
+tr(sid, 50, "Viszont ez Clear, akiről beszélünk...")
+tr(sid, 51, "Azt hiszem, jobb, ha utánanézek.")
+tr(sid, 52, "Beteszem Rent a táskámba, és elhagyom a Glittert.")
 
-ts("dm3160h", [
-    "Azt hittem, elhagyjuk a táncteret, de tévedtem.",
-    "Mink ehelyett egy keskeny folyosóra húz be az ajtó mellett.",
-    "Mivel nem vezet sehová, nincs ott senki.",
-    "A falat szórólapok és plakátok borítják, mint valami hatalmas szörny pikkelyei.",
-    "...!",
-    "Mink a falnak lök.",
-    "A falra teszi a kezét két oldalamon, csapdába ejtve, és a lábát a combjaim közé nyomja.",
-    "Szóval ilyen vagy valójában.",
-    "Én... mi?",
-    "Annyira kész vagyok, hogy nem értem a szavak jelentését.",
-    "Csak arra tudok gondolni, mennyire akarom, hogy szétcseszzenek. Reménnyel teli szemekkel nézek Minkre.",
-    "Mink viszonozza a pillantásom. A tekintete... más, mint általában.",
-    "...Vagy legalábbis nekem úgy tűnik. Lehet, hogy csak képzelem.",
-    "...Idióta.",
-    "Mink motyog valamit a szája szélén.",
-    "Vetkőzz.",
-    "...!",
-    "Megmarkolja a lágyékomat a nadrágomon keresztül a nagy kezével. Az egész testem megrándul.",
-    "Valaki... megláthat...",
-    "Nem szarok bele.",
-    "...Heh, hahaha!",
-    "Ledobom a táskám és megpróbálom kicsatolni az övem és a sliccem.",
-    "De az ujjaim nem akarnak engedelmeskedni.",
-    "Túl sokáig tartok Minknek, ezért letépi a nadrágom és az alsóneműm a csípőmről.",
-    "Érzem a tekintetét a kitett testemen.",
-    "És ez önmagában... lángra gyújt.",
-    "...Haa.",
-    "...Még hozzá sem értem.",
-    "Elég a szeme, hogy megkeményedjek.",
-    "Normális esetben megbénítana a szégyen, de most...",
-    "...Mire vársz...",
-    "......",
-    "Gyerünk... basszál meg... most azonnal.",
-    "Nem bírom fékezni a vágyam, lenyúlok, hogy örömet szerezzek magamnak.",
-    "Fogalmam sincs, mi folyik itt...",
-    "Csak azt tudom, hogy akarom... nagyon.",
-    "Mink arckifejezése mit sem változik, ahogy a vállaimra nyomva térdre kényszerít.",
-    "Akkor te dolgozz meg érte.",
-    "...!",
-    "Ahogy parancsolgat, kiráz a hideg.",
-    "...Nem vagyok önmagam.",
-    "De még ez a gondolat is gyorsan elhal a zenében.",
-    "Mink a fejem mögé csúsztatja a kezét, és egy marokra való hajamba markol.",
-    "A hajhúzás bizsergő érzésétől ösztönözve gyorsan kicsatolom Mink övét és sliccét.",
-    "Soha nem volt még más férfi a számban... de egy pillanatig sem habozok.",
-    "Előhúzom Mink petyhüdt farkát és a hereit az alsójából, és az ajkamhoz érintem.",
-    "Nm... Mmph!",
-    "A számba veszem és a nyelvemen görgetem, amíg még puha.",
-    "Szopogatom, mint egy cukorkát, amíg reagálni nem kezd.",
-    "N-Nmngh...",
-    "A részben felálló faszát az ajkaim között tartva próbálom mozgatni a fejem előre-hátra.",
-    "Nedves hangok jönnek a számból, ahogy a nyál lecsorog az államon.",
-    "Miközben őrülten dolgozom, erősen lenyomja a fejem.",
-    "Ungh...!",
-    "Mink majdnem teljesen merev farka most a torkom hátsó részét ütögeti.",
-    "De nem törődik a kényelmemmel, ahogy a fejemet előre-hátra kényszeríti a hosszán.",
-    "Ungh...! Hngh, nmph...!",
-    "Lihegve kapkodok levegőt. Könnyek árasztják el a szemem, és úgy érzem, hányni fogok.",
-    "De egy másik részem... izgatott lesz ettől.",
-    "Ezt akartam...",
-    "Adj többet...",
-    "Többet...",
-    "...!",
-    "Egyetlen mozdulattal visszahúzza a fejem, kicsusszanva a számból.",
-    "Egyik kezével felránt, a falhoz nyom, aztán a lábam a vállára emeli, és a forróságát a testemhez szorítja.",
-    "Ah, haa... Ngh... Ugh, ahh...!",
-    "Fájdalom járja át a testem. A legkisebb előkészítés nélkül hatol belém, nyers erővel tépve fel.",
-    "Olyan erős, hogy alig kapok levegőt. Úgy érzem, összeszorul a torkom.",
-    "Uuh, ah... Ah...",
-    "......",
-    "Mink behatol a legvégéig, aztán elkezd dugni.",
-    "Hngh...! Ahh... Guh...!",
-    "A fájdalom szörnyű. Kapaszkodom belé, kétségbeesetten kiáltozva.",
-    "Ah, ahh, unh... Ahh...!",
-    "...Még elégedett vagy?",
-    "A rekedt morgása a fülemben remegést vált ki belőlem.",
-    "A tánctérről szóló zene egyre hangosabb.",
-    "Úgy érzem, a basszus széttép.",
-    "A disszonáns dallam körém tekeredik... szorosabban... szorosabban.",
-    "Megbecstelenítenek... testileg és lelkileg.",
-    "Ngh... Ahn... Ah, többet...!",
-    "Minden büszkeségem és szégyenérzetem eltűnik, és könyörögni kezdek.",
-    "Többet! Erősebben... Ah, ah... Többet...!",
-    "...Ngh.",
-    "Mink mély levegőt vesz, aztán erősebben hatol belém, mint előtte.",
-    "A fájdalom szédítő gyönyörré robban. Az előélvezet végtelen folyama áramlik a merev faszomból.",
-    "Hnn, ahh... Ah, nmm...!",
-    "Azt akarom, hogy még erősebben törjön össze. Olyan erősen, hogy az agyam sose épüljön fel.",
-    "Többet! Többet...!",
-    "Aah...! M-már nem bírom... Ngh...!",
-    "Egy szempillantás alatt a kín a csúcsra juttat.",
-    "Nem bírom... Aah, élvezek... Ugh, ahhhh...!",
-    "Felkiáltok és Minkbe kapaszkodva élek el.",
-    "Fehér folyadék lövell ki a feszülő merev farkamból.",
-    "Uuh, guh... Haa... Ah...!",
-    "...Ngh...",
-    "Rögtön azután, hogy elélveztem, Mink mélyre hatol. Érzem, ahogy beleremeg, és a magvát a nyers belsőmbe üríti.",
-    "Ő is elélvezett...",
-    "......",
-    "...Az agyam és a testem kimerült. Mintha kiszippantották volna a lelkem.",
-    "......",
-    "...Hé.",
-    "Olyan érzés, mintha lefutottam volna egy maratont. Átadom magam a kimerültségnek és lecsukom a szemem.",
-    "Az elmém elkalandozik az álmok világába. Olyan, mintha aludnék... és ébren lennék... egyszerre...",
-])
+# ======================== dm4220 (11 entries) ========================
+sid = 'dm4220'
+tr(sid, 0, "Clear térképe szerint a főutcán haladok.")
+tr(sid, 1, "...Mi? Mi volt ez az előbb?")
+tr(sid, 2, "Valami ismerős megakad a szemem, megfordulok, hogy megnézzem, mi volt.")
+tr(sid, 3, "Aoba, mi a baj?")
+tr(sid, 4, "Hm? Semmi. Azt hittem, láttam Cleart.")
+tr(sid, 5, "Az a görnyedt járás és kócos haj... Ki más lehetne?")
+tr(sid, 6, "De mire megfordultam, már eltűnt.")
+tr(sid, 7, "...Nem lehet. Biztos csak valaki, aki hasonlít rá.")
+tr(sid, 8, "Clear nincs az Oval Toronyban?")
+tr(sid, 9, "De. Ezért mondtam, hogy nem lehet az.")
+tr(sid, 10, "Összeszedem magam, és elindulok a torony felé.")
 
-ts("dm3170", [
-    "...Zörgést hallok. Valaki vonszol.",
-    "Egy pillanat múlva a levegőbe dob valaki. Valami keményre landolok.",
-    "...!",
-    "Kinyitom a szemem, azt hittem, Mink a tánctérre dobott, de egy teljesen más helyen találom magam.",
-    "Hol... vagyok?",
-    "A szemhéjam újra le akar csukódni.",
-    "...Jaj.",
-    "Egy csípő fájdalom az arcomon magamhoz térít.",
-    "...Csillám?",
-    "Azt hittem, abban a klubban vagyunk...",
-    "Mikor jöttünk vissza?",
-    "Még mindig álmosan nézelődöm, és Minket látom, ahogy rám bámul.",
-    "...Jaj.",
-    "Ahogy megpróbálok felkelni, egy éles fejfájás hasít belém. Olyan, mintha tűkkel szurkálnának.",
-    "Nem lep meg, hogy a pofonnak köszönhetően fáj az arcom, de miért fáj a testem többi része is?",
-    "......",
-    "Az álom lett volna?",
-    "...Nem.",
-    "A klubban, Mink és én...",
-    "......",
-    "......",
-    "Olyan ködös az emlékkép, hogy nem tűnik valóságosnak...",
-    "De a kimerültség és a fájdalom azt súgja, hogy az volt.",
-    "És ráadásul én...\r\n...mondtam pár vad dolgot, ugye...",
-    "...Jaj ne. Nem akarok emlékezni.",
-    "Annyira szégyellem magam, hogy meg tudnék halni, de legyűröm a fájdalmat és felülök.",
-    "Félénken Minkre nézek.",
-    "A tekintetünk összeakad. El akarok fordulni... de valami megállít.",
-    "Csak képzelem, vagy Mink most máshogy néz rám?",
-    "...Csodálat van a szemében? Gyanakvás?",
-    "...Nem. Ez nem lehet.",
-    "Ha bármi, akkor megvetéssel kellene néznie, ami után, amit tettem.",
-    "Némán bámulom a padlót. Kis idő után Mink szó nélkül megfordul és felmegy az emeletre.",
-    "A hálószoba ajtajának csukódása visszhangzik a házban.",
-    "...Basszus!",
-])
+# ======================== dm4230 (33 entries) ========================
+sid = 'dm4230'
+tr(sid, 0, "......")
+tr(sid, 1, "Már órák óta követem Clear térképét. Valami nem stimmel.")
+tr(sid, 2, "Hé, Ren, ez nem az Oval Toronyba vezet, ugye?")
+tr(sid, 3, "Azt hiszem, nem.")
+tr(sid, 4, "Látom az Oval Tornyot jobbra, de mi balra tartunk.")
+tr(sid, 5, "Pedig közel vagyunk.")
+tr(sid, 6, "Bár szkeptikus vagyok, továbbmegyek, amíg meg nem érkezem Clear térképe által jelzett helyre.")
+tr(sid, 7, "Oval Torony, az nem.")
+tr(sid, 8, "Mit művel ez az idióta?")
+tr(sid, 9, "Mester!")
+tr(sid, 10, "Hé, Clear. Szerintem rossz térképet küldtél.")
+tr(sid, 11, "Nem, Mester! Itt vagyok! Odafent!")
+tr(sid, 12, "Hol odafent?")
+tr(sid, 13, "Felnézek... és elakad a lélegzetem.")
+tr(sid, 14, "Egy gázálarcos férfi integet az előttem lévő épület ablakából.")
+tr(sid, 15, "Az az idióta...!")
+tr(sid, 16, "Az épület tábláján az áll: 'Overr Torony'.")
+tr(sid, 17, "Az az idióta...")
+tr(sid, 18, "Úgy tűnik, eltévesztette a tornyot.")
+tr(sid, 19, "Hogy a francba lehet <I>ezt</I> eltéveszteni?")
+tr(sid, 20, "Ez rejtély.")
+tr(sid, 21, "Cleart bámulva felemelem a Coilom, és mély levegőt veszek.")
+tr(sid, 22, "Te idióta! Gyere le azonnal!")
+tr(sid, 23, "Rossz tornyot néztél ki! Siess és gyere le!")
+tr(sid, 24, "Huh?")
+tr(sid, 25, "Egy pillanatnyi csend.")
+tr(sid, 26, "Tényleg?")
+tr(sid, 27, "Igen, tényleg!")
+tr(sid, 28, "Később pánikolhatsz. Most gyere le!")
+tr(sid, 29, "A maszkos alak végre eltűnik az ablakból.")
+tr(sid, 30, "Egy perc múlva egy letört Clear botorkál ki az Overr Torony bejáratán.")
+tr(sid, 31, "...Menjünk vissza a Glitterbe.")
+tr(sid, 32, "Clear a nyomomban, fáradtan elindulok visszafelé.")
 
-ts("dm3180", [
-    "Mink távozása megszabadít a kínos feszültségtől.",
-    "De a helyét elárasztja a szégyen és a megbánás vihara.",
-    "Megragadom a táskám, és előveszem a fejfájás elleni gyógyszerem, az alvó Rennel együtt.",
-    "Nem sok tablettám maradt, így most csak egyet veszek be. Annak el kellene vennie a kínos részt.",
-    "Kicsit jobban érezve magam, bekapcsolom Rent.",
-    "...Aoba.",
-    "...Ren.",
-    "Jól vagy? Az állapotod rossznak tűnik.",
-    "......",
-    "Szomorúság hulláma tör rám Ren hangját hallva. Átölelem a kis kerek testét, olyan szorosan, ahogy csak tudom.",
-    "Ez szar... Mit csináljak...?",
-    "Talán pihenned kellene. Most éltél át egy veszélyes élményt.",
-    "Veszélyeset?",
-    "A fotonarkotikumok átmenetileg megzavarták az elméd és az érzékeid.",
-    "Ennek eredményeképp az önkontrollod legyengült, és a Scrap-erőd részlegesen felébredt egy hosszabb időszakra.",
-    "Ne már..",
-    "Ha tovább maradsz ott, lehet, hogy elvesztetted volna az uralmat az erőd felett.",
-    "...Elvesztettem volna az uralmat?",
-    "A szótól kiráz a hideg.",
-    "Mi történik, ha elvesztem az uralmat?",
-    "Még nagyobb léptékben fogok embereket elpusztítani?",
-    "És milyen hatással lesz rám?",
-    "......",
-    "Mink tényleg csak 'hogy kitárjuk a szárnyainkat' vitt el oda?",
-    "Nem tudom nem azt gondolni, hogy csak azért vitt oda, hogy lássa, mi történik.",
-    "Nem tette volna... ugye?",
-    "Még ha ez is volt a célja, akkor sincs fogalmam, mit remélt elérni.",
-    "Úgy értem, ez nem újdonság...",
-    "De tényleg. Miért vitt oda?",
-    "Jaj...",
-    "Ren-nel a karomban felállok, és a fájó testemet a kanapéhoz vonszolom.",
-    "Lezuhanok a puha párnákra.",
-    "...Mi fog most történni?",
-    "Nem hiszem, hogy Mink szemébe tudok nézni azután, amit tettem.",
-    "Ráadásul...",
-    "Miközben... szexeltem Minkkel, emlékszem, hogy egy erős rettegésérzés lett rajtam úrrá.",
-    "Ha jellemeznem kellene, olyan volt, mintha a lelkembe néznék, és egy fekete mélység nézne vissza...",
-    "Szörnyű volt. Mi a baj velem?",
-    "Nincs válaszom. Semmit sem tudok magamról, Minkről, vagy bármi másról.",
-    "...Pihenned kellene.",
-    "...Valószínűleg jól tenném.",
-    "Lemászok a kanapéról Ren-nel a karomban, és visszamegyek a szobámba a második emeleten.",
-    "Lefekszem az ágyba, és felveszem a fejhallgatóm. Ahogy a zene eláraszt, lecsukom a szemem és megpróbálok elaludni.",
-    "Csak... remélem, sikerül...",
-])
+# ======================== dm4240 (35 entries) ========================
+sid = 'dm4240'
+tr(sid, 0, "Visszafelé a Glitterbe, direkt lassan megyek, hogy újabb leckét adhassak Clearnek.")
+tr(sid, 1, "Clear mögöttem kullog. Majdnem szomorú, mennyire össze van törve.")
+tr(sid, 2, "...Nagyon sajnálom...")
+tr(sid, 3, "Figyelj, öregem, csak légy óvatosabb.")
+tr(sid, 4, "Próbálok a lehető legkedvesebb lenni, de belül kezdek eléggé frusztrált lenni.")
+tr(sid, 5, "Nincs időm ilyen hülyeségekre! El kell jutnom Touehez...")
+tr(sid, 6, "Rendben...")
+tr(sid, 7, "Clear szelíden válaszol, majd hirtelen megáll.")
+tr(sid, 8, "Egy darabig nem veszem észre, így pár lépéssel előrébb járok, mire megfordulok.")
+tr(sid, 9, "...Mi a baj?")
+tr(sid, 10, "......")
+tr(sid, 11, "Clear csendben és mozdulatlanul áll, mintha hallgatózna.")
+tr(sid, 12, "Mester.")
+tr(sid, 13, "Hm? ...Uh?")
+tr(sid, 14, "Clear hirtelen megragadja a karom, és futni kezd.")
+tr(sid, 15, "Mi történik?!")
+tr(sid, 16, "Futnunk kell, Mester!")
+tr(sid, 17, "Futni? Miért?")
+tr(sid, 18, "Valaki üldöz minket.")
+tr(sid, 19, "Tényleg?")
+tr(sid, 20, "Hátranézek, de senki mást nem látok.")
+tr(sid, 21, "Nincs ott senki.")
+tr(sid, 22, "V-Várj!")
+tr(sid, 23, "Kitépem a karom Clear szorításából. Úgy értem, most vezetett meg egy vadlúd hajszával. Nem hiszek el neki csak úgy.")
+tr(sid, 24, "Biztos vagy ebben? Nem csak összezavarodtál?")
+tr(sid, 25, "Nem, nem zavarodtam össze. Tényleg hallottam őket. Kérem, higgyen nekem.")
+tr(sid, 26, "Hmm...")
+tr(sid, 27, "Most, hogy belegondolok, ilyen már történt korábban is. Tényleg éles a hallása, nem?")
+tr(sid, 28, "Lehet, hogy tud valamit.")
+tr(sid, 29, "Ha megint téved... <I>nagyon pipa</I> leszek.")
+tr(sid, 30, "Jobb, ha igazad van. Nem akarok több energiát pazarolni.")
+tr(sid, 31, "Megértem! Siessünk!")
+tr(sid, 32, "Clear megpördül, újra megragadja a karom, és futásnak ered.")
+tr(sid, 33, "H-Hé!")
+tr(sid, 34, "Futnunk kell!")
 
-ts("dm3190", [
-    "Amikor felébredek, már dél elmúlt.",
-    "Meg kellett néznem a Coil-omat az időért. Platinum Jailben mindig éjszaka van.",
-    "Kikelek az ágyból, bekapcsolom Rent, és kimegyek a folyosóra.",
-    "...?",
-    "Hangokat hallok a nappaliból.",
-    "Mink ül a kanapén, valakivel beszél a Coil-ján. Füstkarika száll fel a kezében lévő pipából.",
-    "...Igen. Értem.",
-    "Mink beszélgetése épp akkor ér véget, amikor néhány bizonytalan lépéssel belépek a szobába.",
-    "Rám néz, és kifúj egy adag fehér füstöt.",
-    "Aztán feláll, és odadob valamit.",
-    "Alig kapom el. Egy zsemle.",
-    "Indulunk.",
-    "Szóval... 'egyél gyorsan?'\r\nA zsemléről Minkre nézek, és vissza.",
-    "Hová?",
-    "Egy kis ügyintézésre.",
-    "Ezzel Mink lemegy a lépcsőn.",
-    "Ügyintézés? Mi a fenét jelent ez...",
-    "Csatlakoznod kell hozzá, hogy megtudd.",
-    "Gondolom igazad van...",
-    "Siess, mielőtt nélküled indulunk.",
-    "Mink madara egy kört ír le felettünk, mielőtt követi a gazdáját.",
-    "...Fogalmam sincs, mi folyik itt.",
-    "A tegnap történtek után fogalmam sincs, hogyan kommunikáljak Minkkel.",
-    "Tegnap... lehet, hogy csak a drogok voltak, de kicsit elvesztettem az eszem.",
-    "Biztos mondtam és tettem pár őrült dolgot.",
-    "De miért ment bele?",
-    "Egyetlen ütéssel kiüthetett volna.",
-    "Akkor miért nem tette?",
-    "...Tudom, hogy nem fog válaszolni, ha megkérdezem.",
-    "Egy dolog azonban világos.",
-    "Mink Toue-ra vadászik.",
-    "És mivel a céljaink ugyanazok, van értelme, hogy kitartok mellette.",
-    "Úgy értem, tényleg, több értelme van, mint egyedül csinálni.",
-    "Követnem kell.",
-    "Legalábbis ezt mondogatom magamnak.",
-    "Begyűröm a zsemlét a számba, visszarohanok a cuccaimért. Aztán lemegyek a lépcsőn.",
-])
+# ======================== dm4250 (48 entries) ========================
+sid = 'dm4250'
+tr(sid, 0, "Együtt futunk a sötét és keskeny sikátorban.")
+tr(sid, 1, "Áh!")
+tr(sid, 2, "Clear hirtelen megáll, irányt változtat, majd újra megáll.")
+tr(sid, 3, "Mi a baj?")
+tr(sid, 4, "...Túl sokan vannak. Bekerítettek minket.")
+tr(sid, 5, "Most már én is hallom őket. Lépések mindenfelől.")
+tr(sid, 6, "Férfiak jelennek meg a sikátor mindkét végén, lassan közeledve.")
+tr(sid, 7, "Körülbelül tízen vannak. Mindegyikük elszántnak tűnik.")
+tr(sid, 8, "A csoport élén az a fickó áll a múltkorból, a szemüveges jakuza.")
+tr(sid, 9, "Szevasztok.")
+tr(sid, 10, "Az arca tele van zúzódásokkal, és a mosolya nem éppen megnyugtató.")
+tr(sid, 11, "Na, én nem vagyok az az önző típus, szóval gondoltam, illik visszafizetnem a kölcsönt nektek.")
+tr(sid, 12, "Az állával biccentve jelzést ad az embereinek.")
+tr(sid, 13, "Hé! Fogd le a kezed!")
+tr(sid, 14, "Fogd be a pofád!")
+tr(sid, 15, "Mondtam, ne érj hozzám!")
+tr(sid, 16, "A francba! Gyertek segíteni!")
+tr(sid, 17, "Mester!")
+tr(sid, 18, "E-Engedjetek el!")
+tr(sid, 19, "Jó párat elrúgok magamtól, de túl sokan vannak. Hamarosan lefognak.")
+tr(sid, 20, "Mester!")
+tr(sid, 21, "Állj. Viselkedj, és megígérem, senki sem bántja a drága 'mesteredet'.")
+tr(sid, 22, "...Tényleg?")
+tr(sid, 23, "Tényleg.")
+tr(sid, 24, "Clear, ne hallgass rá!")
+tr(sid, 25, "De ha jól viselem magam, nem fognak bántani.")
+tr(sid, 26, "Te idióta!")
+tr(sid, 27, "De hiábavaló. Clear mozdulatlanul áll, és hagyja, hogy megfogják.")
+tr(sid, 28, "Nos, ha jól emlékszem, maga, gázálarcos úr, volt az, aki a legjobb 'ajándékot' adta nekem.")
+tr(sid, 29, "A férfi odalép Clearehez, és pont az arcába néz a gázálarc mögött.")
+tr(sid, 30, "Először is, ezt a sz*r maszkot veszem le.")
+tr(sid, 31, "Ne.")
+tr(sid, 32, "Tényleg nem fogod fel a helyzetet, mi? Hé, tartsátok erősen.")
+tr(sid, 33, "A gázálarc felé nyúl, de pont amikor le akarná húzni...")
+tr(sid, 34, "Mondtam, hogy ne!")
+tr(sid, 35, "Ah!")  # updated
+tr(sid, 36, "Clear térden rúgja a férfit.")
+tr(sid, 37, "Összegörnyed, köhög, majd Cleare-re bámul.")
+tr(sid, 38, "...Anyád picsája!")
+tr(sid, 39, "Dühében a férfi megragadja Clear fejét, és az arcát a földbe veri.")
+tr(sid, 40, "Clear!!")
+tr(sid, 41, "Miután Clear a földön van, a férfi könyörtelenül rugdosni kezdi.")
+tr(sid, 42, "A többiek is beszállnak. A lábaik között látom Cleart, ahogy összekuporodva fekszik a földön.")
+tr(sid, 43, "Enged- bazdmeg- engedjetek el! Clear!")
+tr(sid, 44, "Nincs esélye!")
+tr(sid, 45, "Azt hiszem, ennyi elég. Nem akarnám megölni.")
+tr(sid, 46, "Önelégülten vigyorogva a lábával átfordítja Cleart. Clear karjai lehullnak a földre.")
+tr(sid, 47, "...Még él, ugye? Jól van... ugye?")
 
-with open("translations_for_hungarian.json", "w", encoding="utf-8") as f:
-    json.dump(data, f, ensure_ascii=False, indent=2)
-print("n_b2 done")
+# ======================== dm4260 (33 entries) ========================
+sid = 'dm4260'
+tr(sid, 0, "Clear!")
+tr(sid, 1, "Látod, megállapodásunk van Toue úrral. Még ha kicsit erőszakosak is vagyunk, senki sem bánt minket.")
+tr(sid, 2, "A saját hibád, hogy össze akartál velünk szórakozni.")
+tr(sid, 3, "A francba...!")
+tr(sid, 4, "Ha hallgattam volna Cleare, amikor azt mondta, hallja a lépteket... lehet, hogy elmenekülhettünk volna.")
+tr(sid, 5, "Clearek volt igaza.")
+tr(sid, 6, "Minden az én hibám...")
+tr(sid, 7, "És most jön a finálé. Még azt a hülye maszkot is rajtad hagyom.")
+tr(sid, 8, "A férfi előhúz egy kis üveget a belső zsebéből. Átlátszó folyadék van benne.")
+tr(sid, 9, "Tudod, mi ez? ...Kénsav. Jó szórakozást.")
+tr(sid, 10, "!")
+tr(sid, 11, "Fejjel lefelé fordítja az üveget... Clear fejére önti a tartalmát.")
+tr(sid, 12, "Az anyag sistereg és füstölög, ahol a hajához ér.")
+tr(sid, 13, "Ha ha...")
+tr(sid, 14, "......")
+tr(sid, 15, "Annyira félek, hogy nem kapok levegőt. Remeg a lábam.")
+tr(sid, 16, "Clear! Ne!")
+tr(sid, 17, "Az égett haj és hús borzalmas szaga betölti a sikátort.")
+tr(sid, 18, "Clear a hátán fekszik, mozdulatlanul.")
+tr(sid, 19, "Borzalmasan fájhat... de nem mozdul.")
+tr(sid, 20, "...Clear! Ne, Clear! Kelj fel!")
+tr(sid, 21, "Clear!")
+tr(sid, 22, "Igen, Mester.")
+tr(sid, 23, "...Mi?")
+tr(sid, 24, "Clear feláll, a fejéből még mindig száll a füst.")
+tr(sid, 25, "......")
+tr(sid, 26, "Hé... Mi van ezzel a fickóval?")
+tr(sid, 27, "Végeztetek már? Kérem, engedjék el a Mesteremet.")
+tr(sid, 28, "Clear nyugodtan odalép a férfihez.")
+tr(sid, 29, "A mosoly eltűnt a gengszter arcáról. Hátratántorodik.")
+tr(sid, 30, "S-Szörnyeteg! Ne gyere közelebb!")
+tr(sid, 31, "Fuss!")
+tr(sid, 32, "A gengszterek sikoltozva menekülnek, mint a kisgyerekek.")
+
+# ======================== dm4270 (25 entries) ========================
+sid = 'dm4270'
+tr(sid, 0, "Ahogy a léptek elhalnak a távolban, térdre rogyok, és Cleart bámulom.")
+tr(sid, 1, "A jelenet, amit az imént láttam, túl... lehetetlen volt. Csak puszta akaraterővel sikerül visszaállnom a lábamra.")
+tr(sid, 2, "...Clear?")
+tr(sid, 3, "Igen?")
+tr(sid, 4, "Jól vagy...?")
+tr(sid, 5, "A fejéből még mindig füst száll. Küzdök, hogy a félelmem ellenére szavakat találjak.")
+tr(sid, 6, "Hogy vagy ilyen nyugodt? Le kell öblítenünk, mielőtt túl késő... Tennünk kell valamit!")
+tr(sid, 7, "Jól vagyok.")
+tr(sid, 8, "Nem vagy jól! Még mindig füstölögsz! Ki kell...!")
+tr(sid, 9, "Jól vagyok.")
+tr(sid, 10, "Elég a sz*rból! Hagyjatok már békén!")
+tr(sid, 11, "Ez parancs?")
+tr(sid, 12, "Mi...?")
+tr(sid, 13, "Még ha parancsba is adja... azt az egyet nem tehetem meg!")
+tr(sid, 14, "Clear elrohan.")
+tr(sid, 15, "Mi? Hé! Clear! Várj!")
+tr(sid, 16, "Mi a franc?! Elfutott?! Hova megy?!")
+tr(sid, 17, "Utánaeredek, a gondolataim összezavarodva.")
+tr(sid, 18, "Mit képzel?! Nincs rendben az után, ami történt!")
+tr(sid, 19, "És most elfut?!")
+tr(sid, 20, "...!")
+tr(sid, 21, "Clear sokkal gyorsabb, mint gondoltam, és hamarosan elvész a szemem elől. Megállok egy sikátorban, hogy tájékozódjak.")
+tr(sid, 22, "Hova ment...?")
+tr(sid, 23, "Hallom a víz csörgedezését.")
+tr(sid, 24, "A bal oldali keskeny sikátorból jön.")
+
+# ======================== dm4280lv (69 entries) ========================
+sid = 'dm4280lv'
+tr(sid, 0, "A sikátor egy szökőkútra nyílik, amit padok vesznek körül.")
+tr(sid, 1, "Egy kupac ül a szökőkút előtt.")
+tr(sid, 2, "...Rögtön tudom, hogy az Clear.")
+tr(sid, 3, "Féltve, hogy megint elfut, lassan közelítek.")
+tr(sid, 4, "...Clear.")
+tr(sid, 5, "Megrebben, ezüst haja megmozdul.")
+tr(sid, 6, "A haja vizes. Biztos belemártotta a fejét a vízbe.")
+tr(sid, 7, "Hé... Az arcod rendben van? Lemostad az egészet? Annyi füst volt, nagyon aggodtam...")
+tr(sid, 8, "Csak lemostam. Most már jól vagyok.")
+tr(sid, 9, "Clear anélkül válaszol, hogy rám nézne.")
+tr(sid, 10, "Leguggolok, és megpróbálok jobban ránézni. Még mindig rajta van a gázálarc.")
+tr(sid, 11, "Miért nem nézel rám?")
+tr(sid, 12, "......")
+tr(sid, 13, "Tényleg jól vagy? Nem fáj?")
+tr(sid, 14, "Nem. Nem fáj.")
+tr(sid, 15, "Miért nem veszed le a maszkot? Meg kell győződnöd, hogy mindet lemostad.")
+tr(sid, 16, "Jól vagyok. Később lemosom.")
+tr(sid, 17, "Később?")
+tr(sid, 18, "Igen.")
+tr(sid, 19, "...Tényleg furcsán viselkedik.")
+tr(sid, 20, "Az előbb öntöttek a fejedre annyi savat, hogy füstölt. Hogy lehetsz jól, ha csak egy kicsit leöblítetted?")
+tr(sid, 21, "Nem csak teszed, hogy jól vagy?")
+tr(sid, 22, "Nem.")
+tr(sid, 23, "Akkor miért nem mosod meg az arcod most azonnal?")
+tr(sid, 24, "......")
+tr(sid, 25, "Clear...")
+tr(sid, 26, "Azt mondták, soha ne vegyem le a maszkomat.")
+tr(sid, 27, "Ki mondta ezt neked?")
+tr(sid, 28, "A nagypapám.")
+tr(sid, 29, "A nagypapád... Az a kedves öregúr, akivel laktál?")
+tr(sid, 30, "Igen.")
+tr(sid, 31, "Miért mondta ezt neked?")
+tr(sid, 32, "......")
+tr(sid, 33, "Pár másodpercig csak a szökőkutat és a távoli zenét hallom az utcáról.")
+tr(sid, 34, "...Nagypapa azt mondta, más vagyok.")
+tr(sid, 35, "Más?")
+tr(sid, 36, "Igen. Azt mondta, az arcom más, szóval soha nem szabad, hogy bárki meglássa. Biztos, hogy szörnyen furcsán nézek ki.")
+tr(sid, 37, "Mint egy szörnyeteg, pont mint ahogy azok az emberek mondták. Nem vagyok normális. Szóval...")
+tr(sid, 38, "Kérem, Mester. Kérem, ne nézzen az arcomra. Nem akarom, hogy utáljon. Nem veszíthetem el önt. Kérem, ne kényszerítsen, hogy megmutassam.")
+tr(sid, 39, "......")
+tr(sid, 40, "Óvatosan a vállára teszem a kezem. Az egész teste összerezzen.")
+tr(sid, 41, "...Nem foglak utálni, akármilyen is az arcod.")
+tr(sid, 42, "...Hogy mondhatja ezt?")
+tr(sid, 43, "Még sosem látta az arcomat, Mester. Nem tudhatja, hogy utálni fogja-e vagy sem.")
+tr(sid, 44, "Clear hangja kemény, mint a jég, és törékeny.")
+tr(sid, 45, "Hogy lehet biztos? Még ha ön is a Mesterem, azt az egyet nem teszem meg. Nem tehetem.")
+tr(sid, 46, "......")
+tr(sid, 47, "Furcsa vagy, és sosem tudom, hogy csak hülyéskedsz-e vagy sem, de nem mondanám, hogy utálom ezt benned.")
+tr(sid, 48, "Szóval még ha más is az arcod, attól még ugyanaz a Clear vagy. Nincs okom utálni.")
+tr(sid, 49, "Clear mintha tétovázna, majd egy kicsit felém fordul.")
+tr(sid, 50, "...Igazat mond?")
+tr(sid, 51, "Igen.")
+tr(sid, 52, "Biztos, hogy nem fog utálni, akármilyen arcom is van?")
+tr(sid, 53, "Persze, hogy nem.")
+tr(sid, 54, "...Bízhatok önben?")
+tr(sid, 55, "Igen.")
+tr(sid, 56, "Áthajolok, hogy Clear arcába nézzek. Látom a szemeit, amint visszanéznek a maszkon keresztül.")
+tr(sid, 57, "A Mestered vagyok, nem?")
+tr(sid, 58, "Igen.")
+tr(sid, 59, "Akkor bízz bennem. Elég szomorú, ha még a Mesteredben sem bízhatsz, nem?")
+tr(sid, 60, "......")
+tr(sid, 61, "Clear egy pillanatig nem szól semmit, majd lassan teljesen felém fordul.")
+tr(sid, 62, "...Rendben. Bízni fogok önben, Mester.")
+tr(sid, 63, "Egy halk, ideges suttogással a maszkjához nyúl.")
+tr(sid, 64, "A fehér kesztyűs ujjai enyhén remegnek.")
+tr(sid, 65, "Tényleg nem fog utálni, ugye?")
+tr(sid, 66, "Nem foglak.")
+tr(sid, 67, "...Rendben.")
+tr(sid, 68, "Egy kis elszántság csendül a hangjában. Lassan Clear leveszi a maszkját.")
+
+# ======================== dm4290lv (53 entries) ========================
+sid = 'dm4290lv'
+tr(sid, 0, "......")
+tr(sid, 1, "......")
+tr(sid, 2, "Bámulom. Az arca tökéletes, makulátlan. A sav egyáltalán nem égette meg.")
+tr(sid, 3, "...Várjunk. Az arcának melyik része 'furcsa'?")
+tr(sid, 4, "Melyik részt kéne utálnom?!")
+tr(sid, 5, "Felejtsd el a furcsát... Gyönyörű.")
+tr(sid, 6, "Tudom, hogy fura ilyet mondani egy másik férfiról, de hát ez van.")
+tr(sid, 7, "Clear hirtelen elfordul, sértődött arckifejezéssel. Biztos azt hitte, a bámulásom rosszat jelent.")
+tr(sid, 8, "...Szóval tényleg furcsa.")
+tr(sid, 9, "Nem.")
+tr(sid, 10, "Egyáltalán nem furcsa.")
+tr(sid, 11, "Ott van minden?")
+tr(sid, 12, "Mi?")
+tr(sid, 13, "Az arcom... ott van minden? Normális arcom van, minden normális résszel, mint önnek vagy bármelyik normális embernek?")
+tr(sid, 14, "......")
+tr(sid, 15, "Az arcához nyúlok. Valami azt súgja, hogy egy mozdulat többet ér, mint a szavak.")
+tr(sid, 16, "...!")
+tr(sid, 17, "Rendben van.")
+tr(sid, 18, "Ahogy próbál elhúzódni, óvatosan megérintem az arcát.")
+tr(sid, 19, "Ott van minden. Van szemed, orrod és szád... pont mint nekem.")
+tr(sid, 20, "Végigkövetem az arca vonalait az ujjbegyeimmel.")
+tr(sid, 21, "A finom szemhéjától le az orra ívén át a vékony ajkáig.")
+tr(sid, 22, "Még két anyajegy is van az állán.")
+tr(sid, 23, "...Tényleg?")
+tr(sid, 24, "Tényleg.")
+tr(sid, 25, "Clear félénken felemeli a kezeit az arcomhoz.")
+tr(sid, 26, "Végighúzza az ujjait a szemem felé. Lehunyom a szemem, és érzem, ahogy az ujjbegyei átsiklanak a szemhéjamon.")
+tr(sid, 27, "Aztán lefelé húzza őket az orrom ívén át az ajkaimig.")
+tr(sid, 28, "Hallom, ahogy halkan felsóhajt, miközben megpaskolja az arcomat és az államat, mint egy csecsemő, aki az apja arcát tapogatja.")
+tr(sid, 29, "Nekem... olyan arcom van, mint önnek, Mester.")
+tr(sid, 30, "És nem úgy értem, hogy pont ugyanolyan arcunk van. Csak hogy ugyanazok a részeink.")
+tr(sid, 31, "Mester...!")
+tr(sid, 32, "Könnyek gyűlnek a szemében.")
+tr(sid, 33, "Kérem, mondja újra. Mondja, hogy úgy nézek ki, mint ön, Mester. Kérem. Mondja újra.")
+tr(sid, 34, "Pont olyan vagy, mint én. Egyáltalán nem nézel ki furcsán. Normális vagy, pont mint én.")
+tr(sid, 35, "Tényleg?")
+tr(sid, 36, "Tényleg.")
+tr(sid, 37, "...Köszönöm.")
+tr(sid, 38, "Clear elmosolyodik, és lehajtja a fejét, a szemei még mindig csillognak a könnyektől.")
+tr(sid, 39, "Olyan védtelennek tűnik így, hogy óvatosan átölelem a fejét, és megsimogatom a bolyhos haját.")
+tr(sid, 40, "Nos, ha már levetted, menj, és mosd meg rendesen az arcod, oké? Nem úgy tűnik, hogy maradt rajta, de... biztos, ami biztos.")
+tr(sid, 41, "Rendben...")
+tr(sid, 42, "Clear bólint.")
+tr(sid, 43, "De még mindig vannak kérdéseim.")
+tr(sid, 44, "A gázálarc megvédhette az arcát, de mi a helyzet a teste többi részével?")
+tr(sid, 45, "Azok a jakuzák agyonrugdosták. Hogy lehet jól?")
+tr(sid, 46, "Mégis, nem tagadhatom, hogy jól néz ki. Azt hittem, csak színleli, de nem. Egy karcolás sincs rajta.")
+tr(sid, 47, "Akkor viszont...")
+tr(sid, 48, "...Egy abszurd gondolat jut eszembe.")
+tr(sid, 49, "Képtelenség, olyasmi, ami normális esetben eszembe sem jutna.")
+tr(sid, 50, "De bármilyen nevetséges és lehetetlen is, minden, amit ma Cleartől láttam, arra enged következtetni, hogy igaz lehet.")
+tr(sid, 51, "Mi van, ha...")
+tr(sid, 52, "...Mi van, ha Clear nem ember?")
+
+# ======================== dm4300 (3 entries) ========================
+sid = 'dm4300'
+tr(sid, 0, "Azután visszamegyünk a Glitterbe.")
+tr(sid, 1, "Azonnal elküldöm Cleart a fürdőszobába lemosakodni, biztos, ami biztos.")
+tr(sid, 2, "Utána ő utána fürdök meg, és annyira fáradt vagyok, hogy rögtön ágyba esek.")
+
+# ======================== dm4310 (16 entries) ========================
+sid = 'dm4310'
+tr(sid, 0, "Másnap...")
+tr(sid, 1, "...Mi?")
+tr(sid, 2, "Hűha!")
+tr(sid, 3, "Amikor kinyitom a szemem, egy gázálarc bámul vissza rám.")
+tr(sid, 4, "Jó reggelt.")
+tr(sid, 5, "...Clear...")
+tr(sid, 6, "Clear valamiért megkönnyebbülten felsóhajt, majd meghajol és elhagyja a szobát.")
+tr(sid, 7, "...?")
+tr(sid, 8, "Mi volt ez?")
+tr(sid, 9, "Alvás közben figyelt?")
+tr(sid, 10, "Nyilván nem először gondolok erre... de basszus, ez a fickó tényleg fura.")
+tr(sid, 11, "Felkelek az ágyból és felöltözöm.")
+tr(sid, 12, "Ren, menjünk.")
+tr(sid, 13, "Rendben.")
+tr(sid, 14, "Felveszem Rent és elhagyom a szobát.")
+tr(sid, 15, "Finom illat árad a folyosón. Clear biztos megint reggelit készít.")
+
+# ======================== dm4320 (57 entries) ========================
+sid = 'dm4320'
+tr(sid, 0, "Azt hiszem, átgondolta a banális dolgot, mert ezúttal az asztalon egy visszafogottabb menü áll: pirítós és saláta.")
+tr(sid, 1, "Ó, Mester!")
+tr(sid, 2, "Clear a bárpult mögött áll, ezúttal sem meztelenül, sem kötényben.")
+tr(sid, 3, "Hozok önnek egy italt. Kérem, foglaljon helyet, Mester.")
+tr(sid, 4, "...Kösz.")
+tr(sid, 5, "Leülök a kanapéra, és figyelem, ahogy dolgozik.")
+tr(sid, 6, "...Még azután is, hogy tegnap megmutatta az arcát, még mindig a maszkját viseli.")
+tr(sid, 7, "Azt hiszem, csak több időre van szüksége. Úgy értem, nagy bátorság kellett ahhoz, hogy egyszer megmutassa az arcát.")
+tr(sid, 8, "Elnézést a várakozásért.")
+tr(sid, 9, "Egy perc múlva Clear átjön két pohár tejjel.")
+tr(sid, 10, "Leteszi őket az asztalra, és mellém ül.")
+tr(sid, 11, "Parancsoljon, Mester.")
+tr(sid, 12, "Köszönöm ezt az egészet.")
+tr(sid, 13, "Összecsapom a kezeimet az arcom előtt, majd vajat kenek egy szelet pirítósra és a számba teszem.")
+tr(sid, 14, "Tökéletesen meg van pirítva.")
+tr(sid, 15, "Finom.")
+tr(sid, 16, "Nagyon örülök, hogy ezt hallom.")
+tr(sid, 17, "Clear boldogan bólogat, de utána egy szót sem szól.")
+tr(sid, 18, "Ma nagyon furcsán viselkedik. Csak azért, mert megmutatta az arcát?")
+tr(sid, 19, "......")
+tr(sid, 20, "Még egyszer megnézem Cleart, miután befejeztem az evést.")
+tr(sid, 21, "Lenéz, és a kezeit tördeli.")
+tr(sid, 22, "Clear, szóval, ööö...")
+tr(sid, 23, "Igen?")
+tr(sid, 24, "Ó, ööö, hát... bocsi a tegnapiért.")
+tr(sid, 25, "Miért sajnálja?")
+tr(sid, 26, "Hát, például, azt mondtad, elfutnánk, igaz? Ha hallgattam volna rád, nem sérültél volna meg.")
+tr(sid, 27, "Szóval bocsánatot akartam kérni.")
+tr(sid, 28, "De jól vagyok. Kérem, ne kérjen bocsánatot.")
+tr(sid, 29, "Csak örülök, hogy ön nem sérült meg, Mester.")
+tr(sid, 30, "Clear...")
+tr(sid, 31, "Valami... valahogy más benne. Olyan... ártatlannak tűnik.")
+tr(sid, 32, "Tegnap jutott eszembe, amikor megmutatta az igazi arcát, hogy mindig a legjobbat hozza ki magából, hogy megmutassa, mennyire próbálkozik.")
+tr(sid, 33, "Az igazi arca...")
+tr(sid, 34, "...Lehet, hogy csak túl kellene lépnem rajta.")
+tr(sid, 35, "Kérdezhetek valamit?")
+tr(sid, 36, "Persze.")
+tr(sid, 37, "Tényleg nem szereted mutogatni az arcod, mi?")
+tr(sid, 38, "Ah!")
+tr(sid, 39, "Clear még idegesebben kezd fészkelődni.")
+tr(sid, 40, "......")
+tr(sid, 41, "Egy hosszú csend után Clear megszólal.")
+tr(sid, 42, "...Rendben, megmutatom.")
+tr(sid, 43, "Erősen bólint, mintha lelki erőt gyűjtene, majd két kézzel megragadja a maszkot.")
+tr(sid, 44, "Tessék!")
+tr(sid, 45, "......")
+tr(sid, 46, "Megint az a Noh-maszk.")
+tr(sid, 47, "Ha ezt a trükköt azelőtt csinálta volna, mielőtt megmutatta az igazi arcát, habozás nélkül lebuktattam volna...")
+tr(sid, 48, "...De most egyszerűen nem tudom megtenni.")
+tr(sid, 49, "Mester?")
+tr(sid, 50, "Ó, nem... Bocsi. Rendben van.")
+tr(sid, 51, "Ó, ööö, nem, öö! Nem úgy értettem, Mester!")
+tr(sid, 52, "Biztos észrevette a csalódottságomat. Elkezd hadonászni a karjaival.")
+tr(sid, 53, "Clear a térdére teszi a kezét.")
+tr(sid, 54, "De be kell vallanom, hogy még mindig egy kicsit félek... Olyan sokáig voltam meggyőződve arról, hogy soha ne mutassam meg az arcomat.")
+tr(sid, 55, "De megmutatom önnek. Szóval kérem, nézzen. Nézzen rám. ...Kérem.")
+tr(sid, 56, "Clear a második maszk után nyúl.")
+
+# ======================== dm4330 (31 entries) ========================
+sid = 'dm4330'
+tr(sid, 0, "Lassan leveszi a maszkot, hogy felfedje...")
+tr(sid, 1, "...ugyanazt az arcot, amit tegnap láttam.")
+tr(sid, 2, "......")
+tr(sid, 3, "Ööö...")
+tr(sid, 4, "Clear nyilvánvaló aggodalommal néz fel rám.")
+tr(sid, 5, "Annyira hasonlít egy kiskutyára. Elmosolyodom, és megpaskolom a fejét.")
+tr(sid, 6, "Már mondtam, rendben van. Soha nem foglak utálni.")
+tr(sid, 7, "Tényleg?")
+tr(sid, 8, "Igen.")
+tr(sid, 9, "...Hála istennek.")
+tr(sid, 10, "Elmosolyodik.")
+tr(sid, 11, "Mester.")
+tr(sid, 12, "Hm?")
+tr(sid, 13, "Szeretnék kérdezni valamit. Szabad?")
+tr(sid, 14, "Kiegyenesedik, és komolyan rám néz.")
+tr(sid, 15, "Persze.")
+tr(sid, 16, "Köszönöm. Ööö, szóval már egy ideje kíváncsi vagyok erre, de... szokott ideges lenni, amikor lefekszik aludni?")
+tr(sid, 17, "...Amikor lefekszem aludni? Úgy érted, amikor alszom?")
+tr(sid, 18, "Igen. Nem aggódik néha, hogy... abbahagyja a légzést?")
+tr(sid, 19, "Hogy álmában meghal, és soha nem ébred fel, hogy meglássa a következő napot?")
+tr(sid, 20, "......")
+tr(sid, 21, "A kérdés egy kicsit készületlenül ér.")
+tr(sid, 22, "Nem mondom, hogy sosem gondoltam rá, de nem hiszem, hogy valaha is <I>szorongtam</I> volna miatta.")
+tr(sid, 23, "Tényleg? Miért nem?")
+tr(sid, 24, "......")
+tr(sid, 25, "Az élete véges. Ez nem rémiszti?")
+tr(sid, 26, "Nem gondolkodott azon, hogy mi értelme az életnek, ha van vége?")
+tr(sid, 27, "...Clear?")
+tr(sid, 28, "Sosem gondolkodott az élet értelmén?")
+tr(sid, 29, "Sosem tűnődött azon, hogy miért él éppen most?")
+tr(sid, 30, "Erre hogyan válaszoljak?")
+
+# ======================== dm4330sl (4 entries) - choice labels ========================
+sid = 'dm4330sl'
+tr(sid, 0, "")
+tr(sid, 1, "\"Túlgondolod.\"")
+tr(sid, 2, "")
+tr(sid, 3, "\"Félsz valamitől?\"")
+
+# ======================== dm4331 (1 entry) ========================
+sid = 'dm4331'
+tr(sid, 0, "Túlgondolod. Mi a baj?")
+
+# ======================== dm4332 (5 entries) ========================
+sid = 'dm4332'
+tr(sid, 0, "...Aggódsz valami miatt?")
+tr(sid, 1, "Aggódni?")
+tr(sid, 2, "Ettől a sok kérdéstől azt hittem, tényleg félsz valamitől.")
+tr(sid, 3, "Félni? Én? Nem. Nem félek.")
+tr(sid, 4, "Akkor mi ez a sok kérdés?")
+
+# ======================== dm4340lv (72 entries) ========================
+sid = 'dm4340lv'
+tr(sid, 0, "......")
+tr(sid, 1, "Clear szempillái finom árnyékot vetnek az arcára.")
+tr(sid, 2, "...Mindenki meghal egyszer. Ezért próbálod a lehető legteljesebben élni az életed.")
+tr(sid, 3, "De bármit is teszel, azon a tényen nem változtat, hogy minden nappal egy lépéssel közelebb kerülsz a halálhoz.")
+tr(sid, 4, "És ha meghaltál, már csak egy tárgy vagy, egy dolog... Nem különbözöl semmilyen géptől.")
+tr(sid, 5, "De ennek ellenére olyan keményen küzdesz, hogy <I>tegyél</I> valamit a rendelkezésedre álló időben. Miért? Mit próbálsz hátrahagyni?")
+tr(sid, 6, "Nem az csak önzés?")
+tr(sid, 7, "......")
+tr(sid, 8, "...Azt hiszem, tudom, mit akar mondani.")
+tr(sid, 9, "Mi az élet értelme?")
+tr(sid, 10, "Mit jelent meghalni?")
+tr(sid, 11, "Tudja erre valaki a választ?")
+tr(sid, 12, "Nem igazán lehet beszélgetni azokkal, akik meghaltak...")
+tr(sid, 13, "Vannak, akik azt mondják, a mennybe jutsz, ha meghalsz. Mások szerint a pokolba.")
+tr(sid, 14, "De egyikük sem látta saját szemével.")
+tr(sid, 15, "Senki sem tudja igazán, mi vár rájuk.")
+tr(sid, 16, "De azt hiszem, egyet kell értenem abban, hogy az élet többé-kevésbé önző.")
+tr(sid, 17, "Nem az?")
+tr(sid, 18, "Vannak, akik egész életüket mások segítésének szentelik, de szerintem a legtöbb ember arra összpontosít, hogy a saját életét a lehető legteljesebben élje.")
+tr(sid, 19, "De szerintem azért, mert végső soron nem igazán tudod elképzelni, mi jön a halál után, szóval ijesztő, nem?")
+tr(sid, 20, "Mert nem tudja elképzelni?")
+tr(sid, 21, "Szóval szerintem ezért próbálnak az emberek bizonyítékot hagyni arról, kik is voltak. Hogy elhiggyék, még a haláluk után is marad belőlük valami.")
+tr(sid, 22, "És szerintem azért érzünk így, mert a halál olyan elképzelhetetlen. Ezért kapaszkodunk mindannyian olyan kétségbeesetten az életbe.")
+tr(sid, 23, "Néha a dolgok annyira rosszra fordulhatnak, hogy meg akarsz halni. Szerintem vannak, akik a halált tekintik szabadulásnak minden bajuktól.")
+tr(sid, 24, "Szabadulás?")
+tr(sid, 25, "Igen. Még egy pokoli halál is üdvösségnek tűnhet a mennyországhoz képest egyesek számára.")
+tr(sid, 26, "Szóval végső soron az értelmezéstől függ. Mindenkinek magának kell rájönnie.")
+tr(sid, 27, "......")
+tr(sid, 28, "Clear csak néz rám egy pillanatig.")
+tr(sid, 29, "Úgy néz ki, mintha minden erejével azon próbálkozna, hogy megértse, amit mondtam.")
+tr(sid, 30, "...Szóval más szavakkal, azt mondja, hogy boldogabb velem, mintha meghalna?")
+tr(sid, 31, "...Ez egy kicsit merész ugrás, de nincs igazad.")
+tr(sid, 32, "Tényleg... Rendben.")
+tr(sid, 33, "Clear párszor bólint, mintha végre megértette volna.")
+tr(sid, 34, "Aztán gyengéden elmosolyodik.")
+tr(sid, 35, "Mester, ön mindig új dolgokra tanít.")
+tr(sid, 36, "......")
+tr(sid, 37, "Mester?")
+tr(sid, 38, "...Mi?")
+tr(sid, 39, "Clear hangja kiránt a kábulatból. Egy pillanatra elterelte a figyelmemet a mosolya...")
+tr(sid, 40, "Valami baj van?")
+tr(sid, 41, "Ó, nem, csak arra gondoltam, hogy még sosem láttalak mosolyogni.")
+tr(sid, 42, "...Sajnálom, furcsa a mosolyom?")
+tr(sid, 43, "Gyorsan megrázom a fejem.")
+tr(sid, 44, "Egyáltalán nem.")
+tr(sid, 45, "Ó. Jó.")
+tr(sid, 46, "Clear megkönnyebbülten elmosolyodik, majd úgy néz rám, mintha kérdezni akarna valamit.")
+tr(sid, 47, "Ööö, Mester, lenne egy kérésem...")
+tr(sid, 48, "Hm?")
+tr(sid, 49, "Énekelhetek önnek?")
+tr(sid, 50, "Énekelni?")
+tr(sid, 51, "Olyan sok új dolgot tanított nekem, és szeretnék önnek énekelni, hogy kifejezzem a hálámat. Szabad?")
+tr(sid, 52, "Persze.")
+tr(sid, 53, "Vajon milyen dalt fog énekelni?")
+tr(sid, 54, "Clear mély levegőt vesz, majd énekelni kezd.")
+tr(sid, 55, "Finom dallam árad az ajkairól.")
+tr(sid, 56, "A nyugodt hangja betölti a szívemet békével.")
+tr(sid, 57, "Mélyeket lélegzem, mintha a zenét innám magamba.")
+tr(sid, 58, "Aztán a szavak csak úgy kifolynak a számon...")
+tr(sid, 59, "...Tetszik ez a dalod.")
+tr(sid, 60, "Clear abbahagyja az éneklést, és boldogan rám néz.")
+tr(sid, 61, "Nagypapa mindig szerette, amikor neki énekeltem. Azért gondoltam, hogy ez önt is boldoggá teszi majd.")
+tr(sid, 62, "Nagyon örülök, hogy tetszik.")
+tr(sid, 63, "Clear újra énekelni kezd.")
+tr(sid, 64, "Ren mellettem ül, ellazulva, behunyt szemmel. A fülei időnként felpördülnek.")
+tr(sid, 65, "Ahogy Clear dalát hallgatom, visszagondolok a kérdésre, ami tegnap eszembe jutott.")
+tr(sid, 66, "Mi van, ha Clear nem ember?")
+tr(sid, 67, "...Nem számít.")
+tr(sid, 68, "Úgy értem, nézz rám... Van ez a fura képességem, hogy a hangommal irányítsak embereket.")
+tr(sid, 69, "Nem számít, hogy Clear mi.")
+tr(sid, 70, "Bármi is, szeretem a dalát.")
+tr(sid, 71, "Átadom magam a dallamnak, és egy rövid időre minden bajom feledésbe merül.")
+
+# ======================== dm4350 (48 entries) ========================
+sid = 'dm4350'
+tr(sid, 0, "Azután, ellazulva, bekapcsolom a TV-t, hátha találok valami hírt Toueról.")
+tr(sid, 1, "De a csatornákat csak a szokásos sz*r tölti ki.")
+tr(sid, 2, "Nincs semmi.")
+tr(sid, 3, "Igen...")
+tr(sid, 4, "Pont amikor kikapcsolnám a TV-t, furcsa dallamot hallok, egy műsor részeként, ami Platinum Jail erényeit dicséri.")
+tr(sid, 5, "...?!")
+tr(sid, 6, "Hirtelen forogni kezd körülöttem a szoba.")
+tr(sid, 7, "A kanapé támlájába kapaszkodom, hogy megtartsam magam.")
+tr(sid, 8, "Mester! Jól van?! Mi a baj?!")
+tr(sid, 9, "...A-A fejem...!")
+tr(sid, 10, "Mintha fel akarna robbanni...!")
+tr(sid, 11, "Egy hullámnyi rosszullét tör rám. Kettőzötten, háromszorosan látok. Nem bírom nyitva tartani a szemem.")
+tr(sid, 12, "Nh! Ez a dal...!")
+tr(sid, 13, "Clear megragadja a távirányítót, és kikapcsolja a TV-t.")
+tr(sid, 14, "Jól van, Mester? Azt hiszem, pihennie kellene.")
+tr(sid, 15, "...Nh.")
+tr(sid, 16, "Clear segítségével lefekszem a kanapéra, a bőröm hideg és nyirkos az izzadságtól.")
+tr(sid, 17, "Az ereim a fejemben olyanok, mint a szögesdrót, darabokra vágják az agyamat...")
+tr(sid, 18, "Au...")
+tr(sid, 19, "Az a dal... Dye Music volt.")
+tr(sid, 20, "Dye...?")
+tr(sid, 21, "Olyan zene, ami közvetlenül hat az agyra. Ahogy a neve is sugallja, 'bemártja' az elmét.")
+tr(sid, 22, "Mi a f*sz...")
+tr(sid, 23, "A normális emberek észre sem veszik a Dye Musict. Az elméjüket úgy festik át, hogy sosem tudnak róla.")
+tr(sid, 24, "...Nh, ez mit jelent?")
+tr(sid, 25, "Azt, hogy aki azt a dalt készítette, irányíthatja a gondolatait.")
+tr(sid, 26, "...Touera hasonlít.")
+tr(sid, 27, "Igen. Azonban önnek különleges képessége van, Mester. Azt hiszem, ezért reagált olyan erősen a Dye Musicra.")
+tr(sid, 28, "Nem hiszem el, hogy ilyet adnak a TV-ben...")
+tr(sid, 29, "Biztos vagyok benne, hogy nem csak a zene. Toue valószínűleg mindenhol ilyen csapdákat állított fel.")
+tr(sid, 30, "Ha a normális emberek nem veszik észre, akkor Platinum Jail összes lakója lehet, hogy már Toue irányítása alatt áll.")
+tr(sid, 31, "Mégis...")
+tr(sid, 32, "Valami más is nyugtalanít.")
+tr(sid, 33, "...Honnan tudsz ennyit erről?")
+tr(sid, 34, "Hát, ööö...")
+tr(sid, 35, "Clear tétovázik.")
+tr(sid, 36, "Talán Nagypapa mondta.")
+tr(sid, 37, "Nem érzem, hogy Clear hazudna. Most azon tűnődöm, ki is volt valójában Clear nagypapája...")
+tr(sid, 38, "Mielőtt kérdezhetnék, újabb fájdalom szakítja félbe a gondolataimat.")
+tr(sid, 39, "...Auauau, francba, még mindig fáj.")
+tr(sid, 40, "A zene a hallásra hat, szóval egy kicsit eltarthat, amíg a hatása elmúlik.")
+tr(sid, 41, "Lehunyom a szemem, mély levegőt veszek, és ellazítom a testem.")
+tr(sid, 42, "Aztán meghallom Clear hangjának gyengéd hangját.")
+tr(sid, 43, "Énekel, édes és gyengéd dallamot, mint egy altatódal, ami megnyugtat egy gyermeket.")
+tr(sid, 44, "A fejfájásom elmúlik, ahogy hallgatom.")
+tr(sid, 45, "Érzem, ahogy elsodródom...")
+tr(sid, 46, "Clear hangja olyan szép...")
+tr(sid, 47, "Ez az utolsó gondolat, ami eszembe jut, mielőtt elalszom.")
+
+# ======================== dm4360 (51 entries) ========================
+sid = 'dm4360'
+tr(sid, 0, "...!")
+tr(sid, 1, "Felülök a kanapén.")
+tr(sid, 2, "...Mennyi ideig voltam kiütve?")
+tr(sid, 3, "A Coilomra nézve megkönnyebbülten látom, hogy csak tizenöt perc telt el.")
+tr(sid, 4, "A fejfájásom elmúlt. Clear dala tényleg csodákat művelt...")
+tr(sid, 5, "Várjunk, hol van? Sehol sem látom.")
+tr(sid, 6, "Ren is eltűnt. Lehet, hogy lementek a földszintre.")
+tr(sid, 7, "Ahogy felkelek a kanapéról, hangokat hallok a földszintről.")
+tr(sid, 8, "Miért nem hívja Mestert 'Mesternek'?")
+tr(sid, 9, "Mit értesz ez alatt?")
+tr(sid, 10, "Átnézek a korláton.")
+tr(sid, 11, "Nem ön Aoba Allmate-ja? Birtokolja, szóval ez teszi a Mesterévé.")
+tr(sid, 12, "Ez igaz.")
+tr(sid, 13, "Akkor miért nem hívja Mesternek?")
+tr(sid, 14, "Igazad van a kapcsolatunkat illetően, de számomra Aoba csak Aoba. Nem kell 'Mester'-nek hívnom.")
+tr(sid, 15, "Ez úgy hangzik, mintha egyenlő lenne vele. Pedig nem, nem?")
+tr(sid, 16, "Azt hiszem, ez inkább arról szól, hogy Aoba hogyan látja a dolgokat, nem pedig az én nézőpontomról. Egyszerűen követem a példáját.")
+tr(sid, 17, "Értem. Nem vagyok benne biztos, hogy valaha is meg fogom érteni.")
+tr(sid, 18, "Nos, Aoba <I>az</I> ő neve.")
+tr(sid, 19, "De a Mester az én Mesterem.")
+tr(sid, 20, "...Ez a beszélgetés nem vezet sehova.")
+tr(sid, 21, "Clear azért hív 'Mesternek', mert úgy döntött, egyik vagy másik okból, hogy én vagyok a mestere.")
+tr(sid, 22, "De azt hiszem, ez azt jelentené, hogy bármelyik mestert 'Mester'-nek hívná, nem csak engem.")
+tr(sid, 23, "Nos... például Haga urat 'főnök'-nek hívom, ami hasonló, nem? Semmi nagy ügy.")
+tr(sid, 24, "Lent a vita folytatódik.")
+tr(sid, 25, "Úgy döntök, lemegyek, és megtöröm a patthelyzetet.")
+tr(sid, 26, "Mi ez a hülyeség?")
+tr(sid, 27, "Mester!")
+tr(sid, 28, "Aoba!")
+tr(sid, 29, "Hallgatózott?")
+tr(sid, 30, "Nem, csak véletlenül hallottam belőle valamennyit.")
+tr(sid, 31, "Akkor mit gondol a kérdésről, Mester?")
+tr(sid, 32, "Azt hiszem, azt csinálsz, amit akarsz.")
+tr(sid, 33, "Amit akarok? Mit jelent ez?")
+tr(sid, 34, "Hívhatsz Mesternek, ha akarsz. De jobban szeretném, ha a saját nevemen szólítanál.")
+tr(sid, 35, "Tényleg?")
+tr(sid, 36, "Nos, hadd kérdezzek valamit. Hívnál bárki mást 'Mester'-nek rajtam kívül?")
+tr(sid, 37, "Hát...")
+tr(sid, 38, "Clear elgondolkodik egy pillanatra.")
+tr(sid, 39, "...Gondoltam.")
+tr(sid, 40, "Mondtam valami furcsát?")
+tr(sid, 41, "Igen.")
+tr(sid, 42, "És, hogy 'Mester' olyasvalaki, akit bárkire mondhatsz, aki megfelel a szerepnek, és valami abban kissé távolságtartóvá teszi.")
+tr(sid, 43, "Távolságtartóvá?")
+tr(sid, 44, "Persze, hogy az.")
+tr(sid, 45, "Akkor ennyi elég. Most készülődjünk, induljunk.")
+tr(sid, 46, "...Rendben.")
+tr(sid, 47, "Bár még mindig nem tűnik meggyőzöttnek, Clear felmegy az emeletre.")
+tr(sid, 48, "...Nem zavar ez annyira.")
+tr(sid, 49, "Csak remélem, Cleart sem zavarja túlságosan...")
+tr(sid, 50, "Felveszem Rent, és visszamegyek az emeletre készülődni.")
+
+# ======================== dm4370 (14 entries) ========================
+sid = 'dm4370'
+tr(sid, 0, "Ahogy készülődöm az induláshoz, hangokat hallok a földszintről.")
+tr(sid, 1, "Mi az?")
+tr(sid, 2, "Kinyitom egy kicsit az ajtót, hogy lássam, mi történik. Ren kisiklik a résen, majd pár másodperc múlva visszajön.")
+tr(sid, 3, "Aoba. Clear kiment.")
+tr(sid, 4, "Mi?")
+tr(sid, 5, "Felveszem Rent, beteszem a táskámba, majd bedugom a fejem Clear szobájába.")
+tr(sid, 6, "...Üres.")
+tr(sid, 7, "Mit csinál?")
+tr(sid, 8, "Hova ment?")
+tr(sid, 9, "Amikor kilépek, nedves szag tölti meg az orrom. Hamarosan esni fog.")
+tr(sid, 10, "...Hallok valamit arrafelé.")
+tr(sid, 11, "Ren kidugja a fejét a táskámból, a fülei mozognak. A hang a Glitter melletti sikátorból jön.")
+tr(sid, 12, "Végigfutok a sikátoron, amíg el nem érek egy sarkot.")
+tr(sid, 13, "Ahogy befordulok a sarkon, megtorpanok.")
+
+# ======================== dm4380 (58 entries) ========================
+sid = 'dm4380'
+tr(sid, 0, "......")
+tr(sid, 1, "Egy ezüsthajú alak áll az árnyékban. Clear?")
+tr(sid, 2, "...Várjunk. Több is van.")
+tr(sid, 3, "Három, hogy pontos legyek. Három majdnem azonos alak. Az egyik háttal van nekem, a másik kettő felém néz.")
+tr(sid, 4, "Egy pillanatra biztos vagyok benne, hogy hallucinálok.")
+tr(sid, 5, "...Mindkettő Clear arcát viseli. Az egyetlen különbség a ruhájuk.")
+tr(sid, 6, "Mi a...?")
+tr(sid, 7, "A harmadik alak megfordul a hangomra.")
+tr(sid, 8, "...Egy másik Clear.")
+tr(sid, 9, "Amikor az a Clear meglát, odafut hozzám.")
+tr(sid, 10, "Mester!")
+tr(sid, 11, "Clear? De az a kettő is úgy néz ki, mint Clear...")
+tr(sid, 12, "A kettő hátul nevetni kezd.")
+tr(sid, 13, "Hallottad? Az imént Mesternek hívta. <I>Az</I> az ő mestere.")
+tr(sid, 14, "Mester, nagyon sajnálom. Nem akartam önt belekeverni...")
+tr(sid, 15, "A mellettem álló Clear bocsánatkérően lesüti a szemét.")
+tr(sid, 16, "Ennek kell az igazi Clearnek lennie. Valami más a kifejezésében és a modorában, plusz két anyajegy van az állán.")
+tr(sid, 17, "Szóval akkor mi az a kettő, akik vigyorogva állnak ott?")
+tr(sid, 18, "Hé. Térj már magadhoz.")
+tr(sid, 19, "Az egyik másik felsóhajt, kezét a csípőjén.")
+tr(sid, 20, "Mondtam már. Ő nem a mestered. Toue a mi mesterünk.")
+tr(sid, 21, "...Toue?")
+tr(sid, 22, "Megfeszülök. Nem számítottam erre a névre.")
+tr(sid, 23, "Clear összeráncolja a homlokát, és a saját másolataira mered.")
+tr(sid, 24, "Nem. Nekem csak egy mesterem van, és ő az... Aoba.")
+tr(sid, 25, "Hah. Tönkrement.")
+tr(sid, 26, "A két Clear vállat von, majd felém fordul.")
+tr(sid, 27, "Valószínűleg vissza kellene vinnünk javításra... de van valami, amit előbb ki akarok próbálni.")
+tr(sid, 28, "Nem lenne gyorsabb, ha befestenénk a kis emberét?")
+tr(sid, 29, "Nem! Nem hagyom!")
+tr(sid, 30, "Ó, fogd be.")
+tr(sid, 31, "Az egyik lépést tesz felém.")
+tr(sid, 32, "Kinyitja a száját, és mély levegőt vesz.")
+tr(sid, 33, "Állj!")
+tr(sid, 34, "De még ahogy Clear kiált, a férfi énekelni kezd.")
+tr(sid, 35, "A hangja tiszta, majdnem ijesztően az. Mint egy éles penge, ami a koponyámba fúródik.")
+tr(sid, 36, "...Nh, baszki, megint ez...!")
+tr(sid, 37, "Pont mint amikor azt a dalt hallottam a TV-ben!")
+tr(sid, 38, "Hasogató fájdalom a koponyámban a térdemre kényszerít. A hang körülvesz, minden oldalról behatol.")
+tr(sid, 39, "Mintha egy viharban rekedt hajón lennék.")
+tr(sid, 40, "Ah...!")
+tr(sid, 41, "Mester!")
+tr(sid, 42, "Aoba!")
+tr(sid, 43, "Nem tudok válaszolni. Csak vergődök a gyötrelemben.")
+tr(sid, 44, "Hagyd abba! Hagyd abba az éneklést!")
+tr(sid, 45, "A harmadik Clear kuncogva figyel.")
+tr(sid, 46, "Ren kétségbeesetten rángatja a ruhámat, próbál ébren tartani...")
+tr(sid, 47, "De a dal erőszakkal utat tör magának a fülemen keresztül, lehetetlenné téve a gondolkodást.")
+tr(sid, 48, "Ennek Dye Musicnak kell lennie...")
+tr(sid, 49, "Aoba! Ne add fel!")
+tr(sid, 50, "...Ah...")
+tr(sid, 51, "!")
+tr(sid, 52, "Léptek csapódását hallom, majd levegő süvítését.")
+tr(sid, 53, "Clear átcikázik az elmosódott látóteremen.")
+tr(sid, 54, "Félrelöki az éneklő Cleart, és a dal abbamarad.")
+tr(sid, 55, "Mi?!")
+tr(sid, 56, "Ha nem tévedek, szikrák repültek Clear karjáról!")
+tr(sid, 57, "...Nh!")
+
+# ======================== dm4390 (34 entries) ========================
+sid = 'dm4390'
+tr(sid, 0, "Na, ezt jól megcsináltad.")
+tr(sid, 1, "Az, aki énekelt, vállat von, és bosszúsan felsóhajt.")
+tr(sid, 2, "Az ének abbamaradt, szóval bár a fejfájás még tart, legalább újra tudok gondolkodni.")
+tr(sid, 3, "Clear hátratántorodik, a karjába kapaszkodva.")
+tr(sid, 4, "Clear! ...Nh!")
+tr(sid, 5, "Aoba!")
+tr(sid, 6, "Ren segít felállítani. Felkelek, és odarohanok Clearehez.")
+tr(sid, 7, "Megragadom Clear vállát, hogy megtámasszam, ahogy imbolyog.")
+tr(sid, 8, "A kabát jobb ujja megégett és rongyos.")
+tr(sid, 9, "Azt hiszem, nem képzeltem azokat a szikrákat...")
+tr(sid, 10, "Clear, jól vagy?!")
+tr(sid, 11, "Mester, sajnálom. Jól vagyok.")
+tr(sid, 12, "Fogalmad sincs, mit tettél?")
+tr(sid, 13, "......")
+tr(sid, 14, "Clear szeme dühtől lángol.")
+tr(sid, 15, "Ha nem, az a kar elárulja. De hé, már úgyis késő megállni. Tényleg idióta vagy. Hehehe...")
+tr(sid, 16, "Nem számít, mi történik velem. Megállítottalak. Megmentettem a Mestert.")
+tr(sid, 17, "Mekkora hülye. Tényleg javíthatatlan vagy. Hehe.")
+tr(sid, 18, "Dallamosan nevet, ahogy visszatér a társa oldalához.")
+tr(sid, 19, "Nos, nincs értelme megpróbálni megjavítani. Megyünk.")
+tr(sid, 20, "Az a hamis mestered úgyis be lesz festve az Ünnepségen. Hiába mentetted meg.")
+tr(sid, 21, "Az Ünnepség...")
+tr(sid, 22, "Amiről Nagyi beszélt? A Dye Musict fogják használni ott?")
+tr(sid, 23, "A francba, ez csak a kezdet lehet.")
+tr(sid, 24, "Hé, várjatok!")
+tr(sid, 25, "A másik két Clear ránk pillant, majd lazán elsétál a sikátorban.")
+tr(sid, 26, "Aoba, utánuk megyünk?")
+tr(sid, 27, "Nem. Rendben van.")
+tr(sid, 28, "Már elmentek. Clearehez fordulok.")
+tr(sid, 29, "Clear a sérült karját szorongatja. Úgy tűnik, fájdalmai vannak.")
+tr(sid, 30, "Amikor meglátom a karját, elakad a lélegzetem. Valami csöpög az ujjai között.")
+tr(sid, 31, "...Vér.")
+tr(sid, 32, "Te...!")
+tr(sid, 33, "Kinyúlok, de Clear elhúzódik.")
+
+# ======================== dm4390sl (4 entries) ========================
+sid = 'dm4390sl'
+tr(sid, 0, "")
+tr(sid, 1, "Csak nézem.")
+tr(sid, 2, "")
+tr(sid, 3, "Megfogom a kezét.")
+
+# ======================== dm4391 (3 entries) ========================
+sid = 'dm4391'
+tr(sid, 0, "...!")
+tr(sid, 1, "Csak bámulom.")
+tr(sid, 2, "Sajnálom. Most már jól vagyok.")
+
+# ======================== dm4392 (4 entries) ========================
+sid = 'dm4392'
+tr(sid, 0, "...!")
+tr(sid, 1, "Egy kicsit meglep, hogy próbált elhúzódni tőlem, de megfogom a karját.")
+tr(sid, 2, "Hé...")
+tr(sid, 3, "Sajnálom. Most már jól vagyok.")
+
+# ======================== SAVE ========================
+json.dump(DATA, open('/home/user/DRAMAtical Murder/nut-tool/translations_for_hungarian.json', 'w'), ensure_ascii=False, indent=2)
+print("Saved successfully.")
