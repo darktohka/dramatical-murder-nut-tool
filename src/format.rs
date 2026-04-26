@@ -13,8 +13,6 @@ pub const OT_STRING: u32 = 0x8000010;
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct ScrpHdr {
     pub version: u32,
-    pub field1: u32,
-    pub field2: u32,
     pub unk: u16,
 }
 
@@ -23,7 +21,6 @@ pub struct NutFile {
     pub scrp: ScrpHdr,
     pub source: Value,
     pub name: Value,
-    pub counts: Vec<u32>,
     pub literals: Vec<Value>,
     pub params: Vec<Value>,
     pub locals: Vec<LocalRecord>,

@@ -49,12 +49,11 @@ pub fn parse_nut(data: &[u8]) -> NutFile {
     let mut pos = 0;
 
     assert_eq!(read_u32(data, &mut pos), SCRP_MAGIC, "Bad SCRP magic");
-    let scrp = ScrpHdr {
-        version: read_u32(data, &mut pos),
-        field1: read_u32(data, &mut pos),
-        field2: read_u32(data, &mut pos),
-        unk: read_u16(data, &mut pos),
-    };
+    let version = read_u32(data, &mut pos);
+    let _field1 = read_u32(data, &mut pos); // computed during write
+    let _field2 = read_u32(data, &mut pos); // computed during write
+    let unk = read_u16(data, &mut pos);
+    let scrp = ScrpHdr { version, unk };
 
     assert_eq!(read_u32(data, &mut pos), RIQS_MAGIC, "Bad RIQS magic");
     let _riqs_ver = read_u32(data, &mut pos);
@@ -149,8 +148,8 @@ pub fn parse_function(data: &[u8], pos: &mut usize) -> NutFile {
     tail.push(t3);
 
     NutFile {
-        scrp: ScrpHdr { version: 0, field1: 0, field2: 0, unk: 0 },
-        source, name, counts, literals, params, locals, defaults,
+        scrp: ScrpHdr { version: 0, unk: 0 },
+        source, name, literals, params, locals, defaults,
         instructions, lineinfos, extra_data, funcs, tail,
     }
 }

@@ -1,21 +1,39 @@
 use crate::format::*;
 
 pub fn write_nut(nut: &NutFile) -> Vec<u8> {
+    let mut body = Vec::new();
+    write_function_body(nut, &mut body);
+
+    let trailing_len = nut.tail.len().max(10) - 10;
+    let field1 = 10 + body.len() as u32 - trailing_len as u32;
+    let field2 = field1 + 16;
+
     let mut buf = Vec::new();
-    write_function(nut, &mut buf, true);
+
+    buf.extend_from_slice(&SCRP_MAGIC.to_le_bytes());
+    buf.extend_from_slice(&nut.scrp.version.to_le_bytes());
+    buf.extend_from_slice(&field1.to_le_bytes());
+    buf.extend_from_slice(&field2.to_le_bytes());
+    buf.extend_from_slice(&nut.scrp.unk.to_le_bytes());
+
+    buf.extend_from_slice(&RIQS_MAGIC.to_le_bytes());
+    buf.extend_from_slice(&1u32.to_le_bytes());
+
+    buf.extend_from_slice(&body);
     buf
 }
 
-fn write_function(nut: &NutFile, buf: &mut Vec<u8>, top_level: bool) {
-    if top_level {
-        buf.extend_from_slice(&SCRP_MAGIC.to_le_bytes());
-        buf.extend_from_slice(&nut.scrp.version.to_le_bytes());
-        buf.extend_from_slice(&nut.scrp.field1.to_le_bytes());
-        buf.extend_from_slice(&nut.scrp.field2.to_le_bytes());
-        buf.extend_from_slice(&nut.scrp.unk.to_le_bytes());
-        buf.extend_from_slice(&RIQS_MAGIC.to_le_bytes());
-        buf.extend_from_slice(&1u32.to_le_bytes());
-    }
+fn write_function_body(nut: &NutFile, buf: &mut Vec<u8>) {
+    let counts = [
+        nut.literals.len() as u32,
+        nut.params.len() as u32,
+        nut.locals.len() as u32,
+        nut.defaults.len() as u32,
+        nut.instructions.len() as u32 / 8,
+        nut.lineinfos.len() as u32 / 4,
+        nut.extra_data.len() as u32 / 8,
+        nut.funcs.len() as u32,
+    ];
 
     buf.extend_from_slice(&TRAP_MAGIC.to_le_bytes());
 
@@ -24,7 +42,7 @@ fn write_function(nut: &NutFile, buf: &mut Vec<u8>, top_level: bool) {
 
     buf.extend_from_slice(&TRAP_MAGIC.to_le_bytes());
 
-    for &c in &nut.counts {
+    for &c in &counts {
         buf.extend_from_slice(&c.to_le_bytes());
     }
 
@@ -72,7 +90,7 @@ fn write_function(nut: &NutFile, buf: &mut Vec<u8>, top_level: bool) {
     buf.extend_from_slice(&TRAP_MAGIC.to_le_bytes());
 
     for func in &nut.funcs {
-        write_function(func, buf, false);
+        write_function_body(func, buf);
     }
 
     buf.extend_from_slice(&nut.tail);

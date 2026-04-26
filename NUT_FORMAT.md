@@ -27,9 +27,16 @@ The `.nut` files in DRAMAtical Murder (DMMd) are **compiled Squirrel 2.2.4 bytec
 |--------|------|-------|-------|
 | 0x00 | 4 | Magic | `"SCRP"` (0x50524353 LE) |
 | 0x04 | 4 | Version | `0x00000010` (16) |
-| 0x08 | 4 | field1 | RIQS section size? |
-| 0x0C | 4 | field2 | Total size - 2? |
-| 0x10 | 2 | unk | `0xFAFA` |
+| 0x08 | 4 | field1 | `LIAT_offset - 12` (computed on write) |
+| 0x0C | 4 | field2 | `field1 + 16` (computed on write) |
+| 0x10 | 2 | unk | Always `0xFAFA` (64250) |
+
+Where `LIAT_offset` is the offset in the file where the LIAT magic begins.
+- `field1` encodes the position where the RIQS serialized data ends: `field1 + 12 = LIAT_offset`
+- `field2 + 4` is the end of the known-good data; there may be trailing bytes after this (debug info, string tables, etc.)
+- `field2` is always exactly 16 more than `field1`
+- The game's runtime reader ignores the entire SCRP header; it reads `unk` (2 bytes = `0xFAFA`) directly, then RIQS+version+FunctionProto+LIAT
+- `field1` and `field2` are **not stored** in the JSON intermediate representation — they are computed automatically during binary output
 
 ### Object Serialization Types
 
@@ -48,18 +55,18 @@ Objects in the stream use a 4-byte type tag followed by type-specific data:
 
 ### FunctionProto Serialization
 
-The 8 count fields are stored as raw u32 values after the source/name section:
+The 8 count fields are stored as raw u32 values in the binary after the source/name section. They are **not stored in the JSON** — computed automatically from the data during assembly:
 
-| Index | Variable | Typical Meaning |
-|-------|----------|-----------------|
-| `[0]` | v22 | Literals count |
-| `[1]` | v21 | Parameters count |
-| `[2]` | v20 | Locals/stack count (20-byte records: u32 + object + object) |
-| `[3]` | v19 | Default params count (records: object + u32@16 + u32@8 + u32@12) |
-| `[4]` | v17 | Instructions count (each 8 bytes) |
-| `[5]` | v16 | Line info count (each 4 bytes) |
-| `[6]` | v15 | Outer values count (each 8 bytes) |
-| `[7]` | v18 | Inner functions count |
+| Index | Variable | Derived From |
+|-------|----------|--------------|
+| `[0]` | v22 | `literals.len()` |
+| `[1]` | v21 | `params.len()` |
+| `[2]` | v20 | `locals.len()` — 20-byte records: u32 + object + object |
+| `[3]` | v19 | `defaults.len()` — records: object + u32@16 + u32@8 + u32@12 |
+| `[4]` | v17 | `instructions.len() / 8` — each 8 bytes |
+| `[5]` | v16 | `lineinfos.len() / 4` — each 4 bytes |
+| `[6]` | v15 | `extra_data.len() / 8` — each 8 bytes |
+| `[7]` | v18 | `funcs.len()` |
 
 ### Function Layout (TRAP-delimited sections)
 
