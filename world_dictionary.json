@@ -342,7 +342,8 @@
         "dm0841 (Koujaku route): Heartfelt talk on the stairs. Reassures Aoba about his power. Admits he's always worried. Supportive and brotherly.",
         "dm1010-dm1090: Clear route. Stays close to Aoba during escape. Disturbed by spider tattoo on woman at Flame Willow, but hides it and leaves with them to gather info.",
         "dm1320-dm1430: Clear route. Clear route. Koujaku admits he wanted to die but couldn't be...",
-        "dm1450scr-dm1560ed: Clear route final scenes. Complete Clear route - mindscape confrontation, escape, confession, ending."
+        "dm1450scr-dm1560ed: Clear route final scenes. Complete Clear route - mindscape confrontation, escape, confession, ending.",
+        "dm2010-dm2630ed: Completed Koujaku route - from Platinum Jail infiltration to final escape, romance, and new life together."
       ]
     },
     "ミズキ": {
@@ -2447,6 +2448,62 @@
         "locations": [
           "Koujaku's apartment",
           "Hum-Drum Junk"
+        ]
+      },
+      "dm2010": {
+        "summary": "Koujaku route start. Aoba runs from police, meets Noiz. Noiz senses forced Rhyme (ganking) coming.",
+        "characters": [
+          "蒼葉",
+          "Noiz"
+        ],
+        "locations": [
+          "Old Residential District alleys"
+        ]
+      },
+      "dm2020_vs": {
+        "summary": "Aoba & Noiz ganked into Rhyme. No rules. Ren gets hit protecting Aoba.",
+        "characters": [
+          "蒼葉",
+          "Noiz",
+          "蓮"
+        ],
+        "locations": [
+          "Rhyme field"
+        ]
+      },
+      "dm2030": {
+        "summary": "Back to reality. Aoba meets Haga at secret tunnel. Haga explains underground passage to Platinum Jail.",
+        "characters": [
+          "蒼葉",
+          "羽賀",
+          "Noiz"
+        ],
+        "locations": [
+          "Underground passage",
+          "Platinum Jail gate"
+        ]
+      },
+      "dm2040_vs": {
+        "summary": "Akushima corners them. Noiz punches him out. They escape.",
+        "characters": [
+          "蒼葉",
+          "Noiz",
+          "悪島"
+        ],
+        "locations": [
+          "Alley"
+        ]
+      },
+      "dm2050": {
+        "summary": "Aoba & Noiz reach hidden tunnel. Emerge at Platinum Jail's massive white gate.",
+        "characters": [
+          "蒼葉",
+          "Noiz",
+          "羽賀"
+        ],
+        "locations": [
+          "Underground passage",
+          "Platinum Jail gate"
         ]
       }
     }
