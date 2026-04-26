@@ -1,0 +1,550 @@
+{
+  "_meta": {
+    "batch_id": "20260426_185641",
+    "total_entries": 64,
+    "scenes": [
+      "_system",
+      "dm0020",
+      "dm0030"
+    ],
+    "instructions": "Translate each entry's 'text_original' to Hungarian in 'text_translation'.\nRULES:\n1. Keep ALL HTML-like tags (<I>, </I>, <K>, <color=...>, </color>, etc.) INTACT in the translation.\n2. Keep character names in Japanese (//【蒼葉】 etc.) UNCHANGED.\n3. Do NOT translate the 'raw' field, 'speaker_*', or 'voice_*' fields.\n4. Only modify 'text_translation'. Start with a copy of text_original and translate it.\n5. For dialogue type: translate only the spoken text (between quotes).\n6. For narrative type: translate the narrative text.\n7. Maintain character voice: Aoba speaks casually/respectfully, rougher characters use slang, etc.\n8. Important names (Aoba, Koujaku, Noiz, Mink, Clear, Tae, etc.) stay in their English/Japanese form.\n9. After translating, save/update the world_dictionary.json with new terms and character speech notes.\n10. If a string contains \\r\\n, preserve those line breaks.\n11. Preserve any <voice> tags exactly as-is.\n12. For system strings (type='string'): translate the text but keep any format strings like %s intact."
+  },
+  "batch": {
+    "_system": [
+      {
+        "type": "string",
+        "raw": " \n<center>——- SKIPPED ——-</center>\n ",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": " \n<center>——- SKIPPED ——-</center>\n ",
+        "text_translation": " \n<center>——- SKIPPED ——-</center>\n "
+      },
+      {
+        "type": "string",
+        "raw": " ",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": " ",
+        "text_translation": " "
+      },
+      {
+        "type": "string",
+        "raw": "TransCoilText",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "TransCoilText",
+        "text_translation": "TransCoilText"
+      },
+      {
+        "type": "string",
+        "raw": "TransCoilLog",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "TransCoilLog",
+        "text_translation": "TransCoilLog"
+      },
+      {
+        "type": "string",
+        "raw": "TransPhoneCall",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "TransPhoneCall",
+        "text_translation": "TransPhoneCall"
+      },
+      {
+        "type": "string",
+        "raw": "dm0340a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm0340a",
+        "text_translation": "dm0340a"
+      },
+      {
+        "type": "string",
+        "raw": "dm0480a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm0480a",
+        "text_translation": "dm0480a"
+      },
+      {
+        "type": "string",
+        "raw": "dm1030a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm1030a",
+        "text_translation": "dm1030a"
+      },
+      {
+        "type": "string",
+        "raw": "dm1080a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm1080a",
+        "text_translation": "dm1080a"
+      },
+      {
+        "type": "string",
+        "raw": "dm1340a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm1340a",
+        "text_translation": "dm1340a"
+      },
+      {
+        "type": "string",
+        "raw": "dm2260a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm2260a",
+        "text_translation": "dm2260a"
+      },
+      {
+        "type": "string",
+        "raw": "dm4210a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm4210a",
+        "text_translation": "dm4210a"
+      },
+      {
+        "type": "string",
+        "raw": "デリバリーワークス",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "デリバリーワークス",
+        "text_translation": "デリバリーワークス"
+      },
+      {
+        "type": "string",
+        "raw": "Delivery Works",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Delivery Works",
+        "text_translation": "Delivery Works"
+      },
+      {
+        "type": "string",
+        "raw": "ウイルス",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "ウイルス",
+        "text_translation": "ウイルス"
+      },
+      {
+        "type": "string",
+        "raw": "Virus",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Virus",
+        "text_translation": "Virus"
+      },
+      {
+        "type": "string",
+        "raw": "クリア",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "クリア",
+        "text_translation": "クリア"
+      },
+      {
+        "type": "string",
+        "raw": "Clear",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Clear",
+        "text_translation": "Clear"
+      },
+      {
+        "type": "string",
+        "raw": "羽賀さん",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "羽賀さん",
+        "text_translation": "Haga úr"
+      },
+      {
+        "type": "string",
+        "raw": "　　",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "　　",
+        "text_translation": "　　"
+      },
+      {
+        "type": "string",
+        "raw": "  ",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "  ",
+        "text_translation": "  "
+      },
+      {
+        "type": "string",
+        "raw": "ミズキ",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "ミズキ",
+        "text_translation": "ミズキ"
+      },
+      {
+        "type": "string",
+        "raw": "Mizuki",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Mizuki",
+        "text_translation": "Mizuki"
+      },
+      {
+        "type": "string",
+        "raw": "ばあちゃん",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "ばあちゃん",
+        "text_translation": "ばあちゃん"
+      },
+      {
+        "type": "string",
+        "raw": "自宅",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "自宅",
+        "text_translation": "自宅"
+      },
+      {
+        "type": "string",
+        "raw": "紅雀",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "紅雀",
+        "text_translation": "紅雀"
+      },
+      {
+        "type": "string",
+        "raw": "Koujaku",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Koujaku",
+        "text_translation": "Koujaku"
+      }
+    ],
+    "dm0020": [
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000010a01'>\r\n\"Üdvözlöm, köszönjük, hogy a Hum-Drum Junkot hívta. Miben segíthetek?\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000010a01",
+        "text_original": "Üdvözlöm, köszönjük, hogy a Hum-Drum Junkot hívta. Miben segíthetek?",
+        "text_translation": "Üdvözlöm, köszönjük, hogy a Hum-Drum Junkot hívta. Miben segíthetek?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000020e01'>\r\n\"Ööö... lenne egy gyors kérdésem.\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000020e01",
+        "text_original": "Ööö... lenne egy gyors kérdésem.",
+        "text_translation": "Ööö... lenne egy gyors kérdésem."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000030a01'>\r\n\"Csak rajta.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000030a01",
+        "text_original": "Csak rajta.",
+        "text_translation": "Csak rajta."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000310a01'>\r\n\"...Haa.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000310a01",
+        "text_original": "...Haa.",
+        "text_translation": "...Haa."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI hang up the phone and let out a huge sigh.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I hang up the phone and let out a huge sigh.",
+        "text_translation": "Leteszem a telefont és hatalmasat sóhajtok."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nEven when I know what they're up to, dealing with customers who want something <I>other</I> than spare parts is always a pain.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Even when I know what they're up to, dealing with customers who want something <I>other</I> than spare parts is always a pain.",
+        "text_translation": "Bár tudom, mire mennek, azok az ügyfelek, akik <I>mást</I> akarnak, mint alkatrészt, mindig macerások."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\n<I>Your voice is so wonderful, I just have to meet you.</I>\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "<I>Your voice is so wonderful, I just have to meet you.</I>",
+        "text_translation": "<I>Olyan csodálatos a hangja, hogy feltétlenül találkoznom kell önnel.</I>"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI get that sort of thing over the phone surprisingly often.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I get that sort of thing over the phone surprisingly often.",
+        "text_translation": "Meglepően gyakran kapok ilyet telefonon."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nJust hearing my voice makes them want to meet me...<K>\r\nWhat kind of guy says that to another guy?\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Just hearing my voice makes them want to meet me...<K>\r\nWhat kind of guy says that to another guy?",
+        "text_translation": "Csak a hangomtól akarnak velem találkozni...<K>\r\nMilyen pasas mond ilyet egy másik pasasnak?"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nIn the beginning, I just shrugged it off, but it really started to bother me after a while.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "In the beginning, I just shrugged it off, but it really started to bother me after a while.",
+        "text_translation": "Eleinte csak legyintettem, de idővel kezdett idegesíteni."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nThen one day, out of frustration, I tried using it to push product, and it worked!\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Then one day, out of frustration, I tried using it to push product, and it worked!",
+        "text_translation": "Aztán egy nap, frusztrációmban, megpróbáltam használni az eladások fellendítésére, és bevált!"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nEver since, I've used it to improve my sales. That phone call just now was a good example.\r\nStrangely enough, it doesn't happen in person.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Ever since, I've used it to improve my sales. That phone call just now was a good example.\r\nStrangely enough, it doesn't happen in person.",
+        "text_translation": "Azóta használom az eladások javítására. Az iménti hívás is remek példa volt.\r\nFurcsa módon személyesen ez nem történik meg."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nSome customers have actually come looking for me after a call, but I always pretend like I don't know what they're talking about.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Some customers have actually come looking for me after a call, but I always pretend like I don't know what they're talking about.",
+        "text_translation": "Néhány ügyfél tényleg eljött keresni a hívás után, de mindig úgy teszek, mintha nem érteném, miről beszélnek."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nThey all leave without realizing that I'm the person they spoke to over the phone.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "They all leave without realizing that I'm the person they spoke to over the phone.",
+        "text_translation": "Mind elmennek anélkül, hogy rájönnének, én vagyok az, akivel telefonon beszéltek."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nNothing bad has actually happened, so I figure no harm, no foul.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Nothing bad has actually happened, so I figure no harm, no foul.",
+        "text_translation": "Még semmi rossz nem történt, úgyhogy szerintem nincs gáz."
+      }
+    ],
+    "dm0030": [
+      {
+        "type": "string",
+        "raw": "chara0000_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0000_name",
+        "text_translation": "chara0000_name"
+      },
+      {
+        "type": "string",
+        "raw": "chara0000_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0000_title",
+        "text_translation": "chara0000_title"
+      },
+      {
+        "type": "string",
+        "raw": "chara0010_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0010_name",
+        "text_translation": "chara0010_name"
+      },
+      {
+        "type": "string",
+        "raw": "chara0010_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0010_title",
+        "text_translation": "chara0010_title"
+      },
+      {
+        "type": "string",
+        "raw": "chara0020_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0020_name",
+        "text_translation": "chara0020_name"
+      },
+      {
+        "type": "string",
+        "raw": "Koujaku",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Koujaku",
+        "text_translation": "Koujaku"
+      },
+      {
+        "type": "string",
+        "raw": "chara0020_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0020_title",
+        "text_translation": "chara0020_title"
+      },
+      {
+        "type": "string",
+        "raw": "chara0030_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0030_name",
+        "text_translation": "chara0030_name"
+      },
+      {
+        "type": "string",
+        "raw": "Mizuki",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Mizuki",
+        "text_translation": "Mizuki"
+      },
+      {
+        "type": "string",
+        "raw": "chara0030_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0030_title",
+        "text_translation": "chara0030_title"
+      },
+      {
+        "type": "string",
+        "raw": "chara0040_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0040_name",
+        "text_translation": "chara0040_name"
+      },
+      {
+        "type": "string",
+        "raw": "chara0040_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0040_title",
+        "text_translation": "chara0040_title"
+      },
+      {
+        "type": "string",
+        "raw": "chara0050_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0050_name",
+        "text_translation": "chara0050_name"
+      },
+      {
+        "type": "string",
+        "raw": "chara0050_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0050_title",
+        "text_translation": "chara0050_title"
+      },
+      {
+        "type": "string",
+        "raw": "hime0010_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "hime0010_name",
+        "text_translation": "hime0010_name"
+      },
+      {
+        "type": "string",
+        "raw": "hime0010_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "hime0010_title",
+        "text_translation": "hime0010_title"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\n<voice name='ミオ' class='ミオ' src='voice/dm00/3000240b11'>\r\n\"Waaaaaaaaaaaaaaahh!!!\"\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "<voice name='ミオ' class='ミオ' src='voice/dm00/3000240b11'>\r\n\"Waaaaaaaaaaaaaaahh!!!\"",
+        "text_translation": "<voice name='ミオ' class='ミオ' src='voice/dm00/3000240b11'>\r\n\"Waaaaaaaaaaaaaaahh!!!\""
+      },
+      {
+        "type": "string",
+        "raw": "410_1",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "410_1",
+        "text_translation": "410_1"
+      },
+      {
+        "type": "string",
+        "raw": "\"Waaaaaaaaaaaaaaahh!!!\"",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "\"Waaaaaaaaaaaaaaahh!!!\"",
+        "text_translation": "\"Waaaaaaaaaaaaaaahh!!!\""
+      },
+      {
+        "type": "string",
+        "raw": "410_2",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "410_2",
+        "text_translation": "410_2"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ナオ】\r\n<voice name='ナオ' class='ナオ' src='voice/dm00/3000500b13'>\r\n\"Ba...\"\r\n",
+        "speaker_ja": "ナオ",
+        "speaker_en": "ナオ",
+        "voice_name": "ナオ",
+        "voice_class": "ナオ",
+        "voice_src": "voice/dm00/3000500b13",
+        "text_original": "Ba...",
+        "text_translation": "Ba..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000510b07'>\r\n\"Ba?\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000510b07",
+        "text_original": "Ba?",
+        "text_translation": "Ba?"
+      }
+    ]
+  }
+}

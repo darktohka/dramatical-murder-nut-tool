@@ -1,0 +1,1342 @@
+{
+  "_meta": {
+    "batch_id": "20260426_184428",
+    "total_entries": 139,
+    "scenes": [
+      "dm0030"
+    ],
+    "instructions": "Translate each entry's 'text_original' to Hungarian in 'text_translation'.\nRULES:\n1. Keep ALL HTML-like tags (<I>, </I>, <K>, <color=...>, </color>, etc.) INTACT in the translation.\n2. Keep character names in Japanese (//【蒼葉】 etc.) UNCHANGED.\n3. Do NOT translate the 'raw' field, 'speaker_*', or 'voice_*' fields.\n4. Only modify 'text_translation'. Start with a copy of text_original and translate it.\n5. For dialogue type: translate only the spoken text (between quotes).\n6. For narrative type: translate the narrative text.\n7. Maintain character voice: Aoba speaks casually/respectfully, rougher characters use slang, etc.\n8. Important names (Aoba, Koujaku, Noiz, Mink, Clear, Tae, etc.) stay in their English/Japanese form.\n9. After translating, save/update the world_dictionary.json with new terms and character speech notes.\n10. If a string contains \\r\\n, preserve those line breaks.\n11. Preserve any <voice> tags exactly as-is.\n12. For system strings (type='string'): translate the text but keep any format strings like %s intact."
+  },
+  "batch": {
+    "dm0030": [
+      {
+        "type": "string",
+        "raw": "chara0000_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0000_name",
+        "text_translation": "chara0000_name"
+      },
+      {
+        "type": "string",
+        "raw": "Mr. Haga",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Mr. Haga",
+        "text_translation": "Haga úr"
+      },
+      {
+        "type": "string",
+        "raw": "chara0000_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0000_title",
+        "text_translation": "chara0000_title"
+      },
+      {
+        "type": "string",
+        "raw": "I forgot",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I forgot",
+        "text_translation": "Elfelejtettem"
+      },
+      {
+        "type": "string",
+        "raw": "chara0010_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0010_name",
+        "text_translation": "chara0010_name"
+      },
+      {
+        "type": "string",
+        "raw": "chara0010_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0010_title",
+        "text_translation": "chara0010_title"
+      },
+      {
+        "type": "string",
+        "raw": "That thing I asked for",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "That thing I asked for",
+        "text_translation": "Amit kértem"
+      },
+      {
+        "type": "string",
+        "raw": "chara0020_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0020_name",
+        "text_translation": "chara0020_name"
+      },
+      {
+        "type": "string",
+        "raw": "Koujaku",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Koujaku",
+        "text_translation": "Koujaku"
+      },
+      {
+        "type": "string",
+        "raw": "chara0020_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0020_title",
+        "text_translation": "chara0020_title"
+      },
+      {
+        "type": "string",
+        "raw": "This Sunday",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "This Sunday",
+        "text_translation": "Ezen a vasárnapon"
+      },
+      {
+        "type": "string",
+        "raw": "chara0030_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0030_name",
+        "text_translation": "chara0030_name"
+      },
+      {
+        "type": "string",
+        "raw": "Mizuki",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Mizuki",
+        "text_translation": "Mizuki"
+      },
+      {
+        "type": "string",
+        "raw": "chara0030_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0030_title",
+        "text_translation": "chara0030_title"
+      },
+      {
+        "type": "string",
+        "raw": "How are you?",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "How are you?",
+        "text_translation": "Hogy vagy?"
+      },
+      {
+        "type": "string",
+        "raw": "chara0040_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0040_name",
+        "text_translation": "chara0040_name"
+      },
+      {
+        "type": "string",
+        "raw": "Granny",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Granny",
+        "text_translation": "Nagyi"
+      },
+      {
+        "type": "string",
+        "raw": "chara0040_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0040_title",
+        "text_translation": "chara0040_title"
+      },
+      {
+        "type": "string",
+        "raw": "Dinner",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Dinner",
+        "text_translation": "Vacsora"
+      },
+      {
+        "type": "string",
+        "raw": "chara0050_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0050_name",
+        "text_translation": "chara0050_name"
+      },
+      {
+        "type": "string",
+        "raw": "chara0050_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "chara0050_title",
+        "text_translation": "chara0050_title"
+      },
+      {
+        "type": "string",
+        "raw": "The other day",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "The other day",
+        "text_translation": "A minap"
+      },
+      {
+        "type": "string",
+        "raw": "hime0010_name",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "hime0010_name",
+        "text_translation": "hime0010_name"
+      },
+      {
+        "type": "string",
+        "raw": "Damsel in Distress",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Damsel in Distress",
+        "text_translation": "Bajbajutott Hölgyike"
+      },
+      {
+        "type": "string",
+        "raw": "hime0010_title",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "hime0010_title",
+        "text_translation": "hime0010_title"
+      },
+      {
+        "type": "string",
+        "raw": "Please save me",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Please save me",
+        "text_translation": "Kérlek, ments meg"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nWhile stretching, I glance at the digital clock on the counter.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "While stretching, I glance at the digital clock on the counter.",
+        "text_translation": "Nyújtózkodva pillantok a pulton lévő digitális órára."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nThis is Hum-Drum Junk, a shop that carries everything from basic supplies to specialized parts, all at rock-bottom prices.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "This is Hum-Drum Junk, a shop that carries everything from basic supplies to specialized parts, all at rock-bottom prices.",
+        "text_translation": "Ez itt a Hum-Drum Junk, egy bolt, ami mindent árul az alapvető kellékektől a speciális alkatrészekig, mindezt a legalacsonyabb áron."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nThe dorky name was what drew me in. Just how long has it been since I started working here, anyway? A while, that's for sure.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "The dorky name was what drew me in. Just how long has it been since I started working here, anyway? A while, that's for sure.",
+        "text_translation": "A bugyuta név vonzott be. Mióta is dolgozom itt? Egy jó ideje, az biztos."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000010a01'>\r\n\"...Hm? Got a message.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000010a01",
+        "text_original": "...Hm? Got a message.",
+        "text_translation": "...Hm? Jött egy üzenet."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI'm leaning on the counter, spacing out, when the Coil on my arm beeps.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I'm leaning on the counter, spacing out, when the Coil on my arm beeps.",
+        "text_translation": "A pultnak támaszkodva bambulok, amikor a Coil a karomon pittyeg."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nA Coil is like a mobile phone, but better. \r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "A Coil is like a mobile phone, but better. ",
+        "text_translation": "A Coil olyan, mint egy mobiltelefon, csak jobb. "
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nYou can make calls, send texts, watch TV, pay for things, and even use it as an ID―all in one little machine.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "You can make calls, send texts, watch TV, pay for things, and even use it as an ID―all in one little machine.",
+        "text_translation": "Lehet vele telefonálni, üzizni, tévézni, fizetni, és még személyi igazolványként is használni ― egyetlen kis gépben."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000020a01'>\r\n\"Let's see...\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000020a01",
+        "text_original": "Let's see...",
+        "text_translation": "Lássuk csak..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000030a01'>\r\n\"Damsel in Distress?\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000030a01",
+        "text_original": "Damsel in Distress?",
+        "text_translation": "Bajbajutott Hölgyike?"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nIs this some new viral ad?<K>\r\nLike, the adult kind?\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Is this some new viral ad?<K>\r\nLike, the adult kind?",
+        "text_translation": "Ez valami új vírusreklám?<K>\r\nMint, a felnőtt fajta?"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI'm sure the rest of it says something like, \"I'm in trouble. Only a big strong man like you can save me.\"\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I'm sure the rest of it says something like, \"I'm in trouble. Only a big strong man like you can save me.\"",
+        "text_translation": "Biztos a maradék is valami olyasmi, hogy \"Bajban vagyok. Csak egy olyan erős férfi menthet meg, mint maga.\""
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nDelete...\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Delete...",
+        "text_translation": "Törlés..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000040a01'>\r\n\"Gah!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000040a01",
+        "text_original": "Gah!",
+        "text_translation": "Áh!"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nSuddenly, something slams into my side.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Suddenly, something slams into my side.",
+        "text_translation": "Hirtelen valami belém csapódik."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI fall from the chair, and something heavy lands on my back.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I fall from the chair, and something heavy lands on my back.",
+        "text_translation": "Lezuhanok a székről, és valami nehéz a hátamra esik."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nThree voices giggle overhead. I know right away who it is.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Three voices giggle overhead. I know right away who it is.",
+        "text_translation": "Három hang kuncog felettem. Rögtön tudom, kik azok."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ナオ】\r\n<voice name='ナオ' class='ナオ' src='voice/dm00/3000050b13'>\r\n\"Aoba's wide open!\"\r\n",
+        "speaker_ja": "ナオ",
+        "speaker_en": "ナオ",
+        "voice_name": "ナオ",
+        "voice_class": "ナオ",
+        "voice_src": "voice/dm00/3000050b13",
+        "text_original": "Aoba's wide open!",
+        "text_translation": "Aoba teljesen védtelen!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【キオ】\r\n<voice name='キオ' class='キオ' src='voice/dm00/3000060b10'>\r\n\"Like a book!\"\r\n",
+        "speaker_ja": "キオ",
+        "speaker_en": "キオ",
+        "voice_name": "キオ",
+        "voice_class": "キオ",
+        "voice_src": "voice/dm00/3000060b10",
+        "text_original": "Like a book!",
+        "text_translation": "Mint egy nyitott könyv!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ミオ】\r\n<voice name='ミオ' class='ミオ' src='voice/dm00/3000070b11'>\r\n\"So lame!\"\r\n",
+        "speaker_ja": "ミオ",
+        "speaker_en": "ミオ",
+        "voice_name": "ミオ",
+        "voice_class": "ミオ",
+        "voice_src": "voice/dm00/3000070b11",
+        "text_original": "So lame!",
+        "text_translation": "Annyira gáz!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000080a01'>\r\n\"Why you little...!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000080a01",
+        "text_original": "Why you little...!",
+        "text_translation": "Ti kis...!"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nIt's Kio, Nao, and Mio, a trio of siblings from the neighborhood whose only purpose, it seems, is to make my life hell.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "It's Kio, Nao, and Mio, a trio of siblings from the neighborhood whose only purpose, it seems, is to make my life hell.",
+        "text_translation": "Kio, Nao és Mio, a környékbeli hármas ikrek, akiknek egyetlen célja, úgy tűnik, hogy pokollá tegyék az életem."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000090a01'>\r\n\"How many times have I told you this isn't a playground?! Don't you kids listen?!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000090a01",
+        "text_original": "How many times have I told you this isn't a playground?! Don't you kids listen?!",
+        "text_translation": "Hányszor mondtam már, hogy ez nem játszótér?! Nem hallgattok ti rám?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ナオ】\r\n<voice name='ナオ' class='ナオ' src='voice/dm00/3000100b13'>\r\n\"Hey! Aoba's looking at a dirty e-mail!\"\r\n",
+        "speaker_ja": "ナオ",
+        "speaker_en": "ナオ",
+        "voice_name": "ナオ",
+        "voice_class": "ナオ",
+        "voice_src": "voice/dm00/3000100b13",
+        "text_original": "Hey! Aoba's looking at a dirty e-mail!",
+        "text_translation": "Hé! Aoba egy piszkos e-mailt néz!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【キオ】\r\n<voice name='キオ' class='キオ' src='voice/dm00/3000110b10'>\r\n\"Huh?!\"\r\n",
+        "speaker_ja": "キオ",
+        "speaker_en": "キオ",
+        "voice_name": "キオ",
+        "voice_class": "キオ",
+        "voice_src": "voice/dm00/3000110b10",
+        "text_original": "Huh?!",
+        "text_translation": "Mi?!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ミオ】\r\n<voice name='ミオ' class='ミオ' src='voice/dm00/3000120b11'>\r\n\"No way!\"\r\n",
+        "speaker_ja": "ミオ",
+        "speaker_en": "ミオ",
+        "voice_name": "ミオ",
+        "voice_class": "ミオ",
+        "voice_src": "voice/dm00/3000120b11",
+        "text_original": "No way!",
+        "text_translation": "Ne már!"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nNao must've gotten a look at my Coil. The other two climb up my back, trying to get a peek.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Nao must've gotten a look at my Coil. The other two climb up my back, trying to get a peek.",
+        "text_translation": "Nao biztos meglátta a Coil-omat. A másik kettő felmászik a hátamra, hogy benézzenek."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nCan't... breathe...!\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Can't... breathe...!",
+        "text_translation": "Nem... kapok... levegőt...!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000130a01'>\r\n\"Get off me, you idiots!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000130a01",
+        "text_original": "Get off me, you idiots!",
+        "text_translation": "Takarodjatok le rólam, idióták!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ナオ】\r\n<voice name='ナオ' class='ナオ' src='voice/dm00/3000140b13'>\r\n\"Dirty e-mail! Dirty e-mail! Aoba's a pervert!\"\r\n",
+        "speaker_ja": "ナオ",
+        "speaker_en": "ナオ",
+        "voice_name": "ナオ",
+        "voice_class": "ナオ",
+        "voice_src": "voice/dm00/3000140b13",
+        "text_original": "Dirty e-mail! Dirty e-mail! Aoba's a pervert!",
+        "text_translation": "Piszkos e-mail! Piszkos e-mail! Aoba egy perverz!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ミオ】\r\n<voice name='ミオ' class='ミオ' src='voice/dm00/3000150b11'>\r\n\"Grown-ups are dirty!\"\r\n",
+        "speaker_ja": "ミオ",
+        "speaker_en": "ミオ",
+        "voice_name": "ミオ",
+        "voice_class": "ミオ",
+        "voice_src": "voice/dm00/3000150b11",
+        "text_original": "Grown-ups are dirty!",
+        "text_translation": "A felnőttek piszkosak!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【キオ】\r\n<voice name='キオ' class='キオ' src='voice/dm00/3000160b10'>\r\n\"Nuh-uh! I bet it's someone wanting to buy bad stuff! 'Cuz this shop is sketchy!\"\r\n",
+        "speaker_ja": "キオ",
+        "speaker_en": "キオ",
+        "voice_name": "キオ",
+        "voice_class": "キオ",
+        "voice_src": "voice/dm00/3000160b10",
+        "text_original": "Nuh-uh! I bet it's someone wanting to buy bad stuff! 'Cuz this shop is sketchy!",
+        "text_translation": "Dehogy! Fogadok, hogy valaki rossz dolgokat akar venni! Mer' ez a bolt gyanús!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ナオ】\r\n<voice name='ナオ' class='ナオ' src='voice/dm00/3000170b13'>\r\n\"Sketchyyy! Sketchyyy!!\"\r\n",
+        "speaker_ja": "ナオ",
+        "speaker_en": "ナオ",
+        "voice_name": "ナオ",
+        "voice_class": "ナオ",
+        "voice_src": "voice/dm00/3000170b13",
+        "text_original": "Sketchyyy! Sketchyyy!!",
+        "text_translation": "Gyanúúúúús! Gyanúúúúús!!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ミオ】\r\n<voice name='ミオ' class='ミオ' src='voice/dm00/3000180b11'>\r\n\"This shop sucks!\"\r\n",
+        "speaker_ja": "ミオ",
+        "speaker_en": "ミオ",
+        "voice_name": "ミオ",
+        "voice_class": "ミオ",
+        "voice_src": "voice/dm00/3000180b11",
+        "text_original": "This shop sucks!",
+        "text_translation": "Ez a bolt szívás!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000190a01'>\r\n\"Ugh... Guh.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000190a01",
+        "text_original": "Ugh... Guh.",
+        "text_translation": "Uh... Ah."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【キオ】\r\n<voice name='キオ' class='キオ' src='voice/dm00/3000200b10'>\r\n\"I know! Let's arrest Aoba for being perverted and sketch!\"\r\n",
+        "speaker_ja": "キオ",
+        "speaker_en": "キオ",
+        "voice_name": "キオ",
+        "voice_class": "キオ",
+        "voice_src": "voice/dm00/3000200b10",
+        "text_original": "I know! Let's arrest Aoba for being perverted and sketch!",
+        "text_translation": "Tudom! Tartóztassuk le Aobát perverzségért és gyanússágért!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ミオ】\r\n<voice name='ミオ' class='ミオ' src='voice/dm00/3000210b11'>\r\n\"Yeah!\"\r\n",
+        "speaker_ja": "ミオ",
+        "speaker_en": "ミオ",
+        "voice_name": "ミオ",
+        "voice_class": "ミオ",
+        "voice_src": "voice/dm00/3000210b11",
+        "text_original": "Yeah!",
+        "text_translation": "Igen!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ナオ】\r\n<voice name='ナオ' class='ナオ' src='voice/dm00/3000220b13'>\r\n\"You're under arreeeest!\"\r\n",
+        "speaker_ja": "ナオ",
+        "speaker_en": "ナオ",
+        "voice_name": "ナオ",
+        "voice_class": "ナオ",
+        "voice_src": "voice/dm00/3000220b13",
+        "text_original": "You're under arreeeest!",
+        "text_translation": "Letartóóóóóztatva!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000230a01'>\r\n\"Guh, ugh... Get off me already, you braaaaaaaaats!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000230a01",
+        "text_original": "Guh, ugh... Get off me already, you braaaaaaaaats!",
+        "text_translation": "Ah, uh... Takarodjatok már le rólam, ti kölkööök!"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\n<voice name='ミオ' class='ミオ' src='voice/dm00/3000240b11'>\r\n\"Waaaaaaaaaaaaaaahh!!!\"\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "<voice name='ミオ' class='ミオ' src='voice/dm00/3000240b11'>\r\n\"Waaaaaaaaaaaaaaahh!!!\"",
+        "text_translation": "<voice name='ミオ' class='ミオ' src='voice/dm00/3000240b11'>\r\n\"Waaaaaaaaaaaaaaahh!!!\""
+      },
+      {
+        "type": "string",
+        "raw": "410_1",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "410_1",
+        "text_translation": "410_1"
+      },
+      {
+        "type": "string",
+        "raw": "\"Waaaaaaaaaaaaaaahh!!!\"",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "\"Waaaaaaaaaaaaaaahh!!!\"",
+        "text_translation": "\"Waaaaaaaaaaaaaaahh!!!\""
+      },
+      {
+        "type": "string",
+        "raw": "410_2",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "410_2",
+        "text_translation": "410_2"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI jump up, shaking them off. Not gonna hold back just 'cause they're kids.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I jump up, shaking them off. Not gonna hold back just 'cause they're kids.",
+        "text_translation": "Felugrom, lerázva őket. Nem fogok visszafogni magam csak azért, mert gyerekek."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nIf I thought scolding them would accomplish anything, I'd do it. But this bunch doesn't give a rat's ass what I have to say.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "If I thought scolding them would accomplish anything, I'd do it. But this bunch doesn't give a rat's ass what I have to say.",
+        "text_translation": "Ha azt gondolnám, hogy a leszidásuk bármit is érne, megtenném. De ez a banda tesz arr' mindenre, amit mondok."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ナオ】\r\n<voice name='ナオ' class='ナオ' src='voice/dm00/3000270b13'>\r\n\"Hey! What's that thing on top of the shelf?\"\r\n",
+        "speaker_ja": "ナオ",
+        "speaker_en": "ナオ",
+        "voice_name": "ナオ",
+        "voice_class": "ナオ",
+        "voice_src": "voice/dm00/3000270b13",
+        "text_original": "Hey! What's that thing on top of the shelf?",
+        "text_translation": "Hé! Mi az a cucc a polc tetején?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【キオ】\r\n<voice name='キオ' class='キオ' src='voice/dm00/3000280b10'>\r\n\"It's probably for beating people up!\"\r\n",
+        "speaker_ja": "キオ",
+        "speaker_en": "キオ",
+        "voice_name": "キオ",
+        "voice_class": "キオ",
+        "voice_src": "voice/dm00/3000280b10",
+        "text_original": "It's probably for beating people up!",
+        "text_translation": "Valószínűleg embereket vernek meg vele!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ミオ】\r\n<voice name='ミオ' class='ミオ' src='voice/dm00/3000290b11'>\r\n\"That's scary! Boys are mean!\"\r\n",
+        "speaker_ja": "ミオ",
+        "speaker_en": "ミオ",
+        "voice_name": "ミオ",
+        "voice_class": "ミオ",
+        "voice_src": "voice/dm00/3000290b11",
+        "text_original": "That's scary! Boys are mean!",
+        "text_translation": "Az ijesztő! A fiúk gonoszak!"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nAs I expected, their attention has already moved on to other things.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "As I expected, their attention has already moved on to other things.",
+        "text_translation": "Ahogy vártam, a figyelmük már másfelé jár."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000300a01'>\r\n\"You guys... Oh crap!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000300a01",
+        "text_original": "You guys... Oh crap!",
+        "text_translation": "Srácok... Oh, a francba!"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nThe screen of my Coil catches my eye.\r\n<I>Download complete.</I> The hell?\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "The screen of my Coil catches my eye.\r\n<I>Download complete.</I> The hell?",
+        "text_translation": "A Coil-om képernyője megakad a szemem.\r\n<I>Letöltés kész.</I> Mi a franc?"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI do recall it making a weird noise earlier...\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I do recall it making a weird noise earlier...",
+        "text_translation": "Mintha korábban furcsa hangot adott volna..."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nMaybe I accidentally pushed a button while I was wrestling with the brats.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Maybe I accidentally pushed a button while I was wrestling with the brats.",
+        "text_translation": "Talán véletlenül megnyomtam egy gombot, miközben a kölykökkel birkóztam."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI hope I didn't download some weird program...\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I hope I didn't download some weird program...",
+        "text_translation": "Remélem nem töltöttem le valami fura programot..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000310a01'>\r\n\"Just what I need...\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000310a01",
+        "text_original": "Just what I need...",
+        "text_translation": "Pont erre volt szükségem..."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nBefore I can investigate, the old-fashioned bell on the front door rings.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Before I can investigate, the old-fashioned bell on the front door rings.",
+        "text_translation": "Mielőtt megvizsgálhatnám, megszólal a régimódi csengő a bejárati ajtón."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000320b07'>\r\n\"Phew, the deliveries were all over the place today.\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000320b07",
+        "text_original": "Phew, the deliveries were all over the place today.",
+        "text_translation": "Fú, a kézbesítések ma mindenhol voltak, csak itt nem."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nIt's Mr. Haga, the owner.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "It's Mr. Haga, the owner.",
+        "text_translation": "Haga úr az, a tulaj."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000330b07'>\r\n\"Sorry I took so long, Aoba...\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000330b07",
+        "text_original": "Sorry I took so long, Aoba...",
+        "text_translation": "Elnézést, hogy ilyen sokáig tartott, Aoba..."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nMr. Haga's smile vanishes as soon as he sees the kids.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Mr. Haga's smile vanishes as soon as he sees the kids.",
+        "text_translation": "Haga úr mosolya eltűnik, amint meglátja a gyerekeket."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI guess that's the natural reaction when you consider the kind of damage they always do.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I guess that's the natural reaction when you consider the kind of damage they always do.",
+        "text_translation": "Gondolom, ez a természetes reakció, ha figyelembe vesszük a károkat, amiket mindig okoznak."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000340b07'>\r\n\"...Oh, it's you three. Hello.\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000340b07",
+        "text_original": "...Oh, it's you three. Hello.",
+        "text_translation": "...Ó, ti vagytok azok. Sziasztok."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ナオ】\r\n<voice name='ナオ' class='ナオ' src='voice/dm00/3000350b13'>\r\n\"Kio, grab that thing.\"\r\n",
+        "speaker_ja": "ナオ",
+        "speaker_en": "ナオ",
+        "voice_name": "ナオ",
+        "voice_class": "ナオ",
+        "voice_src": "voice/dm00/3000350b13",
+        "text_original": "Kio, grab that thing.",
+        "text_translation": "Kio, kapd el azt a cuccot."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【キオ】\r\n<voice name='キオ' class='キオ' src='voice/dm00/3000360b10'>\r\n\"Wait a sec. Here we... Hiya!\"\r\n",
+        "speaker_ja": "キオ",
+        "speaker_en": "キオ",
+        "voice_name": "キオ",
+        "voice_class": "キオ",
+        "voice_src": "voice/dm00/3000360b10",
+        "text_original": "Wait a sec. Here we... Hiya!",
+        "text_translation": "Várj egy kicsit. Na, akkor... Hüha!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ミオ】\r\n<voice name='ミオ' class='ミオ' src='voice/dm00/3000370b11'>\r\n\"You're too short!\"\r\n",
+        "speaker_ja": "ミオ",
+        "speaker_en": "ミオ",
+        "voice_name": "ミオ",
+        "voice_class": "ミオ",
+        "voice_src": "voice/dm00/3000370b11",
+        "text_original": "You're too short!",
+        "text_translation": "Túl alacsony vagy!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【キオ】\r\n<voice name='キオ' class='キオ' src='voice/dm00/3000380b10'>\r\n\"What'd you say?!\"\r\n",
+        "speaker_ja": "キオ",
+        "speaker_en": "キオ",
+        "voice_name": "キオ",
+        "voice_class": "キオ",
+        "voice_src": "voice/dm00/3000380b10",
+        "text_original": "What'd you say?!",
+        "text_translation": "Mit mondtál?!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000390b07'>\r\n\"N-Now children, it's dangerous to play inside the shop. You might get hurt.\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000390b07",
+        "text_original": "N-Now children, it's dangerous to play inside the shop. You might get hurt.",
+        "text_translation": "N-Na gyerekek, veszélyes a boltban játszani. Megsérülhettek."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nBut the brats aren't listening.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "But the brats aren't listening.",
+        "text_translation": "De a kölkök nem figyelnek."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【キオ】\r\n<voice name='キオ' class='キオ' src='voice/dm00/3000400b10'>\r\n\"Just a little more... Yah!\"\r\n",
+        "speaker_ja": "キオ",
+        "speaker_en": "キオ",
+        "voice_name": "キオ",
+        "voice_class": "キオ",
+        "voice_src": "voice/dm00/3000400b10",
+        "text_original": "Just a little more... Yah!",
+        "text_translation": "Még egy kicsit... Hupp!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000410b07'>\r\n\"Ch-Children!\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000410b07",
+        "text_original": "Ch-Children!",
+        "text_translation": "Gy-Gyerekek!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【キオ】\r\n<voice name='キオ' class='キオ' src='voice/dm00/3000420b10'>\r\n\"Aaagh! You're so annoying!\"\r\n",
+        "speaker_ja": "キオ",
+        "speaker_en": "キオ",
+        "voice_name": "キオ",
+        "voice_class": "キオ",
+        "voice_src": "voice/dm00/3000420b10",
+        "text_original": "Aaagh! You're so annoying!",
+        "text_translation": "Áááágh! Annyira idegesítő vagy!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ナオ】\r\n<voice name='ナオ' class='ナオ' src='voice/dm00/3000430b13'>\r\n\"Shut up, baldyyy!\"\r\n",
+        "speaker_ja": "ナオ",
+        "speaker_en": "ナオ",
+        "voice_name": "ナオ",
+        "voice_class": "ナオ",
+        "voice_src": "voice/dm00/3000430b13",
+        "text_original": "Shut up, baldyyy!",
+        "text_translation": "Fogd be, kopaszka!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【キオ】\r\n<voice name='キオ' class='キオ' src='voice/dm00/3000440b10'>\r\n\"...Ah.\"\r\n",
+        "speaker_ja": "キオ",
+        "speaker_en": "キオ",
+        "voice_name": "キオ",
+        "voice_class": "キオ",
+        "voice_src": "voice/dm00/3000440b10",
+        "text_original": "...Ah.",
+        "text_translation": "...Á."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ミオ】\r\n<voice name='ミオ' class='ミオ' src='voice/dm00/3000450b11'>\r\n\"Oops.\"\r\n",
+        "speaker_ja": "ミオ",
+        "speaker_en": "ミオ",
+        "voice_name": "ミオ",
+        "voice_class": "ミオ",
+        "voice_src": "voice/dm00/3000450b11",
+        "text_original": "Oops.",
+        "text_translation": "Hoppá."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000460a01'>\r\n\"Uh-oh.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000460a01",
+        "text_original": "Uh-oh.",
+        "text_translation": "Hoppá."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nOh boy...\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Oh boy...",
+        "text_translation": "Oh, hát..."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nThe temperature in the room suddenly drops ten degrees.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "The temperature in the room suddenly drops ten degrees.",
+        "text_translation": "A szoba hőmérséklete hirtelen tíz fokot zuhan."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000470b07'>\r\n\"...Dear, sweet children, I hate to be a bother...\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000470b07",
+        "text_original": "...Dear, sweet children, I hate to be a bother...",
+        "text_translation": "...Drága, kedves gyermekeim, nem szeretnék alkalmatlankodni..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000480b07'>\r\n\"But what did you just say?\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000480b07",
+        "text_original": "But what did you just say?",
+        "text_translation": "De mit is mondtál az előbb?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000490b07'>\r\n\"Come on, say it again! The first syllable was... ba?\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000490b07",
+        "text_original": "Come on, say it again! The first syllable was... ba?",
+        "text_translation": "Gyerünk, mondd még egyszer! Az első szótag... ba?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ナオ】\r\n<voice name='ナオ' class='ナオ' src='voice/dm00/3000500b13'>\r\n\"Ba...\"\r\n",
+        "speaker_ja": "ナオ",
+        "speaker_en": "ナオ",
+        "voice_name": "ナオ",
+        "voice_class": "ナオ",
+        "voice_src": "voice/dm00/3000500b13",
+        "text_original": "Ba...",
+        "text_translation": "Ba..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000510b07'>\r\n\"Ba?\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000510b07",
+        "text_original": "Ba?",
+        "text_translation": "Ba?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ナオ】\r\n<voice name='ナオ' class='ナオ' src='voice/dm00/3000520b13'>\r\n\"Ba... Ba... Bad! I feel bad! My stomach hurts, so... I'm going home!\"\r\n",
+        "speaker_ja": "ナオ",
+        "speaker_en": "ナオ",
+        "voice_name": "ナオ",
+        "voice_class": "ナオ",
+        "voice_src": "voice/dm00/3000520b13",
+        "text_original": "Ba... Ba... Bad! I feel bad! My stomach hurts, so... I'm going home!",
+        "text_translation": "Ba... Ba... Rossz! Rosszul vagyok! Fáj a hasam, úgyhogy... Hazamegyek!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【キオ】\r\n<voice name='キオ' class='キオ' src='voice/dm00/3000530b10'>\r\n\"Yeah, let's go!\"\r\n",
+        "speaker_ja": "キオ",
+        "speaker_en": "キオ",
+        "voice_name": "キオ",
+        "voice_class": "キオ",
+        "voice_src": "voice/dm00/3000530b10",
+        "text_original": "Yeah, let's go!",
+        "text_translation": "Igen, menjünk!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【ミオ】\r\n<voice name='ミオ' class='ミオ' src='voice/dm00/3000540b11'>\r\n\"Let's go!\"\r\n",
+        "speaker_ja": "ミオ",
+        "speaker_en": "ミオ",
+        "voice_name": "ミオ",
+        "voice_class": "ミオ",
+        "voice_src": "voice/dm00/3000540b11",
+        "text_original": "Let's go!",
+        "text_translation": "Menjünk!"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nThe evil trio dashes from the store.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "The evil trio dashes from the store.",
+        "text_translation": "A gonosz trió kirohan a boltból."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000550b07'>\r\n\"...Ba...? What came after ba... Ba what...?\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000550b07",
+        "text_original": "...Ba...? What came after ba... Ba what...?",
+        "text_translation": "...Ba...? Mi jött a ba után... Ba mi...?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000560a01'>\r\n\"Hey, boss! I just remembered. Good news!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000560a01",
+        "text_original": "Hey, boss! I just remembered. Good news!",
+        "text_translation": "Hé, főnök! Most jutott eszembe. Jó hír!"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI scramble for the words that'll snap him out of it.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I scramble for the words that'll snap him out of it.",
+        "text_translation": "Töröm a fejem a szavakon, amik kimozdítják ebből."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000570a01'>\r\n\"We've been getting tons of orders for the S series A parts!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000570a01",
+        "text_original": "We've been getting tons of orders for the S series A parts!",
+        "text_translation": "Rengeteg rendelésünk van az S sorozat A alkatrészeire!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000580b07'>\r\n\"...Parts?\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000580b07",
+        "text_original": "...Parts?",
+        "text_translation": "...Alkatrészek?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000590a01'>\r\n\"Yes! You're amazing! It's just like you said! Sales are up fifty percent from last month!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000590a01",
+        "text_original": "Yes! You're amazing! It's just like you said! Sales are up fifty percent from last month!",
+        "text_translation": "Igen! Ön zseniális! Pont ahogy mondta! A bevételek ötven százalékkal nőttek a múlt hónaphoz képest!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000600b07'>\r\n\"Oh... that's good...\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000600b07",
+        "text_original": "Oh... that's good...",
+        "text_translation": "Ó... az jó..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000610a01'>\r\n\"Yes it is! Things are looking up! Sales are doubling!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000610a01",
+        "text_original": "Yes it is! Things are looking up! Sales are doubling!",
+        "text_translation": "Igenis! Felfelé ívelünk! Duplázódnak az eladások!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000620b07'>\r\n\"Sales are... doubling?!\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000620b07",
+        "text_original": "Sales are... doubling?!",
+        "text_translation": "Duplázódnak... az eladások?!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000630b07'>\r\n\"Well, that <i>is</I> good news.\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000630b07",
+        "text_original": "Well, that <i>is</I> good news.",
+        "text_translation": "Nos, az <i>azért</I> jó hír."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000640b07'>\r\n\"We should stock some more if they're selling that well.\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000640b07",
+        "text_original": "We should stock some more if they're selling that well.",
+        "text_translation": "Többet kellene rendelnünk, ha ilyen jól fogynak."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI breathe a sigh of relief. That was close. There's no telling what Mr. Haga might do once something sets him off.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I breathe a sigh of relief. That was close. There's no telling what Mr. Haga might do once something sets him off.",
+        "text_translation": "Megkönnyebbülten fellélegzek. Ez szoros volt. Ki tudja, mit tesz Haga úr, ha valami kihozza a sodrából."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nFinally calm, he straightens his glasses and gives me a tired smile.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Finally calm, he straightens his glasses and gives me a tired smile.",
+        "text_translation": "Végre lenyugodva, megigazítja a szemüvegét és fáradt mosolyt küld felém."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000650b07'>\r\n\"Goodness... Those children are nothing but trouble, aren't they?\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000650b07",
+        "text_original": "Goodness... Those children are nothing but trouble, aren't they?",
+        "text_translation": "Jó ég... Azok a gyerekek csak a bajt hozzák, ugye?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000660a01'>\r\n\"Y-Yeah. They really are.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000660a01",
+        "text_original": "Y-Yeah. They really are.",
+        "text_translation": "I-Igen. Azok bizony."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000670b07'>\r\n\"They might be cute if they weren't such troublemakers...\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000670b07",
+        "text_original": "They might be cute if they weren't such troublemakers...",
+        "text_translation": "Aranyosak lehetnének, ha nem lennének ilyen bajkeverők..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000680a01'>\r\n\"You said it!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000680a01",
+        "text_original": "You said it!",
+        "text_translation": "Azt mondja!"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nNo matter how many times I've seen it happen, it's always startling when his personality does a 180 like that.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "No matter how many times I've seen it happen, it's always startling when his personality does a 180 like that.",
+        "text_translation": "Akárhányszor látom megtörténni, mindig megdöbbentő, amikor a személyisége 180 fokos fordulatot vesz."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000690b07'>\r\n\"Oh, right.\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000690b07",
+        "text_original": "Oh, right.",
+        "text_translation": "Ja, igen."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nMr. Haga walks to the counter and grabs a paper bag from the floor.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Mr. Haga walks to the counter and grabs a paper bag from the floor.",
+        "text_translation": "Haga úr a pult felé indul és felvesz egy papírzacskót a padlóról."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000700b07'>\r\n\"I hate to ask you to do this, but would you mind dropping this off with the courier service? You can head on home after that.\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000700b07",
+        "text_original": "I hate to ask you to do this, but would you mind dropping this off with the courier service? You can head on home after that.",
+        "text_translation": "Utálok ilyet kérni, de elvinnéd ezt a futárszolgálathoz? Utána mehetsz haza."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000710a01'>\r\n\"Are you sure?\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000710a01",
+        "text_original": "Are you sure?",
+        "text_translation": "Biztos?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000720b07'>\r\n\"Yes. In fact, I'm expecting someone soon, so I thought I'd close up early today.\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000720b07",
+        "text_original": "Yes. In fact, I'm expecting someone soon, so I thought I'd close up early today.",
+        "text_translation": "Igen. Tulajdonképpen várok valakit, úgyhogy azt gondoltam, ma korábban bezárok."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000730a01'>\r\n\"I'll take care of it.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000730a01",
+        "text_original": "I'll take care of it.",
+        "text_translation": "Elintézem."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI shoulder my bag and take the package from Mr. Haga.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I shoulder my bag and take the package from Mr. Haga.",
+        "text_translation": "Vállra kapom a táskám, és átveszem a csomagot Haga úrtól."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nFrom the label, it looks like it's going pretty far. Fortunately, getting it there is the courier's job, not mine.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "From the label, it looks like it's going pretty far. Fortunately, getting it there is the courier's job, not mine.",
+        "text_translation": "A címke alapján elég messzire megy. Szerencsére a célba juttatás a futár dolga, nem az enyém."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/3000740a01'>\r\n\"I'm off, then. See you tomorrow.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/3000740a01",
+        "text_original": "I'm off, then. See you tomorrow.",
+        "text_translation": "Akkor én megyek. Holnap találkozunk."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【羽賀】\r\n<voice name='羽賀' class='羽賀' src='voice/dm00/3000750b07'>\r\n\"See you tomorrow. Be careful.\"\r\n",
+        "speaker_ja": "羽賀",
+        "speaker_en": "Haga",
+        "voice_name": "羽賀",
+        "voice_class": "羽賀",
+        "voice_src": "voice/dm00/3000750b07",
+        "text_original": "See you tomorrow. Be careful.",
+        "text_translation": "Holnap találkozunk. Vigyázz magára."
+      }
+    ]
+  }
+}

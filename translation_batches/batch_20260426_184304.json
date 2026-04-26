@@ -1,0 +1,454 @@
+{
+  "_meta": {
+    "batch_id": "20260426_184304",
+    "total_entries": 43,
+    "scenes": [
+      "dm0020"
+    ],
+    "instructions": "Translate each entry's 'text_original' to Hungarian in 'text_translation'.\nRULES:\n1. Keep ALL HTML-like tags (<I>, </I>, <K>, <color=...>, </color>, etc.) INTACT in the translation.\n2. Keep character names in Japanese (//【蒼葉】 etc.) UNCHANGED.\n3. Do NOT translate the 'raw' field, 'speaker_*', or 'voice_*' fields.\n4. Only modify 'text_translation'. Start with a copy of text_original and translate it.\n5. For dialogue type: translate only the spoken text (between quotes).\n6. For narrative type: translate the narrative text.\n7. Maintain character voice: Aoba speaks casually/respectfully, rougher characters use slang, etc.\n8. Important names (Aoba, Koujaku, Noiz, Mink, Clear, Tae, etc.) stay in their English/Japanese form.\n9. After translating, save/update the world_dictionary.json with new terms and character speech notes.\n10. If a string contains \\r\\n, preserve those line breaks.\n11. Preserve any <voice> tags exactly as-is.\n12. For system strings (type='string'): translate the text but keep any format strings like %s intact."
+  },
+  "batch": {
+    "dm0020": [
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000010a01'>\r\n\"Üdvözlöm, köszönjük, hogy a Hum-Drum Junkot hívta. Miben segíthetek?\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000010a01",
+        "text_original": "Üdvözlöm, köszönjük, hogy a Hum-Drum Junkot hívta. Miben segíthetek?",
+        "text_translation": "Üdvözlöm, köszönjük, hogy a Hum-Drum Junkot hívta. Miben segíthetek?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000020e01'>\r\n\"Ööö... lenne egy gyors kérdésem.\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000020e01",
+        "text_original": "Ööö... lenne egy gyors kérdésem.",
+        "text_translation": "Ööö... lenne egy gyors kérdésem."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000030a01'>\r\n\"Csak rajta.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000030a01",
+        "text_original": "Csak rajta.",
+        "text_translation": "Csak rajta."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000040e01'>\r\n\"Do you carry custom parts for S-II type Allmates?\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000040e01",
+        "text_original": "Do you carry custom parts for S-II type Allmates?",
+        "text_translation": "Vannak-e alkatrészeik S-II típusú Allmate-okhoz?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000050a01'>\r\n\"Yes we do. We happen to have some in stock right now.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000050a01",
+        "text_original": "Yes we do. We happen to have some in stock right now.",
+        "text_translation": "Igen, van. Épp most van néhány raktáron."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000060e01'>\r\n\"Oh, really? I see. Thank you very much.\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000060e01",
+        "text_original": "Oh, really? I see. Thank you very much.",
+        "text_translation": "Ó, tényleg? Értem. Nagyon köszönöm."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000070a01'>\r\n\"Would you like to place an order?\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000070a01",
+        "text_original": "Would you like to place an order?",
+        "text_translation": "Szeretne rendelni?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000080e01'>\r\n\"Oh, no. Um, well...\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000080e01",
+        "text_original": "Oh, no. Um, well...",
+        "text_translation": "Ó, nem. Ööö, hát..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000090a01'>\r\n\"Sir?\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000090a01",
+        "text_original": "Sir?",
+        "text_translation": "Uram?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000100e01'>\r\n\"Well, I know how this is going to sound, but...\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000100e01",
+        "text_original": "Well, I know how this is going to sound, but...",
+        "text_translation": "Tudom, hogy ez furán fog hangzani, de..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000110a01'>\r\n\"Yes?\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000110a01",
+        "text_original": "Yes?",
+        "text_translation": "Igen?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000120e01'>\r\n\"I was wondering if maybe... we could meet up after work today?\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000120e01",
+        "text_original": "I was wondering if maybe... we could meet up after work today?",
+        "text_translation": "Arra gondoltam, hogy talán... találkozhatnánk ma munka után?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000130a01'>\r\n\"...Excuse me?\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000130a01",
+        "text_original": "...Excuse me?",
+        "text_translation": "...Elnézést?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000140e01'>\r\n\"Oh, no, um, how should I put it... It's that voice. You have a very... nice voice, is all...\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000140e01",
+        "text_original": "Oh, no, um, how should I put it... It's that voice. You have a very... nice voice, is all...",
+        "text_translation": "Ó, nem, ööö, hogy is mondjam... Ez a hang. Olyan... szép hangja van, ennyi az egész..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000150a01'>\r\n\"...Oh, thank you. I'm very flattered. By the way, sir, I just thought of something that might interest you.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000150a01",
+        "text_original": "...Oh, thank you. I'm very flattered. By the way, sir, I just thought of something that might interest you.",
+        "text_translation": "...Ó, köszönöm. Nagyon hízelgő. Egyébként, uram, eszembe jutott valami, ami érdekelheti."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000160e01'>\r\n\"Oh, sure...\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000160e01",
+        "text_original": "Oh, sure...",
+        "text_translation": "Ó, persze..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000170a01'>\r\n\"You mentioned S-II type custom parts. It turns out we're expecting a shipment of brand-new parts for that series soon.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000170a01",
+        "text_original": "You mentioned S-II type custom parts. It turns out we're expecting a shipment of brand-new parts for that series soon.",
+        "text_translation": "Említette az S-II típusú egyedi alkatrészeket. Úgy néz ki, hamarosan várunk egy szállítmány vadonatúj alkatrészt abból a sorozatból."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000180e01'>\r\n\"Uh-huh...\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000180e01",
+        "text_original": "Uh-huh...",
+        "text_translation": "Ő-hű..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000190a01'>\r\n\"And we just so happen to be accepting preorders, but only for our most loyal customers. Would you be interested?\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000190a01",
+        "text_original": "And we just so happen to be accepting preorders, but only for our most loyal customers. Would you be interested?",
+        "text_translation": "És éppen előrendeléseket fogadunk, de csak a leglojálisabb vásárlóinknak. Érdekelné?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000200a01'>\r\n\"It looks like they're going to be popular. I wouldn't be surprised if they sell out right away. If you preorder, you won't have to worry about missing out.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000200a01",
+        "text_original": "It looks like they're going to be popular. I wouldn't be surprised if they sell out right away. If you preorder, you won't have to worry about missing out.",
+        "text_translation": "Úgy tűnik, népszerűek lesznek. Nem lepne meg, ha azonnal elfogynának. Ha előrendeli, nem kell aggódnia, hogy lemarad."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000210e01'>\r\n\"Oh, but, um...\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000210e01",
+        "text_original": "Oh, but, um...",
+        "text_translation": "Ó, de, ööö..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000220a01'>\r\n\"Of course, because this opportunity is only for our most special customers, if you do place a preorder... I could do a little something <i>extra</i> for you.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000220a01",
+        "text_original": "Of course, because this opportunity is only for our most special customers, if you do place a preorder... I could do a little something <i>extra</i> for you.",
+        "text_translation": "Persze, mivel ez a lehetőség csak a legkülönlegesebb ügyfeleinknek szól, ha lead egy előrendelést... tehetnék egy kis <i>pluszt</i> az ön számára."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000230e01'>\r\n\"E-Extra?\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000230e01",
+        "text_original": "E-Extra?",
+        "text_translation": "E-Extra?"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000240a01'>\r\n\"Yes... <I>extra.</I>\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000240a01",
+        "text_original": "Yes... <I>extra.</I>",
+        "text_translation": "Igen... <I>extrát.</I>"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000250e01'>\r\n\"O-Oh, then by all means! I'll preorder!\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000250e01",
+        "text_original": "O-Oh, then by all means! I'll preorder!",
+        "text_translation": "Ó-Ó, akkor feltétlenül! Előrendelem!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000260a01'>\r\n\"Fantastic! If you could just send your personal data over...\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000260a01",
+        "text_original": "Fantastic! If you could just send your personal data over...",
+        "text_translation": "Fantasztikus! Ha elküldené a személyes adatait..."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000270a01'>\r\n\"...Thank you very much! Your preorder has been placed.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000270a01",
+        "text_original": "...Thank you very much! Your preorder has been placed.",
+        "text_translation": "...Nagyon köszönöm! Az előrendelését rögzítettük."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000280a01'>\r\n\"We hope you'll continue shopping with us in the future!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000280a01",
+        "text_original": "We hope you'll continue shopping with us in the future!",
+        "text_translation": "Reméljük, hogy a jövőben is nálunk vásárol!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【電話の人】\r\n<voice name='電話の人' class='電話の人' src='voice/dm00/2000290e01'>\r\n\"Of course!\"\r\n",
+        "speaker_ja": "電話の人",
+        "speaker_en": "Person on Phone",
+        "voice_name": "電話の人",
+        "voice_class": "電話の人",
+        "voice_src": "voice/dm00/2000290e01",
+        "text_original": "Of course!",
+        "text_translation": "Persze!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000300a01'>\r\n\"Thanks!\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000300a01",
+        "text_original": "Thanks!",
+        "text_translation": "Köszi!"
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000310a01'>\r\n\"...Haa.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000310a01",
+        "text_original": "...Haa.",
+        "text_translation": "...Haa."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI hang up the phone and let out a huge sigh.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I hang up the phone and let out a huge sigh.",
+        "text_translation": "I hang up the phone and let out a huge sigh."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nEven when I know what they're up to, dealing with customers who want something <I>other</I> than spare parts is always a pain.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Even when I know what they're up to, dealing with customers who want something <I>other</I> than spare parts is always a pain.",
+        "text_translation": "Even when I know what they're up to, dealing with customers who want something <I>other</I> than spare parts is always a pain."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\n<I>Your voice is so wonderful, I just have to meet you.</I>\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "<I>Your voice is so wonderful, I just have to meet you.</I>",
+        "text_translation": "<I>Your voice is so wonderful, I just have to meet you.</I>"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nI get that sort of thing over the phone surprisingly often.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "I get that sort of thing over the phone surprisingly often.",
+        "text_translation": "I get that sort of thing over the phone surprisingly often."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nJust hearing my voice makes them want to meet me...<K>\r\nWhat kind of guy says that to another guy?\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Just hearing my voice makes them want to meet me...<K>\r\nWhat kind of guy says that to another guy?",
+        "text_translation": "Just hearing my voice makes them want to meet me...<K>\r\nWhat kind of guy says that to another guy?"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nIn the beginning, I just shrugged it off, but it really started to bother me after a while.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "In the beginning, I just shrugged it off, but it really started to bother me after a while.",
+        "text_translation": "In the beginning, I just shrugged it off, but it really started to bother me after a while."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nThen one day, out of frustration, I tried using it to push product, and it worked!\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Then one day, out of frustration, I tried using it to push product, and it worked!",
+        "text_translation": "Then one day, out of frustration, I tried using it to push product, and it worked!"
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nEver since, I've used it to improve my sales. That phone call just now was a good example.\r\nStrangely enough, it doesn't happen in person.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Ever since, I've used it to improve my sales. That phone call just now was a good example.\r\nStrangely enough, it doesn't happen in person.",
+        "text_translation": "Ever since, I've used it to improve my sales. That phone call just now was a good example.\r\nStrangely enough, it doesn't happen in person."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nSome customers have actually come looking for me after a call, but I always pretend like I don't know what they're talking about.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Some customers have actually come looking for me after a call, but I always pretend like I don't know what they're talking about.",
+        "text_translation": "Some customers have actually come looking for me after a call, but I always pretend like I don't know what they're talking about."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nThey all leave without realizing that I'm the person they spoke to over the phone.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "They all leave without realizing that I'm the person they spoke to over the phone.",
+        "text_translation": "They all leave without realizing that I'm the person they spoke to over the phone."
+      },
+      {
+        "type": "narrative",
+        "raw": "\r\nNothing bad has actually happened, so I figure no harm, no foul.\r\n",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Nothing bad has actually happened, so I figure no harm, no foul.",
+        "text_translation": "Nothing bad has actually happened, so I figure no harm, no foul."
+      },
+      {
+        "type": "dialogue",
+        "raw": "\r\n//【蒼葉】\r\n<voice name='蒼葉' class='蒼葉' src='voice/dm00/2000320a01'>\r\n\"Phew... Okay. The manager should be back soon.\"\r\n",
+        "speaker_ja": "蒼葉",
+        "speaker_en": "Aoba",
+        "voice_name": "蒼葉",
+        "voice_class": "蒼葉",
+        "voice_src": "voice/dm00/2000320a01",
+        "text_original": "Phew... Okay. The manager should be back soon.",
+        "text_translation": "Fú... Oké. A menedzsernek hamarosan vissza kell jönnie."
+      }
+    ]
+  }
+}

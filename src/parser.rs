@@ -50,8 +50,8 @@ pub fn parse_nut(data: &[u8]) -> NutFile {
 
     assert_eq!(read_u32(data, &mut pos), SCRP_MAGIC, "Bad SCRP magic");
     let version = read_u32(data, &mut pos);
-    let _field1 = read_u32(data, &mut pos); // computed during write
-    let _field2 = read_u32(data, &mut pos); // computed during write
+    let _field1 = read_u32(data, &mut pos);
+    let _field2 = read_u32(data, &mut pos);
     let unk = read_u16(data, &mut pos);
     let scrp = ScrpHdr { version, unk };
 
@@ -60,7 +60,6 @@ pub fn parse_nut(data: &[u8]) -> NutFile {
 
     let nut = parse_function(data, &mut pos);
 
-    // LIAT footer + any trailing bytes
     let mut footer = Vec::new();
     if pos + 4 <= data.len() {
         let end = read_u32(data, &mut pos);
@@ -115,9 +114,13 @@ pub fn parse_function(data: &[u8], pos: &mut usize) -> NutFile {
 
     expect_trap(data, pos);
 
-    let instr_size = counts[4] as usize * 8;
-    let instructions = data[*pos..*pos+instr_size].to_vec();
-    *pos += instr_size;
+    let instr_count = counts[4] as usize;
+    let mut instructions = Vec::with_capacity(instr_count);
+    for _ in 0..instr_count {
+        let raw: &[u8; 8] = data[*pos..*pos+8].try_into().unwrap();
+        instructions.push(Instruction::decode(raw));
+        *pos += 8;
+    }
 
     expect_trap(data, pos);
 
@@ -141,16 +144,11 @@ pub fn parse_function(data: &[u8], pos: &mut usize) -> NutFile {
         funcs.push(parse_function(data, pos));
     }
 
-    // Each function ends with 6 bytes: _stacksize (u32) + _bgenerator (u8) + _varparams (u8)
     let stacksize = read_u32(data, pos);
     let bgenerator = if *pos < data.len() { let v = data[*pos]; *pos += 1; v != 0 } else { false };
     let varparams = if *pos < data.len() { let v = data[*pos]; *pos += 1; v != 0 } else { false };
 
-    let tail = TailInfo {
-        stacksize,
-        bgenerator,
-        varparams,
-    };
+    let tail = TailInfo { stacksize, bgenerator, varparams };
 
     NutFile {
         scrp: ScrpHdr { version: 0, unk: 0 },

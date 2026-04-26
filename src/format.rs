@@ -16,12 +16,6 @@ pub struct ScrpHdr {
     pub unk: u16,
 }
 
-/// 6-byte tail at the end of every Squirrel FunctionProto
-///
-/// Maps to struct offsets in `DMMd_en_Steam.exe`'s SQFunctionProto:
-/// - `stacksize`  (u32 at offset 28):  maximum stack depth (locals + temporaries)
-/// - `bgenerator` (u8  at offset 32):  1 if function contains `yield`
-/// - `varparams`  (u8  at offset 33):  1 if function uses `...` variadic args
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct TailInfo {
     pub stacksize: u32,
@@ -29,11 +23,6 @@ pub struct TailInfo {
     pub varparams: bool,
 }
 
-/// One 8-byte entry in the `extra_data` section.
-///
-/// Stored inline in the FunctionProto at struct offset 96 (`this[24]`).
-/// Each record holds an instruction-position marker and 4 bytes of metadata
-/// (likely related to local variable scopes or line/opcode info).
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct ExtraRecord {
     pub position: u32,
@@ -49,12 +38,11 @@ pub struct NutFile {
     pub params: Vec<Value>,
     pub locals: Vec<LocalRecord>,
     pub defaults: Vec<DefaultRecord>,
-    pub instructions: Vec<u8>,
+    pub instructions: Vec<Instruction>,
     pub lineinfos: Vec<u8>,
     pub funcs: Vec<NutFile>,
     pub extra_data: Vec<ExtraRecord>,
     pub tail: TailInfo,
-    /// LIAT magic + any trailing padding bytes (empty for inner funcs)
     pub footer: Vec<u8>,
 }
 
@@ -90,4 +78,57 @@ pub struct DefaultRecord {
     pub val1: u32,
     pub val2: u32,
     pub val3: u32,
+}
+
+/// One Diesel engine instruction slot (8 bytes).
+///
+/// Each instruction is exactly 8 bytes. The `op` byte determines what
+/// operation this instruction performs. The meaning of `arg0..arg3`
+/// depends on `op` — different opcodes interpret the 4 argument bytes
+/// differently (some may use only a subset).
+///
+/// Layout of the 8-byte slot:
+/// ```text
+/// [0..3]  arg1  (i32 LE) — primary operand (literal index, offset, flags, etc.)
+/// [4]     op    (u8)     — Diesel script opcode
+/// [5]     arg0  (u8)     — secondary operand (per-opcode meaning)
+/// [6]     arg2  (u8)     — tertiary operand
+/// [7]     arg3  (u8)     — quaternary operand
+/// ```
+///
+/// This is NOT the standard Squirrel 2.2.4 SQInstruction struct — it's a
+/// custom Diesel engine instruction format that reuses the same 8-byte
+/// container. The dispatch function at `0x4129C0` in DMMd_en_Steam.exe
+/// handles opcodes 0-61 via a jump table at `0x414E94`. Opcodes >= 62
+/// are silently skipped (treated as NOPs).
+#[derive(Debug, Clone, Serialize, Deserialize)]
+pub struct Instruction {
+    pub op: u8,
+    pub arg0: u8,
+    pub arg1: i32,
+    pub arg2: u8,
+    pub arg3: u8,
+}
+
+impl Instruction {
+    pub fn encode(&self) -> [u8; 8] {
+        let mut buf = [0u8; 8];
+        buf[0..4].copy_from_slice(&self.arg1.to_le_bytes());
+        buf[4] = self.op;
+        buf[5] = self.arg0;
+        buf[6] = self.arg2;
+        buf[7] = self.arg3;
+        buf
+    }
+
+    pub fn decode(bytes: &[u8; 8]) -> Instruction {
+        let arg1 = i32::from_le_bytes(bytes[0..4].try_into().unwrap());
+        Instruction {
+            op: bytes[4],
+            arg0: bytes[5],
+            arg1,
+            arg2: bytes[6],
+            arg3: bytes[7],
+        }
+    }
 }

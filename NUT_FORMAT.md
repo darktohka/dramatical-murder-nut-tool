@@ -129,6 +129,50 @@ Empirical observations across 1330 NUT files:
 > `_bgenerator` at offset 28, but the game's binary has the fields reordered with
 > `_stacksize` at offset 28.
 
+### Instruction Format (count[4] × 8 bytes)
+
+Each instruction is an 8-byte slot interpreted by the Diesel engine's custom dispatch
+function (`sub_4129C0` at `0x4129C0` in `DMMd_en_Steam.exe`).
+
+Layout:
+```
+[0..3]  arg1  (i32 LE)     — primary operand
+[4]     op    (u8)         — Diesel script opcode
+[5]     arg0  (u8)         — secondary operand (per-opcode meaning)
+[6]     arg2  (u8)         — tertiary operand
+[7]     arg3  (u8)         — quaternary operand
+```
+
+**This is NOT standard Squirrel 2.2.4 bytecode.** Although the NUT container format
+mirrors Squirrel's FunctionProto serialization, the instruction set is a custom
+Diesel engine design. Key evidence:
+- All 1330 functions across all NUT files have 100% unique opcodes per function
+  (no opcode ever repeats within a single function)
+- The dispatch jump table at `0x414E94` handles opcodes 0-61
+- Opcodes 62+ are silently skipped (treated as NOPs) by the `ja 0x412BA8` path
+- The meaning of `arg0`/`arg2`/`arg3` varies per opcode — some opcodes use all 4
+  argument bytes, others use only a subset
+
+Dispatch loop at `0x412BA8`:
+```asm
+mov  esi, [ecx]         ; esi = instruction pointer
+lea  eax, [esi+8]       ; advance by 8 bytes
+mov  [ecx], eax         ; store new IP
+mov  cl, [esi+4]        ; read opcode byte
+movzx eax, cl
+cmp  eax, 3Dh           ; compare with 61
+ja   0x412BA8           ; opcodes >= 62 → skip back to dispatch top
+jmp  [eax*4 + jpt]      ; opcodes 0-61 → jump via table at 0x414E94
+```
+
+**Opcode 61** (`0x3D`) has a handler in the jump table and is a genuine Diesel
+engine extension instruction. No other opcodes beyond the standard 62-entry table
+are recognized by the VM — all others (62-255) are NOPs.
+
+The argument fields encode different things depending on the opcode. For many
+opcodes, `arg0`/`arg2`/`arg3` are unused (always 0). The `arg1` field (bytes 0-3)
+is the most commonly used operand (literal index, offset, flags, etc.).
+
 ### Extra Data (count[6] × 8 bytes)
 
 The `extra_data` section stores inline data at struct offset 96 (`this[24]`), immediately
@@ -174,10 +218,35 @@ The `nut-tool` CLI is written in Rust with 3 subcommands:
 
 Key design decisions:
 - Used **JSON** as the intermediate representation (avoiding text-format parsing issues)
-- Preserved raw byte arrays for instructions, lineinfos, extra_data, and tail
+- Instructions are stored as structured `Instruction` objects with named opcodes
 - Used `Value` enum for all fields (source, name, etc.) to distinguish null vs empty string
-- The `tail` field includes the LIAT magic and any trailing padding bytes
+- `lineinfos` remains a raw byte array (format not yet understood)
+- The `footer` field includes the LIAT magic and any trailing padding bytes
+- The `tail` field is stored as a structured `TailInfo` with `stacksize`, `bgenerator`, `varparams`
+
+### Instruction Struct (Rust)
+
+```rust
+pub struct Instruction {
+    pub op: u8,      // Diesel engine opcode (0-255)
+    pub arg0: u8,
+    pub arg1: i32,
+    pub arg2: u8,
+    pub arg3: u8,
+}
+```
+
+JSON representation:
+```json
+{"op": 3, "arg0": 0, "arg1": 4, "arg2": 0, "arg3": 0}
+```
 
 ## Test Results
 
-All **573 NUT files** in `script.npk-unpacked/` pass byte-perfect round-trip on both binary (parse→write) and JSON (disassemble→assemble) pipelines.
+All **573 NUT files** (1330 functions) in `script.npk-unpacked/` pass byte-perfect
+round-trip on both binary (parse→write) and JSON (disassemble→assemble) pipelines.
+
+Verified via IDA Pro (decompile of `DMMd_en_Steam.exe` at `sub_4129C0`):
+- Instruction slot confirmed: 8 bytes per instruction
+- Opcode dispatch reads byte offset 4 via `mov cl, [esi+4]`
+- Jump table at `0x414E94` handles opcodes 0-61; opcodes 62+ are NOPs

@@ -1,0 +1,493 @@
+{
+  "_meta": {
+    "description": "World Dictionary for DRAMAtical Murder Hungarian translation. Keeps track of consistent translations for terms, character speech patterns, and story events.",
+    "instructions": "Update this as you translate. Character names in Japanese should NOT be translated."
+  },
+  "character_names": {
+    "蒼葉": {
+      "en": "Aoba",
+      "notes": "Protagonist. Do not translate the Japanese name. In dialogue text, use 'Aoba'."
+    },
+    "紅雀": {
+      "en": "Koujaku",
+      "notes": "Aoba's childhood friend. Do not translate."
+    },
+    "ノイズ": {
+      "en": "Noiz",
+      "notes": "Do not translate."
+    },
+    "ミンク": {
+      "en": "Mink",
+      "notes": "Do not translate."
+    },
+    "クリア": {
+      "en": "Clear",
+      "notes": "Do not translate."
+    },
+    "タエ": {
+      "en": "Tae",
+      "notes": "Grandmother figure. Do not translate."
+    },
+    "ミズキ": {
+      "en": "Mizuki",
+      "notes": "Dry Juice boss. Do not translate."
+    },
+    "羽賀": {
+      "en": "Haga",
+      "notes": "Do not translate."
+    },
+    "ヨシエ": {
+      "en": "Yoshie",
+      "notes": "Runs Delivery Works. Older woman. Gossipy, dramatic, watches soap operas. Friendly with Aoba. Calls him \"drágám\"."
+    },
+    "悪島": {
+      "en": "Ashima",
+      "notes": "Corrupt police officer. Do not translate."
+    },
+    "ウイルス": {
+      "en": "Virus",
+      "notes": "Antagonist. Do not translate."
+    },
+    "トリップ": {
+      "en": "Trip",
+      "notes": "Virus's partner. Do not translate."
+    },
+    "竜峰": {
+      "en": "Ryūhō",
+      "notes": "Do not translate."
+    },
+    "蓮": {
+      "en": "Ren",
+      "notes": "Aoba's Allmate. Dog-type. Best friend. Do not translate the Japanese name."
+    },
+    "クララ": {
+      "en": "Clara",
+      "notes": "Yoshie's Allmate. Small dog with long shiny fur. Seems fond of Ren. Do not translate."
+    },
+    "ファンの女子Ａ": {
+      "en": "Fan Girl A",
+      "notes": "Koujaku fangirl. Excitable, speaks in exclamations."
+    },
+    "ファンの女子Ｂ": {
+      "en": "Fan Girl B",
+      "notes": "Koujaku fangirl. Aggressive, demanding."
+    },
+    "大男の彼女": {
+      "en": "Big Man's Girlfriend",
+      "notes": "Woman whose boyfriend tried to cut in line at Koujaku's shop. Apologetic, shy."
+    },
+    "若者Ａ": {
+      "en": "Young Man A",
+      "notes": "Street punk talking about brain-jacking/Rhyme. Slangy speech."
+    },
+    "若者Ｂ": {
+      "en": "Young Man B",
+      "notes": "Street punk. Surprised/scared by brain-jacking news."
+    },
+    "赤髪": {
+      "en": "Red Hair",
+      "notes": "Bug Bomb gang member. Tried to mug Aoba for his jacket. Speaks thuggishly."
+    },
+    "緑髪": {
+      "en": "Green Hair",
+      "notes": "Bug Bomb gang member. Cowardly, recognizes Mizuki."
+    },
+    "卯水": {
+      "en": "Usui",
+      "notes": "Rhyme referee/judge. Eight-armed female figure with deep masculine voice. Presides over all Rhyme battles."
+    }
+  },
+  "place_names": {
+    "Midorijima": {
+      "hu": null,
+      "notes": "Island where the story takes place. Keep or transliterate."
+    },
+    "Platinum Jail": {
+      "hu": null,
+      "notes": "Key location. Keep as-is or translate."
+    },
+    "Old Residential District": {
+      "hu": null,
+      "notes": "Aoba's home area."
+    },
+    "New Downtown District": {
+      "hu": null,
+      "notes": "Modern area of the island."
+    }
+  },
+  "terms": {
+    "Rhyme": {
+      "hu": null,
+      "notes": "Street fighting gangs. Keep as 'Rhyme' or translate."
+    },
+    "Rib": {
+      "hu": "Rib",
+      "notes": "Street gang fighting game over turf. Less organized than Rhyme."
+    },
+    "Allmate": {
+      "hu": "Allmate",
+      "notes": "Robot companions. Keep term."
+    },
+    "Scramble": {
+      "hu": null,
+      "notes": "Rhyme battle event."
+    },
+    "Hum-Drum Junk": {
+      "hu": "Hum-Drum Junk",
+      "notes": "Aoba's workplace, a junk shop. Translate or keep."
+    },
+    "Coil": {
+      "hu": "Coil",
+      "notes": "Wearable device, like a smartphone+. Keep as Coil."
+    },
+    "Usui": {
+      "hu": "Usui",
+      "notes": "Rhyme judge. Eight-armed figure with deep voice. Appears as light/female form."
+    },
+    "brain-jacking": {
+      "hu": "agyrabolás",
+      "notes": "Being forcibly dragged into a Rhyme match against your will."
+    },
+    "Oval Tower": {
+      "hu": "Oval Tower",
+      "notes": "Giant central tower in Platinum Jail. Landmark. Keep name."
+    },
+    "Toue Corporation": {
+      "hu": "Toue Corporation",
+      "notes": "One of Japan's top 5 companies. Bought Midorijima, built Platinum Jail, sponsors Rhyme. Keep name."
+    },
+    "Aoyagi Street": {
+      "hu": "Aoyagi utca",
+      "notes": "Main street through Old Residential District, divides it into quarters."
+    },
+    "AWtR": {
+      "hu": "AWtR",
+      "notes": "Soap opera \"A Waltz to Remember\" that Yoshie watches. Keep abbreviation."
+    },
+    "Kaiser Matsuoka": {
+      "hu": "Kaiser Matsuoka",
+      "notes": "Character in AWtR soap opera. Yoshie's favorite. Keep name."
+    },
+    "Hyougadani": {
+      "hu": "Hyougadani",
+      "notes": "Dangerous part of north Old Residential District. Scratch's gang operates there."
+    },
+    "Scratch": {
+      "hu": "Scratch",
+      "notes": "Escaped death row convict who leads a gang in Hyougadani."
+    },
+    "Ribsteez": {
+      "hu": "Ribsteez",
+      "notes": "Young men in Rib gangs. Street fighters."
+    },
+    "Brain Nuts": {
+      "hu": "Brain Nuts",
+      "notes": "Valuable jacket brand. Keep name."
+    },
+    "Bug Bomb": {
+      "hu": "Bug Bomb",
+      "notes": "Small-time Rib gang that tried to mug Aoba. Keep name."
+    },
+    "Dry Juice": {
+      "hu": "Dry Juice",
+      "notes": "Largest Rib gang. Led by Mizuki. Keep name."
+    },
+    "Morphine": {
+      "hu": "Morphine",
+      "notes": "Legendary Rib gang from 10 years ago. Suspected in disappearances. Tag: black heart and cross."
+    },
+    "Fox Heel Drop": {
+      "hu": "Fox Heel Drop",
+      "notes": "Fighting technique Mizuki made up, attributing it to Aoba's skill."
+    }
+  },
+  "character_speech_logs": {
+    "蒼葉": {
+      "en_name": "Aoba",
+      "tone": "Politely professional at work, streetwise and casual with friends, sarcastic when provoked.",
+      "speech_patterns": [
+        "Uses keigo (formal) at work",
+        "Casual/slang with friends",
+        "Gets sharp and threatening when angry"
+      ],
+      "translation_notes": [
+        "dm0020: At Hum-Drum Junk workplace. Uses polite formal Hungarian (önözés) with customers. Professional but subtly manipulative sales technique. Smooth talker.",
+        "dm0020 internal monologue: Uses casual/slang Hungarian (tegeződés) - 'pasas', 'nincs gáz', 'macerás'. Self-deprecating and sardonic about his voice attraction.",
+        "dm0030: Casual Aoba at work, uses informal Hungarian (tegeződés) with Haga and the kids. Exasperated but fond with the kids.",
+        "dm0090: Casual with Mizuki. Uses informal/slang Hungarian. Unfazed by Bug Bomb. Sarcastic about tattoos.",
+        "dm0100_vs: Witnesses Rhyme for first time. Curious but dismissive. Experiences sharp headache."
+      ]
+    },
+    "紅雀": {
+      "en_name": "Koujaku",
+      "tone": "Calm, friendly, slightly flirtatious. Uses casual speech.",
+      "speech_patterns": [
+        "Very familiar with Aoba",
+        "Supportive and protective",
+        "Elegant/refined manner of speaking"
+      ],
+      "translation_notes": []
+    },
+    "ミズキ": {
+      "en_name": "Mizuki",
+      "tone": "Rough, streetwise, confident gang leader.",
+      "speech_patterns": [
+        "Uses rough masculine speech",
+        "Direct and confrontational",
+        "Occasional humor"
+      ],
+      "translation_notes": [
+        "dm0090: Rescues Aoba from Bug Bomb. Rough casual speech. Discusses Rhyme vs Rib, disappearances, Morphine. Uses tegeződés."
+      ]
+    },
+    "電話の人": {
+      "en_name": "Person on Phone",
+      "tone": "Nervous, stuttering, easily flustered customer calling about Allmate parts.",
+      "speech_patterns": [
+        "Hesitant speech with lots of ellipses (...)",
+        "Easily flustered and manipulated",
+        "Stammers (Ö-Ö, E-E etc.)",
+        "Quick to change mind under pressure"
+      ],
+      "translation_notes": [
+        "dm0020: Flustered customer. Uses hesitant Hungarian with ööö, stuttering. Quickly gives in to Aoba's sales pitch. Keep the nervous/hesitant tone."
+      ]
+    },
+    "羽賀": {
+      "en_name": "Haga",
+      "tone": "Mild-mannered shop owner. Scary when angered.",
+      "speech_patterns": [
+        "Polite with Aoba",
+        "Gets dark when provoked",
+        "Stutters when flustered"
+      ],
+      "translation_notes": [
+        "dm0030: Shop owner. Uses formal Hungarian. 180-degree personality flip when angered."
+      ]
+    },
+    "ナオ": {
+      "en_name": "Nao",
+      "tone": "Cheeky, mischievous child. Leader.",
+      "speech_patterns": [
+        "Bratty",
+        "Loud"
+      ],
+      "translation_notes": [
+        "dm0030: Kid trio leader."
+      ]
+    },
+    "キオ": {
+      "en_name": "Kio",
+      "tone": "Cheeky kid. More physical.",
+      "speech_patterns": [
+        "Energetic"
+      ],
+      "translation_notes": [
+        "dm0030: Kid trio member."
+      ]
+    },
+    "ミオ": {
+      "en_name": "Mio",
+      "tone": "Cheeky kid. Younger/whinier.",
+      "speech_patterns": [
+        "Whiny"
+      ],
+      "translation_notes": [
+        "dm0030: Kid trio member."
+      ]
+    },
+    "ヨシエ": {
+      "en_name": "Yoshie",
+      "tone": "Friendly older woman, dramatic and gossipy.",
+      "speech_patterns": [
+        "Uses affectionate terms (drágám)",
+        "Gets dramatic about soap operas",
+        "Gossips about town rumors",
+        "Overly dramatic about personal safety"
+      ],
+      "translation_notes": [
+        "dm0070: Delivery Works. Friendly and talkative. Uses informal but polite Hungarian. Calls Aoba drágám."
+      ]
+    },
+    "蓮": {
+      "en_name": "Ren",
+      "tone": "Polite, formal AI. Loyal to Aoba. Quiet and reserved.",
+      "speech_patterns": [
+        "Speaks formally and precisely",
+        "Short, direct sentences",
+        "Sarcastic with Aoba in a deadpan way",
+        "Uncomfortable around Clara"
+      ],
+      "translation_notes": [
+        "dm0040: Giving directions. Precise and helpful.",
+        "dm0050: Teasing Aoba about overthinking. Deadpan humor.",
+        "dm0080: Exhausted after Clara encounter. Speaks briefly.",
+        "dm0100_vs: Concerned about Aoba's headache. Suggests leaving the crowd."
+      ]
+    },
+    "クララ": {
+      "en_name": "Clara",
+      "tone": "Formal, refined, slightly forward.",
+      "speech_patterns": [
+        "Polite and proper",
+        "Direct about her interest in Ren",
+        "Assertive"
+      ],
+      "translation_notes": [
+        "dm0070: Interested in Ren, calls him \"kék fickó\". Direct and assertive."
+      ]
+    },
+    "大男の彼女": {
+      "en_name": "Big Man's Girlfriend",
+      "tone": "Shy, apologetic.",
+      "speech_patterns": [
+        "Hesitant (Umm...)",
+        "Very apologetic"
+      ],
+      "translation_notes": [
+        "dm0060: Apologizing for boyfriend's behavior at Koujaku's shop."
+      ]
+    },
+    "赤髪": {
+      "en_name": "Red Hair",
+      "tone": "Aggressive thug, fake-friendly at first.",
+      "speech_patterns": [
+        "Threatening",
+        "Uses slang/foul language"
+      ],
+      "translation_notes": [
+        "dm0090: Bug Bomb member, tries to steal jacket. Foul-mouthed."
+      ]
+    },
+    "緑髪": {
+      "en_name": "Green Hair",
+      "tone": "Aggressive but cowardly.",
+      "speech_patterns": [
+        "Tough front that crumbles",
+        "Recognizes Mizuki immediately"
+      ],
+      "translation_notes": [
+        "dm0090: Bug Bomb member, runs away when Mizuki appears."
+      ]
+    },
+    "卯水": {
+      "en_name": "Usui",
+      "tone": "Announcer-like, booming voice, elegant movements.",
+      "speech_patterns": [
+        "Formal announcements",
+        "Booming/energetic",
+        "Graceful despite rough voice"
+      ],
+      "translation_notes": [
+        "dm0100_vs: Announcing Rhyme battle. Uses formal Hungarian, energetic announcer tone."
+      ]
+    }
+  },
+  "story_events": {
+    "dm0020": {
+      "summary": "Aoba works at Hum-Drum Junk, takes a phone call from a customer. The customer is clearly attracted to Aoba's voice. Aoba skillfully manipulates the situation into a sale. Narrates his technique of using his voice to push products.",
+      "characters": [
+        "蒼葉 (Aoba)",
+        "電話の人 (Person on Phone)"
+      ]
+    },
+    "dm0030": {
+      "summary": "Aoba works at Hum-Drum Junk. Gets a strange COIL message. Three neighborhood kids (Nao, Kio, Mio) attack him playfully. Haga arrives, kids call him baldy, Haga gets angry, Aoba distracts him with fake sales news.",
+      "characters": [
+        "蒼葉",
+        "羽賀",
+        "ナオ",
+        "キオ",
+        "ミオ"
+      ],
+      "locations": [
+        "Hum-Drum Junk"
+      ]
+    },
+    "dm0040": {
+      "summary": "Aoba leaves work, checks his Coil, wakes up Allmate Ren. Ren gives him directions to the courier, bypassing a blocked road.",
+      "characters": [
+        "蒼葉",
+        "蓮"
+      ],
+      "locations": [
+        "Hum-Drum Junk",
+        "Old Residential District back streets"
+      ]
+    },
+    "dm0050": {
+      "summary": "Aoba narrates about the Old Residential District layout (4 quarters), Platinum Jail, Toue Corporation. Ren teases him about overthinking. Exposition about Allmates and Rhyme. Overhears street punks talking about brain-jacking (forced Rhyme).",
+      "characters": [
+        "蒼葉",
+        "蓮",
+        "若者Ａ",
+        "若者Ｂ"
+      ],
+      "locations": [
+        "Old Residential District",
+        "Aoyagi Street",
+        "Platinum Jail"
+      ]
+    },
+    "dm0060": {
+      "summary": "Aoba encounters a crowd watching a fight. Koujaku has beaten a man who tried to cut in line. The man's girlfriend apologizes. Koujaku's fangirls swarm. Koujaku spots Aoba, they talk briefly. Koujaku is his usual smooth/flirtatious self. Aoba heads to the courier.",
+      "characters": [
+        "蒼葉",
+        "紅雀",
+        "ファンの女子Ａ",
+        "ファンの女子Ｂ",
+        "大男の彼女"
+      ],
+      "locations": [
+        "Aoyagi Street"
+      ]
+    },
+    "dm0070": {
+      "summary": "Aoba arrives at Delivery Works. Yoshie gossips about soap opera AWtR, then warns about Scratch's gang in Hyougadani. Clara (Yoshie's Allmate) forces Ren to socialize. Ren is uncomfortable. Aoba tries to escape but Yoshie stops him.",
+      "characters": [
+        "蒼葉",
+        "ヨシエ",
+        "蓮",
+        "クララ"
+      ],
+      "locations": [
+        "Delivery Works"
+      ]
+    },
+    "dm0080": {
+      "summary": "Aoba and Ren head home after escaping Yoshie. Ren is exhausted from Clara. Aoba reflects on Allmate personalities. His stomach hurts from Yoshie's cooking class monstrosity.",
+      "characters": [
+        "蒼葉",
+        "蓮"
+      ],
+      "locations": [
+        "Old Residential District streets"
+      ]
+    },
+    "dm0090": {
+      "summary": "Aoba heads home at night. Two Bug Bomb thugs (Red Hair, Green Hair) try to steal his Brain Nuts jacket. Mizuki (Dry Juice boss, old friend) saves him. They talk about Rib gangs losing members to Rhyme, mysterious disappearances of entire Rib teams, and the legendary Morphine gang from a decade ago.",
+      "characters": [
+        "蒼葉",
+        "ミズキ",
+        "赤髪",
+        "緑髪"
+      ],
+      "locations": [
+        "Aoyagi Street",
+        "Old Residential District"
+      ]
+    },
+    "dm0100_vs": {
+      "summary": "Aoba witnesses a Rhyme battle for the first time. Experiences a strange light/dream sequence with a humanoid figure. Gets pulled into the crowd. Sees Usui (eight-armed referee) announce a match between Player and Route 44. Aoba gets a sharp headache and leaves the crowd.",
+      "characters": [
+        "蒼葉",
+        "蓮",
+        "卯水"
+      ],
+      "locations": [
+        "Aoyagi Street"
+      ]
+    }
+  },
+  "consistency_notes": []
+}

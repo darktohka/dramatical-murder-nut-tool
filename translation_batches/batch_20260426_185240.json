@@ -1,0 +1,230 @@
+{
+  "_meta": {
+    "batch_id": "20260426_185240",
+    "total_entries": 27,
+    "scenes": [
+      "_system"
+    ],
+    "instructions": "Translate each entry's 'text_original' to Hungarian in 'text_translation'.\nRULES:\n1. Keep ALL HTML-like tags (<I>, </I>, <K>, <color=...>, </color>, etc.) INTACT in the translation.\n2. Keep character names in Japanese (//【蒼葉】 etc.) UNCHANGED.\n3. Do NOT translate the 'raw' field, 'speaker_*', or 'voice_*' fields.\n4. Only modify 'text_translation'. Start with a copy of text_original and translate it.\n5. For dialogue type: translate only the spoken text (between quotes).\n6. For narrative type: translate the narrative text.\n7. Maintain character voice: Aoba speaks casually/respectfully, rougher characters use slang, etc.\n8. Important names (Aoba, Koujaku, Noiz, Mink, Clear, Tae, etc.) stay in their English/Japanese form.\n9. After translating, save/update the world_dictionary.json with new terms and character speech notes.\n10. If a string contains \\r\\n, preserve those line breaks.\n11. Preserve any <voice> tags exactly as-is.\n12. For system strings (type='string'): translate the text but keep any format strings like %s intact."
+  },
+  "batch": {
+    "_system": [
+      {
+        "type": "string",
+        "raw": " \n<center>——- SKIPPED ——-</center>\n ",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": " \n<center>——- SKIPPED ——-</center>\n ",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": " ",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": " ",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "TransCoilText",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "TransCoilText",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "TransCoilLog",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "TransCoilLog",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "TransPhoneCall",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "TransPhoneCall",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "dm0340a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm0340a",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "dm0480a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm0480a",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "dm1030a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm1030a",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "dm1080a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm1080a",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "dm1340a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm1340a",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "dm2260a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm2260a",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "dm4210a",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "dm4210a",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "デリバリーワークス",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "デリバリーワークス",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "Delivery Works",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Delivery Works",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "ウイルス",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "ウイルス",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "Virus",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Virus",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "クリア",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "クリア",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "Clear",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Clear",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "羽賀さん",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "羽賀さん",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "　　",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "　　",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "  ",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "  ",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "ミズキ",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "ミズキ",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "Mizuki",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Mizuki",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "ばあちゃん",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "ばあちゃん",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "自宅",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "自宅",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "紅雀",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "紅雀",
+        "text_translation": ""
+      },
+      {
+        "type": "string",
+        "raw": "Koujaku",
+        "speaker_ja": null,
+        "speaker_en": null,
+        "text_original": "Koujaku",
+        "text_translation": ""
+      }
+    ]
+  }
+}
