@@ -131,6 +131,10 @@
     "Clear": {
       "en": "Clear",
       "notes": "Mysterious man in gas mask. Calls Aoba 'Master'. Fell from the sky. Claims he carried Aoba back yesterday. Bizarre, childlike demeanor."
+    },
+    "東江": {
+      "en": "Toue",
+      "notes": "CEO of Toue Corporation. Main antagonist. Cold, calculating. Created Platinum Jail. Do not translate. "
     }
   },
   "place_names": {
@@ -432,18 +436,23 @@
     },
     "蓮": {
       "en_name": "Ren",
-      "tone": "Polite, formal AI. Loyal to Aoba. Quiet and reserved.",
+      "tone": "Polite, formal AI. Loyal to Aoba. Voice gradually changes as route reveals his true nature - originally a human child. H-scene: tender, worshipful.",
       "speech_patterns": [
-        "Speaks formally and precisely",
+        "Formal precise Hungarian (önözés)",
         "Short, direct sentences",
-        "Sarcastic with Aoba in a deadpan way",
-        "Uncomfortable around Clara"
+        "Deadpan sarcasm with Aoba",
+        "When showing guilt: softer, apologetic",
+        "When following Toue orders: cold, mechanical",
+        "H-scene: tender, adoring",
+        "Ending: warm, emotional, grateful"
       ],
       "translation_notes": [
-        "dm0040: Giving directions. Precise and helpful.",
-        "dm0050: Teasing Aoba about overthinking. Deadpan humor.",
-        "dm0080: Exhausted after Clara encounter. Speaks briefly.",
-        "dm0100_vs: Concerned about Aoba's headache. Suggests leaving the crowd."
+        "dm5010-dm5090: Route start. Behaves strangely. Reveals Toue programming.",
+        "dm5100-dm5190: Betrayal revealed. Guilt. Aoba must decide trust.",
+        "dm5300-dm5382: Toue confrontation. Ren stands by Aoba.",
+        "dm5500scr-dm5580: Mindscape. Ren's true nature - human consciousness.",
+        "dm5660h-dm5664h: H-scene. Humanoid form. Loving and intimate.",
+        "dm5690-dm5730ed: Epilogue and ending. Together forever."
       ]
     },
     "クララ": {
@@ -591,32 +600,24 @@
     },
     "Noiz": {
       "en_name": "Noiz",
-      "tone": "Taciturn, cold, repetitive. Slightly more expressive around donuts.",
+      "tone": "Taciturn, cold, repetitive. Gradually shows vulnerability as route progresses. Cannot feel physical pain. In H-scenes: awkward, inexperienced. In ending: soft, warm.",
       "speech_patterns": [
         "Short commands ('Fight.')",
         "Dismissive ('What a joke.')",
         "Repeats same word",
-        "Surprisingly honest about liking sweet things"
+        "Surprisingly honest about liking sweet things",
+        "Gradually opens up to Aoba",
+        "H-scene: awkward, short gasps, blunt reactions",
+        "Ending: vulnerable, says 'szeretlek'"
       ],
       "translation_notes": [
-        "dm0190_vs: Introduces himself via Aoba's handle. Demands fight.",
-        "dm0200_vs: Surprised by Ren's ability, retreats.",
-        "dm0350: Breaks into Aoba's room. Reveals he was the rabbit-headed ganker. Threatens Ren to force Aoba to fight.",
-        "dm0351-dm0360: Demands Aoba fight. Cold, dismissive. Tries to force Rhyme match. Twists Aoba's arm.",
-        "dm0361_vs-dm0362_vs: Fights Koujaku. Sarcastic ('Overcompensating?'). Dismissive of Clear.",
-        "dm0370: Silent. Pouts after Granny's scolding.",
-        "dm0380: Eats donut. Admits it's sweet. Reveals name 'Noiz' is Ruff Rabbits. Coldly dismissive of Rib. Leaves without goodbyes.",
-        "dm0390: Visits Hum-Drum Junk. Surprising gentle gesture - kisses Mio's hand. Says 'Violence isn't attractive for a girl.' Sarcastic about the pierced pervert comment.",
-        "dm0400: Kisses Aoba on the lips without warning. Completely unfazed. Casually offers gang membership. Unbothered by Aoba's freakout. 'I kissed you.'",
-        "dm0401-dm0402: Insists Aoba join his gang. Stubborn. Will come back daily if refused.",
-        "dm0410_vs: Reveals he knows Aoba used to be strong. Drags Aoba to a Rhyme event. Uses Bunny Cube to pressure Aoba into fighting.",
-        "dm0420: Verbally spars with Koujaku. Insults Ribsteez as brain-dead and analog. Defends Ruff Rabbits as a business. Accepts Koujaku's challenge.",
-        "dm0422: Blames Koujaku for starting trouble. Dismissive.",
-        "dm0430_vs: Disappears when police arrive (leaves Aoba and Koujaku).",
-        "dm0610: Responds to Aoba's voice call. Joins the team.",
-        "dm0620: Hacks the Keisen network, finds the hidden zone. Compare Clear's hand-drawn map. Tactical support role outside while team breaches.",
-        "dm0641: Terse with Aoba before the breach. Warns him not to screw up.",
-        "dm0842 (Noiz route): Confronts Aoba about Scrap. Demands rematch. Coldly intense but accepts Aoba's eventual promise to fight. 'You better not run when that time comes.'"
+        "dm4010-dm4080: Noiz route start. Appears in Platinum Jail. Demands fight.",
+        "dm4110: Reveals backstory - came to Midorijima seeking strong opponents.",
+        "dm4240-dm4260: Noiz reveals he was Toue test subject. Cannot feel pain.",
+        "dm4350-dm4380: Noiz injured. Shows vulnerability for first time.",
+        "dm4400lv-dm4470scr: Mindscape - cold empty inner world. Aoba rescues him.",
+        "dm4530h-dm4535h: H-scene. Awkward, inexperienced with intimacy.",
+        "dm4550-dm4570ed: Noiz learns to feel. Emotional ending."
       ]
     },
     "ウサギモドキリーダー": {
@@ -2506,7 +2507,175 @@
           "Platinum Jail gate"
         ]
       }
-    }
+    },
+    "Ren": {}
   },
-  "consistency_notes": []
+  "consistency_notes": [],
+  "story_events": {
+    "dm4010": {
+      "summary": "Noiz route start. Aoba hears footsteps chasing him - it's Clear. They run together toward the secret tunnel.",
+      "characters": [
+        "Aoba",
+        "Clear"
+      ]
+    },
+    "dm4030-dm4070": {
+      "summary": "Aoba, Clear, and Koujaku go through Haga's secret tunnel into Platinum Jail. Panda mascot greets them at the gate. Five white doors.",
+      "characters": [
+        "Aoba",
+        "Clear",
+        "Koujaku",
+        "Haga"
+      ],
+      "locations": [
+        "Platinum Jail",
+        "Secret Tunnel"
+      ]
+    },
+    "dm4080-dm4120": {
+      "summary": "Noiz appears in Platinum Jail. Confronts Aoba, demands a fight. Noiz reveals he came to Midorijima seeking strong opponents. Rhyme is the only thing that makes him feel alive.",
+      "characters": [
+        "Aoba",
+        "Noiz",
+        "Clear",
+        "Koujaku"
+      ]
+    },
+    "dm4130-dm4170": {
+      "summary": "The group explores Platinum Jail. Noiz tags along. Noiz and Aoba have private moments. Noiz opens up about his past as a test subject for Toue Corporation - he cannot feel pain due to experimentation.",
+      "characters": [
+        "Aoba",
+        "Noiz",
+        "Clear",
+        "Koujaku"
+      ]
+    },
+    "dm4200-dm4270": {
+      "summary": "Toue reveals Platinum Jail is a prison. Noiz talks about why he fights. His backstory emerges - cold family, test subject. Aoba sympathizes. Noiz rejects pity but their relationship deepens.",
+      "characters": [
+        "Aoba",
+        "Noiz",
+        "Toue"
+      ],
+      "locations": [
+        "Platinum Jail"
+      ]
+    },
+    "dm4280lv-dm4340lv": {
+      "summary": "Battle sequences. Noiz fights alongside Aoba. Noiz is wounded. Aoba worried. Noiz collapses. Aoba catches him. Emotional moments.",
+      "characters": [
+        "Aoba",
+        "Noiz"
+      ]
+    },
+    "dm4350-dm4392": {
+      "summary": "Noiz injured. Aoba carries him. Noiz admits he's scared of being useless. Relationship climax approaches.",
+      "characters": [
+        "Aoba",
+        "Noiz"
+      ]
+    },
+    "dm4400lv-dm4470scr": {
+      "summary": "Noiz's mindscape. Aoba enters Noiz's mind. Noiz's inner world is cold, empty, mechanical. Noiz refuses to leave his emptiness. Aoba insists. Noiz finally breaks down - emotional confession.",
+      "characters": [
+        "Aoba",
+        "Noiz (young)"
+      ],
+      "locations": [
+        "Noiz's mindscape"
+      ]
+    },
+    "dm4490_vs-dm4493ed": {
+      "summary": "Escape from Platinum Jail. Bad ending - Noiz remains broken.",
+      "characters": [
+        "Aoba",
+        "Noiz"
+      ]
+    },
+    "dm4500-dm4570ed": {
+      "summary": "Good ending. Noiz and Aoba safe outside. Noiz processes emotions. H-scenes (dm4530h-dm4535h). Morning after. They discuss the future. Epilogue. True ending - Noiz learns to feel emotions. Shows vulnerability and warmth for first time.",
+      "characters": [
+        "Aoba",
+        "Noiz"
+      ]
+    },
+    "dm5010-dm5090": {
+      "summary": "Ren route start. Ren behaves strangely - knows things he should not. Aoba confronts Ren. Ren reveals he was created by Toue Corporation to monitor Aoba.",
+      "characters": [
+        "Aoba",
+        "Ren"
+      ]
+    },
+    "dm5100-dm5190": {
+      "summary": "Aoba processes Ren's betrayal. Ren explains his origins - he was Aoba's childhood Allmate reprogrammed by Toue. Ren shows guilt. Aoba must decide whether to trust him.",
+      "characters": [
+        "Aoba",
+        "Ren"
+      ]
+    },
+    "dm5200-dm5290": {
+      "summary": "Aoba and Ren head to Platinum Jail. Investigation continues. Major revelations about Ren's true nature. Aoba reconnects with Ren emotionally.",
+      "characters": [
+        "Aoba",
+        "Ren"
+      ],
+      "locations": [
+        "Platinum Jail"
+      ]
+    },
+    "dm5300-dm5382": {
+      "summary": "Inside Platinum Jail. Toue appears. Explains his plans - Aoba's power, Ren's programming. Aoba refuses. Major battle - Ren vs Toue's forces.",
+      "characters": [
+        "Aoba",
+        "Ren",
+        "Toue"
+      ],
+      "locations": [
+        "Platinum Jail"
+      ]
+    },
+    "dm5411-dm5412ed": {
+      "summary": "Bad ending - Aoba loses. Ren destroyed or Aoba captured.",
+      "characters": [
+        "Aoba",
+        "Ren"
+      ]
+    },
+    "dm5420-dm5490_vs": {
+      "summary": "Good path. Escape and final battle against Toue. Aoba's Scrap power at full strength. Ren fights alongside him.",
+      "characters": [
+        "Aoba",
+        "Ren",
+        "Toue"
+      ]
+    },
+    "dm5500scr-dm5580": {
+      "summary": "Ren's mindscape. Aoba enters Ren's consciousness. He finds the real Ren - a human consciousness trapped inside the Allmate body. Ren was originally a human child. Aoba accepts Ren for who he is.",
+      "characters": [
+        "Aoba",
+        "Ren (human)"
+      ],
+      "locations": [
+        "Ren's mindscape"
+      ]
+    },
+    "dm5590_vs-dm5650": {
+      "summary": "Final escape from Platinum Jail. Outside. Safe. Ren's human consciousness struggles - he may not be able to stay. Goodbyes with friends. Aoba finds a way for Ren to stay.",
+      "characters": [
+        "Aoba",
+        "Ren",
+        "Clear",
+        "Koujaku",
+        "Mink",
+        "Noiz"
+      ]
+    },
+    "dm5660h-dm5730ed": {
+      "summary": "H-scenes (dm5660h-dm5664h) - Ren in humanoid form. Morning after. Epilogue - Aoba and Ren's new life together. True ending - Ren and Aoba together forever.",
+      "characters": [
+        "Aoba",
+        "Ren"
+      ]
+    }
+  }
 }
