@@ -43434,7 +43434,7 @@
         "voice_class": "紅雀",
         "voice_src": "voice/dm08/1000930a02",
         "text_original": "Guess we'd better get our asses to Platinum Jail. Like yesterday.",
-        "text_translation": "Azt hiszem, jobb, ha a seggünket Platinum Jailbe tesszük. Már tegnap."
+        "text_translation": "Azt hiszem, jobb, ha a seggünket a Platinum Jailbe tesszük. Már tegnap."
       },
       {
         "type": "dialogue",
@@ -48574,7 +48574,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Secret path to Platinum Jail",
-        "text_translation": "Titkos út Platinum Jailhez"
+        "text_translation": "Titkos út a Platinum Jailhez"
       },
       {
         "type": "narrative",
@@ -48798,7 +48798,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm10/3000150a01",
         "text_original": "So, like, do you think we can get into Platinum Jail with the invitation at the end?",
-        "text_translation": "Szóval, szerinted bejuthatunk Platinum Jailbe a végén lévő meghívóval?"
+        "text_translation": "Szóval, szerinted bejuthatunk a Platinum Jailbe a végén lévő meghívóval?"
       },
       {
         "type": "dialogue",
@@ -48932,7 +48932,7 @@
         "voice_class": "紅雀",
         "voice_src": "voice/dm10/3000250a02",
         "text_original": "Well, forget about the game for now. That invitation, though; that might be for real. Maybe it really will get you into Platinum Jail.",
-        "text_translation": "Na, felejtsd el a játékot egyelőre. Az a meghívó viszont lehet, hogy valódi. Lehet, hogy tényleg bejutsz vele Platinum Jailbe."
+        "text_translation": "Na, felejtsd el a játékot egyelőre. Az a meghívó viszont lehet, hogy valódi. Lehet, hogy tényleg bejutsz vele a Platinum Jailbe."
       },
       {
         "type": "narrative",
@@ -49012,7 +49012,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "According to him, the underground passage was used for transporting materials during Platinum Jail's construction.",
-        "text_translation": "Szerinte a földalatti járatot az építőanyagok szállítására használták Platinum Jail építésekor."
+        "text_translation": "Szerinte a földalatti járatot az építőanyagok szállítására használták a Platinum Jail építésekor."
       },
       {
         "type": "narrative",
@@ -49020,7 +49020,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The plan was originally for Platinum Jail to encompass the entire island, which is why the transport route extends to the Old Residential District.",
-        "text_translation": "Az eredeti terv szerint Platinum Jail az egész szigetre kiterjedt volna, ezért a szállítási útvonal a Régi Lakónegyedig nyúlik."
+        "text_translation": "Az eredeti terv szerint a Platinum Jail az egész szigetre kiterjedt volna, ezért a szállítási útvonal a Régi Lakónegyedig nyúlik."
       },
       {
         "type": "narrative",
@@ -49036,7 +49036,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Though largely forgotten, the path will take us right to the front gate of Platinum Jail.",
-        "text_translation": "Bár nagyrészt elfeledték, ez az út közvetlenül Platinum Jail kapujához vezet."
+        "text_translation": "Bár nagyrészt elfeledték, ez az út közvetlenül a Platinum Jail kapujához vezet."
       },
       {
         "type": "narrative",
@@ -49076,7 +49076,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "So this is the gate to Platinum Jail...",
-        "text_translation": "Szóval ez Platinum Jail kapuja..."
+        "text_translation": "Szóval ez a Platinum Jail kapuja..."
       },
       {
         "type": "narrative",
@@ -49143,7 +49143,7 @@
         "voice_class": "案内パンダ",
         "voice_src": "voice/dm10/7000030e02",
         "text_original": "Welcome to Platinum Jail, Japan's biggest amusement park, the place where love and dreams come true!",
-        "text_translation": "Üdvözöljük Platinum Jailben, Japán legnagyobb vidámparkjában, ahol a szerelem és az álmok valóra válnak!"
+        "text_translation": "Üdvözöljük a Platinum Jailben, Japán legnagyobb vidámparkjában, ahol a szerelem és az álmok valóra válnak!"
       },
       {
         "type": "narrative",
@@ -49334,7 +49334,7 @@
         "voice_class": "認証モニター",
         "voice_src": "voice/dm10/7000160e06",
         "text_original": "Platinum ID confirmed. Welcome to Platinum Jail, Mr. Seragaki and companion. Admission procedures initiated.",
-        "text_translation": "Platinum ID megerősítve. Üdvözöljük Platinum Jailben, Seragaki úr és kísérője. A beléptetés megkezdődött."
+        "text_translation": "Platinum ID megerősítve. Üdvözöljük a Platinum Jailben, Seragaki úr és kísérője. A beléptetés megkezdődött."
       },
       {
         "type": "dialogue",
@@ -49516,7 +49516,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Secret Path to Platinum Jail",
-        "text_translation": "Titkos út Platinum Jailhez"
+        "text_translation": "Titkos út a Platinum Jailhez"
       },
       {
         "type": "string",
@@ -49580,7 +49580,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Both the weather and the time of day are artificial in Platinum Jail. I've heard it's almost always night inside.",
-        "text_translation": "Platinum Jailben mind az időjárás, mind a napszak mesterséges. Azt hallottam, szinte mindig éjszaka van odabent."
+        "text_translation": "A Platinum Jailben mind az időjárás, mind a napszak mesterséges. Azt hallottam, szinte mindig éjszaka van odabent."
       },
       {
         "type": "narrative",
@@ -49596,7 +49596,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "But the most prominent thing in the sky is the tower―the symbol of Platinum Jail.",
-        "text_translation": "De a legszembetűnőbb dolog az égen a torony – Platinum Jail jelképe."
+        "text_translation": "De a legszembetűnőbb dolog az égen a torony – a Platinum Jail jelképe."
       },
       {
         "type": "dialogue",
@@ -49705,7 +49705,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm10/8000070a01",
         "text_original": "A map of Platinum Jail... What's this mark supposed to be?",
-        "text_translation": "Platinum Jail térképe... Mit jelöl ez a jelzés?"
+        "text_translation": "A Platinum Jail térképe... Mit jelöl ez a jelzés?"
       },
       {
         "type": "dialogue",
@@ -49773,7 +49773,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "They're guests of Platinum Jail, after all. I assume they must be heiresses or something.",
-        "text_translation": "Platinum Jail vendégei, ugye. Feltételezem, örökösnők vagy ilyesmi."
+        "text_translation": "A Platinum Jail vendégei, ugye. Feltételezem, örökösnők vagy ilyesmi."
       },
       {
         "type": "dialogue",
@@ -50394,7 +50394,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I walk around for a bit, following the map of Platinum Jail on my Coil.",
-        "text_translation": "Sétálok egy kicsit, követve Platinum Jail térképét a Coilomon."
+        "text_translation": "Sétálok egy kicsit, követve a Platinum Jail térképét a Coilomon."
       },
       {
         "type": "narrative",
@@ -50442,7 +50442,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I'm starting to get fed up with all the signs praising Platinum Jail and Toue. ",
-        "text_translation": "Kezdek elegem lenni az összes táblából, amik Platinum Jailt és Toue-t dicsőítik."
+        "text_translation": "Kezdek elegem lenni az összes táblából, amik a Platinum Jailt és Toue-t dicsőítik."
       },
       {
         "type": "dialogue",
@@ -50502,7 +50502,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Even little things can get to me when I'm hungry, so filling my empty stomach is a priority.\r\n<P>\r\nOf course, this is Platinum Jail's fast food. Even the storefront is fancier than anything you'd find in the Old Residential District, so I'm a little hesitant to go in.",
-        "text_translation": "Még a kis dolgok is ki tudnak készíteni, ha éhes vagyok, szóval a gyomrom megtöltése prioritás. Persze ez Platinum Jail gyorsétterme. Még a kirakat is díszesebb, mint bármi, amit odakint találnál."
+        "text_translation": "Még a kis dolgok is ki tudnak készíteni, ha éhes vagyok, szóval a gyomrom megtöltése prioritás. Persze ez a Platinum Jail gyorsétterme. Még a kirakat is díszesebb, mint bármi, amit odakint találnál."
       },
       {
         "type": "narrative",
@@ -51673,7 +51673,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm11/2000080a01",
         "text_original": "I mean, something is definitely up. It's not like he has friends in Platinum Jail or anything, and now he's sneaking around.",
-        "text_translation": "Úgy értem, valami tuti folyik. Nincsenek barátai Platinum Jailben, és mégis sunyiskodik..."
+        "text_translation": "Úgy értem, valami tuti folyik. Nincsenek barátai a Platinum Jailben, és mégis sunyiskodik..."
       },
       {
         "type": "dialogue",
@@ -57129,7 +57129,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Given that the weather in Platinum Jail is artificial, this rain must be scheduled or something.",
-        "text_translation": "Tekintve, hogy Platinum Jailben mesterséges az időjárás, ez az eső biztos be van programozva vagy ilyesmi."
+        "text_translation": "Tekintve, hogy a Platinum Jailben mesterséges az időjárás, ez az eső biztos be van programozva vagy ilyesmi."
       },
       {
         "type": "dialogue",
@@ -59641,7 +59641,7 @@
         "voice_class": "竜峰",
         "voice_src": "voice/dm12/6000190b05",
         "text_original": "You see, I don't actually live here in Platinum Jail.",
-        "text_translation": "Tudod, én nem is itt lakom Platinum Jailben."
+        "text_translation": "Tudod, én nem is itt lakom a Platinum Jailben."
       },
       {
         "type": "narrative",
@@ -64367,7 +64367,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm13/2000050a01",
         "text_original": "Isn't that where they control Platinum Jail?",
-        "text_translation": "Nem ott irányítják Platinum Jailt?"
+        "text_translation": "Nem ott irányítják a Platinum Jailt?"
       },
       {
         "type": "dialogue",
@@ -65006,7 +65006,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Secret path to Platinum Jail",
-        "text_translation": "Titkos út Platinum Jailbe"
+        "text_translation": "Titkos út a Platinum Jailbe"
       },
       {
         "type": "string",
@@ -80010,7 +80010,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Secret path to Platinum Jail",
-        "text_translation": "Titkos út Platinum Jail-be"
+        "text_translation": "Titkos út a Platinum Jail-be"
       },
       {
         "type": "dialogue",
@@ -80339,7 +80339,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm20/3000270a01",
         "text_original": "But do you think we could get into Platinum Jail with this invitation thing?",
-        "text_translation": "De szerinted be tudnánk jutni Platinum Jail-be ezzel a meghívóval?"
+        "text_translation": "De szerinted be tudnánk jutni a Platinum Jail-be ezzel a meghívóval?"
       },
       {
         "type": "dialogue",
@@ -80584,7 +80584,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Though I'm not exactly happy about it, we head for Platinum Jail together.",
-        "text_translation": "Bár nem vagyok túl boldog tőle, együtt indulunk Platinum Jail felé."
+        "text_translation": "Bár nem vagyok túl boldog tőle, együtt indulunk a Platinum Jail felé."
       }
     ],
     "dm2040_vs": [
@@ -80815,7 +80815,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "According to him, the underground passage was used for transporting materials during Platinum Jail's construction.",
-        "text_translation": "Szerinte a földalatti járatot anyagszállításra használták Platinum Jail építése alatt."
+        "text_translation": "Szerinte a földalatti járatot anyagszállításra használták a Platinum Jail építése alatt."
       },
       {
         "type": "narrative",
@@ -80823,7 +80823,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The plan was originally for Platinum Jail to encompass the entire island, which is why the transport route extends to the Old Residential District.",
-        "text_translation": "Az eredeti terv az volt, hogy Platinum Jail az egész szigetet lefedje, ezért húzódik a szállítóút a Régi Lakónegyedig."
+        "text_translation": "Az eredeti terv az volt, hogy a Platinum Jail az egész szigetet lefedje, ezért húzódik a szállítóút a Régi Lakónegyedig."
       },
       {
         "type": "narrative",
@@ -80839,7 +80839,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Though largely forgotten, the path will take us right to the front gate of Platinum Jail.",
-        "text_translation": "Bár nagyrészt elfeledték, ez az út egyenesen Platinum Jail főkapujához vezet."
+        "text_translation": "Bár nagyrészt elfeledték, ez az út egyenesen a Platinum Jail főkapujához vezet."
       },
       {
         "type": "narrative",
@@ -80879,7 +80879,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "So this is the gate to Platinum Jail...",
-        "text_translation": "Szóval ez a kapu Platinum Jail-be..."
+        "text_translation": "Szóval ez a kapu a Platinum Jail-be..."
       },
       {
         "type": "narrative",
@@ -89161,7 +89161,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm22/1000090a01",
         "text_original": "It's not like there's anyone who knows us in Platinum Jail. We should probably get out of here.",
-        "text_translation": "Nem mintha bárki ismerne minket Platinum Jail-ben. Jobb, ha elhúzunk innen."
+        "text_translation": "Nem mintha bárki ismerne minket a Platinum Jail-ben. Jobb, ha elhúzunk innen."
       },
       {
         "type": "dialogue",
@@ -89906,7 +89906,7 @@
         "voice_class": "悪島",
         "voice_src": "voice/dm22/3000070b08",
         "text_original": "I was transferred to Platinum Jail to take care of you DAMN TERRORIIIIIIIIIIISTS!",
-        "text_translation": "Áthelyeztek Platinum Jail-be, hogy elbánjak veletek, TI ÁTOKOZOTT TERRORISTÁÁÁÁK!"
+        "text_translation": "Áthelyeztek a Platinum Jail-be, hogy elbánjak veletek, TI ÁTOKOZOTT TERRORISTÁÁÁÁK!"
       },
       {
         "type": "narrative",
@@ -91415,7 +91415,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Secret Pathway to Platinum Jail",
-        "text_translation": "Titkos Átjáró Platinum Jail-be"
+        "text_translation": "Titkos Átjáró a Platinum Jail-be"
       },
       {
         "type": "string",
@@ -91708,7 +91708,7 @@
         "voice_class": "ノイズ",
         "voice_src": "voice/dm22/6000141a03",
         "text_original": "But this is Platinum Jail. It's hard to imagine anyone accessing the network from the outside. Which leaves only one answer, though I don't know they would...",
-        "text_translation": "De ez Platinum Jail. Nehéz elképzelni, hogy bárki kívülről hozzáférjen a hálózathoz. Ez csak egyetlen választ hagy, bár nem tudom, hogyan csinálnák..."
+        "text_translation": "De ez a Platinum Jail. Nehéz elképzelni, hogy bárki kívülről hozzáférjen a hálózathoz. Ez csak egyetlen választ hagy, bár nem tudom, hogyan csinálnák..."
       },
       {
         "type": "dialogue",
@@ -91719,7 +91719,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm22/6000142a01",
         "text_original": "Someone inside Platinum Jail is trying to contact me.",
-        "text_translation": "Valaki Platinum Jail-ben próbál kapcsolatba lépni velem."
+        "text_translation": "Valaki a Platinum Jail-ben próbál kapcsolatba lépni velem."
       },
       {
         "type": "dialogue",
@@ -91853,7 +91853,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "We head for Oval Tower, the heart of Platinum Jail.",
-        "text_translation": "Az Oval Tower felé vesszük az irányt, Platinum Jail szíve felé."
+        "text_translation": "Az Oval Tower felé vesszük az irányt, a Platinum Jail szíve felé."
       }
     ],
     "dm2270": [
@@ -105193,7 +105193,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm25/7000050a01",
         "text_original": "I mean, there was that whole business with Platinum Jail, plus you got hurt and stuff.",
-        "text_translation": "Úgy értem, ott volt ez az egész Platinum Jail ügy, plusz megsérültél meg minden."
+        "text_translation": "Úgy értem, ott volt ez az egész a Platinum Jail ügy, plusz megsérültél meg minden."
       },
       {
         "type": "dialogue",
@@ -108787,7 +108787,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Secret path to Platinum Jail",
-        "text_translation": "Titkos út Platinum Jail-be"
+        "text_translation": "Titkos út a Platinum Jail-be"
       },
       {
         "type": "narrative",
@@ -109152,7 +109152,7 @@
         "voice_class": "ミンク",
         "voice_src": "voice/dm30/3000220a05",
         "text_original": "The guy who can get us into Platinum Jail?",
-        "text_translation": "Az, aki bejuttat minket Platinum Jail-be?"
+        "text_translation": "Az, aki bejuttat minket a Platinum Jail-be?"
       },
       {
         "type": "dialogue",
@@ -109197,7 +109197,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "According to him, the underground passage was used for transporting materials during Platinum Jail's construction.",
-        "text_translation": "Szerinte a földalatti járatot anyagszállításra használták Platinum Jail építése alatt."
+        "text_translation": "Szerinte a földalatti járatot anyagszállításra használták a Platinum Jail építése alatt."
       },
       {
         "type": "narrative",
@@ -109205,7 +109205,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The plan was originally for Platinum Jail to encompass the entire island, which is why the transport route extends to the Old Residential District.",
-        "text_translation": "Az eredeti terv az volt, hogy Platinum Jail az egész szigetet lefedje, ezért húzódik a szállítóút a Régi Lakónegyedig."
+        "text_translation": "Az eredeti terv az volt, hogy a Platinum Jail az egész szigetet lefedje, ezért húzódik a szállítóút a Régi Lakónegyedig."
       },
       {
         "type": "narrative",
@@ -109221,7 +109221,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Though largely forgotten, the path will take us right to the front gate of Platinum Jail.",
-        "text_translation": "Bár nagyrészt elfeledték, ez az út egyenesen Platinum Jail főkapujához vezet."
+        "text_translation": "Bár nagyrészt elfeledték, ez az út egyenesen a Platinum Jail főkapujához vezet."
       },
       {
         "type": "narrative",
@@ -109261,7 +109261,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "So this is the gate to Platinum Jail...",
-        "text_translation": "Szóval ez a kapu Platinum Jail-be..."
+        "text_translation": "Szóval ez a kapu a Platinum Jail-be..."
       },
       {
         "type": "narrative",
@@ -109317,7 +109317,7 @@
         "voice_class": "案内パンダ",
         "voice_src": "voice/dm30/7000020e02",
         "text_original": "Welcome to Platinum Jail, Japan's biggest amusement park, the place where love and dreams come true!",
-        "text_translation": "Üdvözöljük Platinum Jail-ben, Japán legnagyobb vidámparkjában, ahol a szerelem és az álmok valóra válnak!"
+        "text_translation": "Üdvözöljük a Platinum Jail-ben, Japán legnagyobb vidámparkjában, ahol a szerelem és az álmok valóra válnak!"
       },
       {
         "type": "narrative",
@@ -109521,7 +109521,7 @@
         "voice_class": "認証モニター",
         "voice_src": "voice/dm30/7000140e06",
         "text_original": "Platinum ID confirmed. Welcome to Platinum Jail, Mr. Seragaki and companion. Admission procedures initiated.",
-        "text_translation": "Platinum ID megerősítve. Üdvözöljük Platinum Jail-ben, Seragaki úr és kísérője. Beléptetési eljárás elindítva."
+        "text_translation": "Platinum ID megerősítve. Üdvözöljük a Platinum Jail-ben, Seragaki úr és kísérője. Beléptetési eljárás elindítva."
       },
       {
         "type": "dialogue",
@@ -109671,7 +109671,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Both the weather and time of day are artificially controlled in Platinum Jail. Apparently, it's almost always night inside.",
-        "text_translation": "Platinum Jail-ben mesterségesen szabályozzák az időjárást és a napszakot. Állítólag szinte mindig éjszaka van odabent."
+        "text_translation": "A Platinum Jail-ben mesterségesen szabályozzák az időjárást és a napszakot. Állítólag szinte mindig éjszaka van odabent."
       },
       {
         "type": "narrative",
@@ -109687,7 +109687,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "But the most prominent thing in the sky is the tower―the symbol of Platinum Jail.",
-        "text_translation": "De a legfeltűnőbb dolog az égen a torony―Platinum Jail szimbóluma."
+        "text_translation": "De a legfeltűnőbb dolog az égen a torony―a Platinum Jail szimbóluma."
       },
       {
         "type": "dialogue",
@@ -109777,7 +109777,7 @@
         "voice_class": "蓮",
         "voice_src": "voice/dm30/8000060a06",
         "text_original": "It's a guide to Platinum Jail.",
-        "text_translation": "Ez egy útmutató Platinum Jail-hez."
+        "text_translation": "Ez egy útmutató a Platinum Jail-hez."
       },
       {
         "type": "dialogue",
@@ -111125,7 +111125,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "So Platinum Jail has these places too...",
-        "text_translation": "Szóval Platinum Jail-ben is vannak ilyen helyek..."
+        "text_translation": "Szóval a Platinum Jail-ben is vannak ilyen helyek..."
       }
     ],
     "dm3130": [
@@ -114435,7 +114435,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I had to check my Coil for the time. It's always night in Platinum Jail.",
-        "text_translation": "Meg kellett néznem a Coil-omat az időért. Platinum Jailben mindig éjszaka van."
+        "text_translation": "Meg kellett néznem a Coil-omat az időért. A Platinum Jailben mindig éjszaka van."
       },
       {
         "type": "narrative",
@@ -122481,7 +122481,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Do the other guests of Platinum Jail find that shit inspiring? They'd have to be completely deranged.",
-        "text_translation": "Platinum Jail többi vendége tényleg inspirálónak találja ezt a szart? Teljesen elborult elméjűek lehetnek."
+        "text_translation": "A Platinum Jail többi vendége tényleg inspirálónak találja ezt a szart? Teljesen elborult elméjűek lehetnek."
       },
       {
         "type": "dialogue",
@@ -123746,7 +123746,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm35/0000050b02",
         "text_original": "Oval Tower keeps track of every person who enters Platinum Jail. You included.",
-        "text_translation": "Az Oval Tower nyilvántart mindenkit, aki belép Platinum Jailbe. Titeket is beleértve."
+        "text_translation": "Az Oval Tower nyilvántart mindenkit, aki belép a Platinum Jailbe. Titeket is beleértve."
       },
       {
         "type": "narrative",
@@ -133208,7 +133208,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "With the Oval Tower destroyed, Platinum Jail ceased to function.",
-        "text_translation": "Az Oval Tower elpusztításával Platinum Jail működése megszűnt."
+        "text_translation": "Az Oval Tower elpusztításával a Platinum Jail működése megszűnt."
       },
       {
         "type": "narrative",
@@ -133992,7 +133992,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Back when Platinum Jail was looming over us, the Old Residential District felt kind of deflated, but now it's brimming with optimism and energy.",
-        "text_translation": "Amikor Platinum Jail még fölénk magasodott, a Régi Lakónegyed olyan laposnak tűnt, de most optimizmussal és energiával van tele."
+        "text_translation": "Amikor a Platinum Jail még fölénk magasodott, a Régi Lakónegyed olyan laposnak tűnt, de most optimizmussal és energiával van tele."
       },
       {
         "type": "narrative",
@@ -134972,7 +134972,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Secret path to Platinum Jail",
-        "text_translation": "Titkos út Platinum Jail-be"
+        "text_translation": "Titkos út a Platinum Jail-be"
       },
       {
         "type": "narrative",
@@ -135136,7 +135136,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm40/3000120a01",
         "text_original": "An invitation? Does that mean we can get into Platinum Jail?",
-        "text_translation": "Egy meghívó? Az azt jelenti, bejuthatunk Platinum Jail-be?"
+        "text_translation": "Egy meghívó? Az azt jelenti, bejuthatunk a Platinum Jail-be?"
       },
       {
         "type": "dialogue",
@@ -135324,7 +135324,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "We're headed for Platinum Jail.",
-        "text_translation": "Platinum Jail felé tartunk."
+        "text_translation": "A Platinum Jail felé tartunk."
       }
     ],
     "dm4050": [
@@ -135350,7 +135350,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "According to him, the underground passage was used for transporting materials during Platinum Jail's construction.",
-        "text_translation": "Szerinte a földalatti járatot anyagszállításra használták Platinum Jail építése alatt."
+        "text_translation": "Szerinte a földalatti járatot anyagszállításra használták a Platinum Jail építése alatt."
       },
       {
         "type": "narrative",
@@ -135358,7 +135358,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The plan was originally for Platinum Jail to encompass the entire island, which is why the transport route extends to the Old Residential District.",
-        "text_translation": "Az eredeti terv az volt, hogy Platinum Jail az egész szigetet lefedje, ezért húzódik a szállítóút az Óvárosi Negyediig."
+        "text_translation": "Az eredeti terv az volt, hogy a Platinum Jail az egész szigetet lefedje, ezért húzódik a szállítóút az Óvárosi Negyediig."
       },
       {
         "type": "narrative",
@@ -135374,7 +135374,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Though largely forgotten, the path will take us right to the front gate of Platinum Jail.",
-        "text_translation": "Bár nagyrészt elfeledték, ez az út egyenesen Platinum Jail főkapujához vezet."
+        "text_translation": "Bár nagyrészt elfeledték, ez az út egyenesen a Platinum Jail főkapujához vezet."
       },
       {
         "type": "narrative",
@@ -135414,7 +135414,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "So this is the gate to Platinum Jail...",
-        "text_translation": "Szóval ez a kapu Platinum Jail-be..."
+        "text_translation": "Szóval ez a kapu a Platinum Jail-be..."
       },
       {
         "type": "narrative",
@@ -135473,7 +135473,7 @@
         "voice_class": "案内パンダ",
         "voice_src": "voice/dm40/7000030e02",
         "text_original": "Welcome to Platinum Jail, Japan's biggest amusement park, the place where love and dreams come true!",
-        "text_translation": "Üdvözöljük Platinum Jail-ben, Japán legnagyobb vidámparkjában, ahol a szerelem és az álmok valóra válnak!"
+        "text_translation": "Üdvözöljük a Platinum Jail-ben, Japán legnagyobb vidámparkjában, ahol a szerelem és az álmok valóra válnak!"
       },
       {
         "type": "narrative",
@@ -135634,7 +135634,7 @@
         "voice_class": "認証モニター",
         "voice_src": "voice/dm40/7000150e06",
         "text_original": "Platinum ID confirmed. Welcome to Platinum Jail, Mr. Seragaki and companion. Admission procedures initiated.",
-        "text_translation": "Platinum ID megerősítve. Üdvözöljük Platinum Jail-ben, Seragaki úr és kísérője. Beléptetési eljárás elindítva."
+        "text_translation": "Platinum ID megerősítve. Üdvözöljük a Platinum Jail-ben, Seragaki úr és kísérője. Beléptetési eljárás elindítva."
       },
       {
         "type": "dialogue",
@@ -135731,7 +135731,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Both the weather and time of day are artificially controlled in Platinum Jail. I've heard it's almost always night inside.",
-        "text_translation": "Platinum Jail-ben mesterségesen szabályozzák az időjárást és a napszakot. Azt hallottam, szinte mindig éjszaka van odabent."
+        "text_translation": "A Platinum Jail-ben mesterségesen szabályozzák az időjárást és a napszakot. Azt hallottam, szinte mindig éjszaka van odabent."
       },
       {
         "type": "narrative",
@@ -135780,7 +135780,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "But the most prominent thing in the sky is the tower―the symbol of Platinum Jail.",
-        "text_translation": "De a legfeltűnőbb dolog az égen a torony―Platinum Jail szimbóluma."
+        "text_translation": "De a legfeltűnőbb dolog az égen a torony―a Platinum Jail szimbóluma."
       },
       {
         "type": "dialogue",
@@ -136009,7 +136009,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "It definitely isn't the futuristic look that I associate with Platinum Jail. It's like stepping into yet another world.",
-        "text_translation": "Határozottan nem a futurisztikus kinézet, amit Platinum Jail-hez társítok. Mintha egy másik világba csöppentünk volna."
+        "text_translation": "Határozottan nem a futurisztikus kinézet, amit a Platinum Jail-hez társítok. Mintha egy másik világba csöppentünk volna."
       },
       {
         "type": "narrative",
@@ -136456,7 +136456,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I wonder what kind of shows they run in Platinum Jail.",
-        "text_translation": "Vajon milyen műsorokat adnak Platinum Jail-ben."
+        "text_translation": "Vajon milyen műsorokat adnak a Platinum Jail-ben."
       },
       {
         "type": "narrative",
@@ -136491,7 +136491,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "It's all news about Platinum Jail or tours of its various facilities.",
-        "text_translation": "Minden vagy Platinum Jail hírekről vagy a különböző létesítményeinek bemutatójáról szól."
+        "text_translation": "Minden vagy a Platinum Jail hírekről vagy a különböző létesítményeinek bemutatójáról szól."
       },
       {
         "type": "dialogue",
@@ -136543,7 +136543,7 @@
         "voice_class": "女アナウンサー",
         "voice_src": "voice/dm41/1000080e07",
         "text_original": "Mr. Toue Tatsuo, founder of Platinum Jail and CEO of the Toue Corporation, was the keynote speaker.",
-        "text_translation": "Toue Tatsuo úr, Platinum Jail alapítója és a Toue Corporation vezérigazgatója volt a díszelőadó."
+        "text_translation": "Toue Tatsuo úr, a Platinum Jail alapítója és a Toue Corporation vezérigazgatója volt a díszelőadó."
       },
       {
         "type": "dialogue",
@@ -136653,7 +136653,7 @@
         "voice_class": "東江",
         "voice_src": "voice/dm41/1000180b02",
         "text_original": "But that is exactly why I want to start by making Platinum Jail the most perfect recreational facility in the world.",
-        "text_translation": "De pontosan ezért akarom kezdeni azzal, hogy Platinum Jail-t a világ legtökéletesebb rekreációs létesítményévé teszem."
+        "text_translation": "De pontosan ezért akarom kezdeni azzal, hogy a Platinum Jail-t a világ legtökéletesebb rekreációs létesítményévé teszem."
       },
       {
         "type": "dialogue",
@@ -137627,7 +137627,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "I guess that's just how things are in Platinum Jail, but there's something kinda scary about a neverending night.",
-        "text_translation": "Gondolom, ilyenek a dolgok Platinum Jail-ben, de van valami ijesztő a véget nem érő éjszakában."
+        "text_translation": "Gondolom, ilyenek a dolgok a Platinum Jail-ben, de van valami ijesztő a véget nem érő éjszakában."
       },
       {
         "type": "narrative",
@@ -145089,7 +145089,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Just as I'm about to turn off the TV, I hear a strange tune, part of a program praising the virtues of Platinum Jail.",
-        "text_translation": "Pont amikor kikapcsolnám a TV-t, furcsa dallamot hallok, egy műsor részeként, ami Platinum Jail erényeit dicséri."
+        "text_translation": "Pont amikor kikapcsolnám a TV-t, furcsa dallamot hallok, egy műsor részeként, ami a Platinum Jail erényeit dicséri."
       },
       {
         "type": "dialogue",
@@ -145345,7 +145345,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "If normal people can't notice it, all the people in Platinum Jail might already be under Toue's control.",
-        "text_translation": "Ha a normális emberek nem veszik észre, akkor Platinum Jail összes lakója lehet, hogy már Toue irányítása alatt áll."
+        "text_translation": "Ha a normális emberek nem veszik észre, akkor a Platinum Jail összes lakója lehet, hogy már Toue irányítása alatt áll."
       },
       {
         "type": "narrative",
@@ -158065,7 +158065,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Secret path to Platinum Jail",
-        "text_translation": "Titkos út Platinum Jailbe"
+        "text_translation": "Titkos út a Platinum Jailbe"
       },
       {
         "type": "dialogue",
@@ -158318,7 +158318,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm50/3000150a01",
         "text_original": "An invitation... Do you think we can get into Platinum Jail with this?",
-        "text_translation": "Meghívó... Szerinted bejuthatunk Platinum Jailbe ezzel?"
+        "text_translation": "Meghívó... Szerinted bejuthatunk a Platinum Jailbe ezzel?"
       },
       {
         "type": "dialogue",
@@ -158482,7 +158482,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "According to him, the underground passage was used for transporting materials during Platinum Jail's construction.",
-        "text_translation": "Szerinte a földalatti járatot Platinum Jail építésekor használták anyagszállításra."
+        "text_translation": "Szerinte a földalatti járatot a Platinum Jail építésekor használták anyagszállításra."
       },
       {
         "type": "narrative",
@@ -158490,7 +158490,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The plan was originally for Platinum Jail to encompass the entire island, which is why the transport route extends to the Old Residential District.",
-        "text_translation": "Az eredeti terv szerint Platinum Jail az egész szigetet lefedte volna, ezért húzódik a szállítóút a főkapuig."
+        "text_translation": "Az eredeti terv szerint a Platinum Jail az egész szigetet lefedte volna, ezért húzódik a szállítóút a főkapuig."
       },
       {
         "type": "narrative",
@@ -158506,7 +158506,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Though largely forgotten, the path will take us right to the front gate of Platinum Jail.",
-        "text_translation": "Bár nagyrészt elfeledték, az út egyenesen Platinum Jail főkapujához vezet."
+        "text_translation": "Bár nagyrészt elfeledték, az út egyenesen a Platinum Jail főkapujához vezet."
       },
       {
         "type": "narrative",
@@ -158546,7 +158546,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "So this is the gate to Platinum Jail...",
-        "text_translation": "Szóval ez Platinum Jail kapuja..."
+        "text_translation": "Szóval ez a Platinum Jail kapuja..."
       },
       {
         "type": "narrative",
@@ -158602,7 +158602,7 @@
         "voice_class": "案内パンダ",
         "voice_src": "voice/dm50/7000020e02",
         "text_original": "Welcome to Platinum Jail, Japan's biggest amusement park, the place where love and dreams come true!",
-        "text_translation": "Üdvözöljük Platinum Jailben, Japán legnagyobb vidámparkjában, ahol a szerelem és az álmok valóra válnak!"
+        "text_translation": "Üdvözöljük a Platinum Jailben, Japán legnagyobb vidámparkjában, ahol a szerelem és az álmok valóra válnak!"
       },
       {
         "type": "narrative",
@@ -158610,7 +158610,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "A strange-looking panda―were they going for cute?―totters out to greet us.",
-        "text_translation": "Egy fura panda -- aranyos akart lenni? -- ami kibicegve üdvözöl minket."
+        "text_translation": "Egy fura panda―aranyos akart lenni?―kibicegve üdvözöl minket."
       },
       {
         "type": "narrative",
@@ -158689,7 +158689,7 @@
         "voice_class": "案内パンダ",
         "voice_src": "voice/dm50/7000070e02",
         "text_original": "Here, you will experience the true form of Platinum Jail! If you show your true selves too... who knows what might happen?",
-        "text_translation": "Itt megtapasztalhatják Platinum Jail valódi formáját! Ha ők is megmutatják önmagukat... ki tudja, mi történhet?"
+        "text_translation": "Itt megtapasztalhatják a Platinum Jail valódi formáját! Ha ők is megmutatják önmagukat... ki tudja, mi történhet?"
       },
       {
         "type": "dialogue",
@@ -158782,7 +158782,7 @@
         "voice_class": "認証モニター",
         "voice_src": "voice/dm50/7000140e06",
         "text_original": "Platinum ID confirmed. Welcome to Platinum Jail, Mr. Seragaki.",
-        "text_translation": "Platinum ID igazolva. Üdvözöljük Platinum Jailben, Seragaki úr."
+        "text_translation": "Platinum ID igazolva. Üdvözöljük a Platinum Jailben, Seragaki úr."
       },
       {
         "type": "dialogue",
@@ -158827,7 +158827,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Both the weather and time of day are artificially controlled in Platinum Jail. I've heard it's almost always night inside.",
-        "text_translation": "Platinum Jailben mind az időjárást, mind a napszakot mesterségesen szabályozzák. Azt hallottam, hogy szinte mindig este van, hogy ünnepi hangulatot teremtsen."
+        "text_translation": "A Platinum Jailben mind az időjárást, mind a napszakot mesterségesen szabályozzák. Azt hallottam, hogy szinte mindig este van, hogy ünnepi hangulatot teremtsen."
       },
       {
         "type": "narrative",
@@ -158843,7 +158843,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "But the most prominent thing in the sky is the tower--the symbol of Platinum Jail.",
-        "text_translation": "De a legszembetűnőbb dolog az égen a torony -- Platinum Jail szimbóluma."
+        "text_translation": "De a legszembetűnőbb dolog az égen a torony -- a Platinum Jail szimbóluma."
       },
       {
         "type": "dialogue",
@@ -161484,7 +161484,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "At least, that's what the clock says. It's still night outside, as it always is in Platinum Jail.",
-        "text_translation": "Legalábbis az óra ezt mutatja. Kint még mindig éjszaka van, ahogy Platinum Jailben mindig."
+        "text_translation": "Legalábbis az óra ezt mutatja. Kint még mindig éjszaka van, ahogy a Platinum Jailben mindig."
       },
       {
         "type": "narrative",
@@ -163087,7 +163087,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "But communication between Platinum Jail and the Old Residential District is blocked...",
-        "text_translation": "De a kommunikáció Platinum Jail és a Régi Lakónegyed között blokkolva van..."
+        "text_translation": "De a kommunikáció a Platinum Jail és a Régi Lakónegyed között blokkolva van..."
       },
       {
         "type": "narrative",
@@ -164303,7 +164303,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "Secret Path to Platinum Jail",
-        "text_translation": "Titkos út Platinum Jailbe"
+        "text_translation": "Titkos út a Platinum Jailbe"
       },
       {
         "type": "narrative",
@@ -180496,7 +180496,7 @@
         "voice_class": "蒼葉",
         "voice_src": "voice/dm56/2000230a01",
         "text_original": "And the invitation to Platinum Jail. That was you too.",
-        "text_translation": "És a meghívó Platinum Jail-be. Az is te voltál."
+        "text_translation": "És a meghívó a Platinum Jail-be. Az is te voltál."
       },
       {
         "type": "narrative",
@@ -185643,7 +185643,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "They're staring at Oval Tower, the symbol of Platinum Jail... or what's left of it.",
-        "text_translation": "Az Oval Towert bámulják, Platinum Jail szimbólumát... vagy ami maradt belőle."
+        "text_translation": "Az Oval Towert bámulják, a Platinum Jail szimbólumát... vagy ami maradt belőle."
       },
       {
         "type": "dialogue",
@@ -185972,7 +185972,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "With the Oval Tower destroyed, Platinum Jail ceased to function.",
-        "text_translation": "Az Oval Tower összeomlásával Platinum Jail működése megszűnt."
+        "text_translation": "Az Oval Tower összeomlásával a Platinum Jail működése megszűnt."
       },
       {
         "type": "narrative",
@@ -185988,7 +185988,7 @@
         "speaker_ja": null,
         "speaker_en": null,
         "text_original": "The tower collapsed because of terrorist bombs, coupled with a malfunction in Platinum Jail's central control system. Beyond that, details are scarce.",
-        "text_translation": "A torony terrorista bombák miatt dőlt össze, egybeesve Platinum Jail központi vezérlőrendszerének meghibásodásával."
+        "text_translation": "A torony terrorista bombák miatt dőlt össze, egybeesve a Platinum Jail központi vezérlőrendszerének meghibásodásával."
       },
       {
         "type": "narrative",
